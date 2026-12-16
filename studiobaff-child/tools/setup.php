@@ -44,7 +44,7 @@ foreach ( $cats as $slug => $name ) {
 }
 
 /* 2./3. Projekte. Bilder: [Dateiname, Bildunterschrift, Credit] */
-$OI = 'ÖBB Infra / Ostertagarchitects';
+$OI = 'ÖBB-Infrastruktur / ostertag ARCHITECTS';
 $FO = 'Fotografie: studiobaff';
 $VI = '3D-Visualisierung: studiobaff';
 $projects = [
@@ -61,7 +61,7 @@ $projects = [
 		'bilder' => [ [ 'Auhof_Website_Mockup_banner', 'Webshop auf Desktop und Smartphone', 'Webdesign & Umsetzung: studiobaff' ] ] ],
 	'weltapotheke' => [ 'jahr' => '2018–22', 'kunde' => 'Weltapotheke Wien', 'leistung' => 'Website, Webshop, Betreuung', 'cats' => [ 'web' ],
 		'bilder' => [ [ 'Weltapotheke_Website_Mockup_banner', 'Webshop auf Desktop und Smartphone', 'Webdesign & Umsetzung: studiobaff' ] ] ],
-	'bahnhof-wampersdorf' => [ 'video' => 'https://vimeo.com/712797290', 'jahr' => '2021', 'kunde' => 'Ostertagarchitects', 'leistung' => '3D-Modelling, Rendering', 'cats' => [ 'infrastruktur', '3d' ],
+	'bahnhof-wampersdorf' => [ 'video' => 'https://vimeo.com/712797290', 'jahr' => '2021', 'kunde' => 'ostertag ARCHITECTS', 'leistung' => '3D-Modelling, Rendering', 'cats' => [ 'infrastruktur', '3d' ],
 		'bilder' => [ [ 'Bhf_Wampersdorf_rev2_Take1', 'Bahnsteigdach und Vorplatz', $VI ], [ 'Bhf_Wampersdorf_rev2_Take2', '', $VI ] ] ],
 	'oswaldschleife' => [ 'jahr' => '2021', 'kunde' => $OI, 'leistung' => '3D, Fotografie', 'cats' => [ 'infrastruktur', '3d', 'photo' ], 'text' => 'Verlängerung der Brücke für ein zusätzliches Gleis, neue Verkleidung, teilweise Gründach.',
 		'bilder' => [ [ 'Wittmayergasse_Rev5_Camera_8256x5504_21-01-09-09-1727', 'Verlängerte Brücke mit zusätzlichem Gleis', $VI ], [ 'Wittmayergasse_Rev5_Camera_8256x5504_21-01-09-09-1720', '', $VI ] ] ],
@@ -237,7 +237,7 @@ Kommunikation & Konzept | Inhalte ordnen, Geschichten finden, Komplexes verstän
 
 [sb_index titel="Projektverzeichnis"]
 
-[sb_clients titel="Für"]ÖBB Infrastruktur, Ostertagarchitects, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günter Eder, ATV+[/sb_clients]
+[sb_clients titel="Für"]ÖBB-Infrastruktur, ASFINAG, APG Austrian Power Grid, Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Geoconsult, ostertag ARCHITECTS, STRABAG, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günter Eder, ATV+[/sb_clients]
 
 [sb_profile titel="Profil" zahl="25+" label="Jahre Projekterfahrung"]
 studiobaff ist ein kleines Studio in Wien. Wir kommen aus Grafik, Typografie und Architekturvisualisierung – heute begleiten wir vor allem Infrastrukturvorhaben, vom ersten Rendering bis zur Luftaufnahme der Eröffnung.

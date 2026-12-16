@@ -4,33 +4,33 @@ Abhaken = bestätigt. Antwort einfach dahinter schreiben (oder im Chat). Details
 
 ## Projekte
 - [ ] **ÖBB Flughafenspange** (2023) – ÖBB – 3D-Animation
-  - [ ] Mit Geoconsult ZT?
+  - [ ] Mit Geoconsult?
   - [ ] Kunde: ÖBB direkt oder über Planer?
   - [ ] Leistung bestätigen. Bahnhof „Enzersdorf“ = Enzersdorf an der Fischa?
-- [ ] **Haltestelle Lauterach** (2013) – ÖBB Infra (Bauherr laut Vimeo-Text) – 3D-Animation
+- [ ] **Haltestelle Lauterach** (2013) – ÖBB-Infrastruktur (Bauherr laut Vimeo-Text) – 3D-Animation
   - [ ] Auftraggeber (ÖBB / Ostertag?). Video 2023 gehört zum selben Projekt oder ist es ein neues (z. B. Drohne)?
 - [ ] **Der neue Bahnhof Lienz** (2019) – ? – 3D-Animation, Film
-  - [ ] Kunde fehlt (ÖBB Infra / Ostertagarchitects?).
+  - [ ] Kunde fehlt (ÖBB-Infrastruktur / ostertag ARCHITECTS?).
 - [ ] **Der neue Bahnhof Lustenau** (2015–16) – ? – 3D-Animation
-  - [ ] Kunde fehlt (ÖBB Infra / Ostertagarchitects?).
+  - [ ] Kunde fehlt (ÖBB-Infrastruktur / ostertag ARCHITECTS?).
 - [ ] **S1 Tunnel Donau-Lobau** (2016) – ASFINAG – 3D-Animation, Erklärfilm
-  - [ ] Mit Geoconsult ZT?
+  - [ ] Mit Geoconsult?
   - [ ] Auftraggeber ASFINAG direkt?
   - [ ] Welche Fassung zeigen (mit Sprecherin = Vorschlag)?
 - [ ] **ASFINAG / ÖGG – Nationalpark-Karte** (2021) – ASFINAG / ÖGG – Kartenanimation
-  - [ ] Mit Geoconsult ZT?
+  - [ ] Mit Geoconsult?
   - [ ] Gehört „Baustelleneinrichtung“ (vimeo.com/625159795, 2021-10-07, „Video zu Zwängen vor Ort“) dazu?
   - [ ] Bezug zu S1 Lobau?
 - [ ] **APG Zentralraum Oberösterreich** (2021) – APG Austrian Power Grid – Film, Zeitraffer, Drohne
-  - [ ] Mit Geoconsult ZT?
+  - [ ] Mit Geoconsult?
   - [ ] Leistung bestätigen (3D-Anteil?). Gehört „Linz Timelapse“ (vimeo.com/585838698, TL132) dazu?
 - [ ] **Anschlussstelle Stockerau Mitte** (2022) – ? – ?
-  - [ ] Mit Geoconsult ZT?
+  - [ ] Mit Geoconsult?
   - [ ] Kunde (ASFINAG?), Leistung und Kurztext fehlen.
 - [ ] **Pottendorfer Linie – Zeitraffer Infobox** (2020) – ÖBB – Zeitraffer
   - [ ] Zeitraum der Aufnahmen?
   - [ ] Eigenes Projekt oder Teil von Ebreichsdorf/Pottendorfer Linie?
-- [x] **Güterzentrum Wien Süd – Ausbaustufe 1** (2015) – ÖBB Infra / Geoconsult ZT – Interaktive Tour, 3D
+- [x] **Güterzentrum Wien Süd – Ausbaustufe 1** (2015) – ÖBB-Infrastruktur / Geoconsult – Interaktive Tour, 3D
 - [ ] **Bio Wipptal – Zeitraffer** (2015) – ? – Zeitraffer
   - [ ] Kunde?
   - [ ] Was ist Bio Wipptal?
@@ -62,11 +62,11 @@ Abhaken = bestätigt. Antwort einfach dahinter schreiben (oder im Chat). Details
 
 ## Kunden
 - [x] IBV → richtig **IVB** = Innsbrucker Verkehrsbetriebe und Stubaitalbahn GmbH
-- [ ] Geoconsult: ZT GmbH (Puch/Hallein) oder Wien ZT Ges.m.b.H.?
-- [ ] Anzeigenamen übernehmen (ÖBB-Infrastruktur, ostertag ARCHITECTS …)?
+- [x] Geoconsult = Geoconsult Wien ZT Ges.m.b.H.
+- [x] Anzeigenamen übernehmen (ÖBB-Infrastruktur, ostertag ARCHITECTS …)?
 - [ ] Netz Niederösterreich: Projekte (Name · Jahr · Leistung · Link)
 - [ ] IVB: Projekte (Name · Jahr · Leistung · Link)
-- [ ] Kundenliste „Für“ ergänzen: ASFINAG, APG Austrian Power Grid, Geoconsult ZT, STRABAG, Netz Niederösterreich, IVB
+- [ ] Kundenliste „Für“ ergänzen: ASFINAG, APG Austrian Power Grid, Geoconsult, STRABAG, Netz Niederösterreich, IVB
 
 ## Quellen
 - [ ] SmugMug: Screenshot der Organize-Struktur oder Teilen-Links
