@@ -29,8 +29,9 @@ $headline = trim( wp_strip_all_tags( get_post_field( 'post_content', get_the_ID(
 <?php wp_head(); ?>
 <style>
 html,body{height:100%}
-body.sb-teaser{margin:0;background:#000;color:#f1f0ec;font:15px/1.5 "Inter Tight",system-ui,sans-serif;display:grid;grid-template-rows:auto 1fr auto;min-height:100svh;overflow-x:clip}
+body.sb-teaser{margin:0;background:#111;color:#fff;font:15px/1.5 "Inter Tight",system-ui,sans-serif;display:grid;grid-template-rows:auto 1fr auto;min-height:100svh;overflow-x:clip}
 .sb-teaser *{box-sizing:border-box}
+.sb-teaser :focus-visible{outline:2px solid #fff;outline-offset:3px}
 .sb-teaser a{color:inherit;text-decoration:none}.sb-teaser a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .sb-teaser .w{width:100%;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
 .sb-teaser header .w{display:flex;align-items:center;height:72px}
