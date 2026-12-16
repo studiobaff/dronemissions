@@ -248,7 +248,7 @@ const P=[
  ['wiental','2018','Wientalquerung der Verbindungsbahn',OI,'3D, Fotografie','infra 3d foto',[['wiental','Neue Brücke, in die Fotografie des Bestands montiert','Fotomontage: studiobaff']],'Rund 300 Meter lange neue Brücke der S80 über das Wiental – Visualisierung in reale Fotografie montiert.'],
  ['henn','2015–18','Bahnhof Hennersdorf',OI,'3D, Fotografie, Film','infra 3d foto',[['hero','Bahnhof Hennersdorf bei Nacht',FO],['henn-film','Standbild aus dem Projektfilm','Film: studiobaff']],'Ausbau der Pottendorfer Linie: Renderings in der Planung, Film und Fotografie nach Fertigstellung.','',['v-henn','https://vimeo.com/327951876','Bahnhof Hennersdorf – Projektfilm','2:05']],
  ['achau','2015','Bahnhof Achau',OI,'3D-Visualisierung','infra 3d',[['achau','Vorplatz mit Unterführung',VI]],''],
- ['schau','2014','Schauspielhaus Plakatserie','Günter Eder / Jung von Matt','3D, Fotografie, Plakat','grafik 3d',[['schau','Motiv der Plakatserie','3D: studiobaff · Agentur: Jung von Matt']],''],
+ ['schau','2014','Schauspielhaus Plakatserie','Günther Eder Grafisches Büro / Jung von Matt','3D, Fotografie, Plakat','grafik 3d',[['schau','Motiv der Plakatserie','3D: studiobaff · Agentur: Jung von Matt']],''],
  ['hussl','2013','Hussl ST6N','Hussl','Produktvisualisierung','3d grafik',[['hussl','ST6N und ST6N junior','Produktvisualisierung: studiobaff · Hersteller: Hussl']],'Stuhlfamilie in allen Farb- und Lehnenvarianten.'],
  ['atv','2003','ATV+ Senderlogo','ATV+ / Dirnberger Felice','3D-Logo, Visual Media','grafik 3d',[['atv','Motiv zum Senderstart 2003','studiobaff']],'Logo in 3D für den Start des ersten privaten österreichweiten Senders.']
 ];
@@ -291,7 +291,7 @@ const T=[...document.querySelectorAll('[data-t]')];for(const e of T)e.dataset.de
 const apply=()=>{document.documentElement.lang=lang;for(const e of T)e.innerHTML=lang==='en'&&EN[e.dataset.de]||e.dataset.de;$('#lg').textContent=lang==='en'?'DE':'EN';$('#lg').setAttribute('aria-label',lang==='en'?'Deutsch':'English');svc();flt();draw();show()};
 $('#lg').addEventListener('click',()=>{lang=lang==='en'?'de':'en';try{localStorage.setItem('sb-lang',lang)}catch(e){}apply()});
 apply();window.addEventListener('hashchange',show);
-$('#cli').innerHTML=['ÖBB Infrastruktur','Ostertagarchitects','Museum der Moderne Salzburg','Weltapotheke Wien','Apotheke im Auhofcenter','Hussl','Jung von Matt','Günter Eder','ATV+'].map(esc).join('<i>/</i>');
+$('#cli').innerHTML=['ÖBB-Infrastruktur','ostertag ARCHITECTS','Museum der Moderne Salzburg','Weltapotheke Wien','Apotheke im Auhofcenter','Hussl','Jung von Matt','Günther Eder Grafisches Büro','ATV+'].map(esc).join('<i>/</i>');
 /* hover preview for project rows */
 const pv=$('#pv'),pi=pv.querySelector('img');
 $('#idx').addEventListener('mousemove',e=>{const r=e.target.closest('.row');if(!r){pv.style.opacity=0;return}const p=P.find(x=>x[0]===r.firstChild.dataset.id);if(!p||!p[6].length){pv.style.opacity=0;return}const s='img/'+p[6][0][0]+'.jpg';if(!pi.src.endsWith(s))pi.src=s;pv.style.left=(e.clientX+24)+'px';pv.style.top=(e.clientY-100)+'px';pv.style.opacity=1});

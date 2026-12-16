@@ -77,7 +77,7 @@ $projects = [
 		'bilder' => [ [ 'Achau_Vorplatz_rev5_MPC0003', 'Vorplatz mit Unterführung', $VI ], [ 'Achau_Vorplatz_rev5_MPC0001', '', $VI ] ] ],
 	'bahnhof-muenchendorf' => [ 'jahr' => '2015', 'kunde' => $OI, 'leistung' => '3D-Visualisierung', 'cats' => [ 'infrastruktur', '3d' ],
 		'bilder' => [ [ 'Bahnhof-Münchendorf_v2_Rev1_Cam2.1_001', '', $VI ] ] ],
-	'schauspielhaus-plakatserie' => [ 'jahr' => '2014', 'kunde' => 'Günter Eder / Jung von Matt', 'leistung' => '3D, Fotografie, Plakat', 'cats' => [ 'design', '3d' ],
+	'schauspielhaus-plakatserie' => [ 'jahr' => '2014', 'kunde' => 'Günther Eder Grafisches Büro / Jung von Matt', 'leistung' => '3D, Fotografie, Plakat', 'cats' => [ 'design', '3d' ],
 		'bilder' => [ [ 'Reel_009', 'Motiv der Plakatserie', '3D: studiobaff · Agentur: Jung von Matt' ], [ 'Reel_008', '', '3D: studiobaff · Agentur: Jung von Matt' ], [ 'Reel_010', '', '3D: studiobaff · Agentur: Jung von Matt' ] ] ],
 	'hussl-st6n' => [ 'jahr' => '2013', 'kunde' => 'Hussl', 'leistung' => 'Produktvisualisierung', 'cats' => [ 'design', '3d' ], 'text' => 'Stuhlfamilie in allen Farb- und Lehnenvarianten.',
 		'bilder' => [ [ 'ST6N_Familie_HIRES_BR_1_0000_1', 'ST6N und ST6N junior', 'Produktvisualisierung: studiobaff · Hersteller: Hussl' ], [ 'ST6N_Familie_HIRES_BR_Magenta_1_0005_1', '', 'Produktvisualisierung: studiobaff · Hersteller: Hussl' ], [ 'ST6N_Familie_HIRES_snow0032', '', 'Produktvisualisierung: studiobaff · Hersteller: Hussl' ] ] ],
@@ -224,6 +224,7 @@ $rename = [
 	'/Geoconsult(\s+Wien)?\s+ZT(\s+Ges\.?\s*m\.?\s*b\.?\s*H\.?|\s+GesmbH|\s+GmbH)?/iu' => 'Geoconsult',
 	'/\bIBV\b/u'                                      => 'IVB Innsbrucker Verkehrsbetriebe',
 	'/\bAPG\b(?! Austrian)/u'                         => 'APG Austrian Power Grid',
+	'/G(ü|ue)nther? Eder(?! Grafisches)/u'            => 'Günther Eder Grafisches Büro',
 ];
 $ids = get_posts( [ 'post_type' => 'portfolio', 'post_status' => 'any', 'numberposts' => -1, 'fields' => 'ids' ] );
 foreach ( $ids as $id ) {
@@ -262,7 +263,7 @@ Kommunikation & Konzept | Inhalte ordnen, Geschichten finden, Komplexes verstän
 
 [sb_index titel="Projektverzeichnis"]
 
-[sb_clients titel="Für"]ÖBB-Infrastruktur, ASFINAG, APG Austrian Power Grid, Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Geoconsult, ostertag ARCHITECTS, STRABAG, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günter Eder, ATV+[/sb_clients]
+[sb_clients titel="Für"]ÖBB-Infrastruktur, ASFINAG, APG Austrian Power Grid, Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Geoconsult, ostertag ARCHITECTS, STRABAG, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günther Eder Grafisches Büro, ATV+[/sb_clients]
 
 [sb_profile titel="Profil" zahl="25+" label="Jahre Projekterfahrung"]
 studiobaff ist ein kleines Studio in Wien. Wir kommen aus Grafik, Typografie und Architekturvisualisierung – heute begleiten wir vor allem Infrastrukturvorhaben, vom ersten Rendering bis zur Luftaufnahme der Eröffnung.

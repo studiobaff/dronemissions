@@ -4,7 +4,7 @@ Quelle: https://www.studiobaff.com/ – Abschnitt „Unsere Kunden“, gelesen a
 
 Neu seit der alten Liste (von Florian, 16.12.2026): Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Museum der Moderne Salzburg (direkt).
 
-Hinweise: „GEOCONSULT WIEN“ bestätigt Geoconsult Wien ZT; „ÖSTERREICH SOKA GAKKAI INTERNATIONAL“ = ÖSGI; „BIO WIPPTAL“ ist Kunde (→ Projekt Bio Wipptal); „FOXFIRE THEATER“ und „THEATER FOXFIRE“ sind doppelt; „GÜNTHER EDER GRAFISCHES BÜRO“ – im Projekt steht „Günter Eder“, Schreibweise klären.
+Hinweise: „GEOCONSULT WIEN“ bestätigt Geoconsult Wien ZT; „ÖSTERREICH SOKA GAKKAI INTERNATIONAL“ = ÖSGI; „BIO WIPPTAL“ ist Kunde (→ Projekt Bio Wipptal); „FOXFIRE THEATER“ und „THEATER FOXFIRE“ sind doppelt; „Günther Eder Grafisches Büro“ – Schreibweise von Florian bestätigt (vorher „Günter Eder“).
 
 | # | Kunde |
 |---|---|
