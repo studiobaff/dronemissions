@@ -12,6 +12,8 @@
  *  4. Neue Projekte Art-O-Mat Plus und Gaussian Splat Ebenfurth als ENTWURF anlegen
  *  4b. Projekte aus tools/projekte-neu.json als ENTWURF anlegen – nur Einträge mit "bestaetigt": true
  *      (mit „alle“ zusätzlich auch unbestätigte); Vorschaubild aus Vimeo, bestehende Felder bleiben
+ *  4c. Kundennamen aller Projekte vereinheitlichen (ÖBB-Infrastruktur, ostertag ARCHITECTS, Geoconsult …) –
+ *      alte Schreibweisen im Feld „Kunde“ werden überschrieben, im Seiteninhalt nur gemeldet
  *  5. Seite „Home – Neu 2026“ (ID 3356, sonst neu) als ENTWURF mit den Bausteinen befüllen
  * Nichts wird gelöscht, nichts veröffentlicht. Vorher Backup machen.
  */
@@ -212,6 +214,29 @@ foreach ( $json as $j ) {
 				update_post_meta( $att, '_sb_credit', 'Film: studiobaff' );
 			}
 		}
+	}
+}
+
+/* 4c. Kundennamen vereinheitlichen (kurze Anzeigenamen, alte Schreibweisen werden überschrieben) */
+$rename = [
+	'/ÖBB[ -]?Infra(struktur)?(\s+AG)?\b/u'          => 'ÖBB-Infrastruktur',
+	'/Ostertag\s*architects?(\s+ZT\s+GmbH)?/iu'      => 'ostertag ARCHITECTS',
+	'/Geoconsult(\s+Wien)?\s+ZT(\s+Ges\.?\s*m\.?\s*b\.?\s*H\.?|\s+GesmbH|\s+GmbH)?/iu' => 'Geoconsult',
+	'/\bIBV\b/u'                                      => 'IVB Innsbrucker Verkehrsbetriebe',
+	'/\bAPG\b(?! Austrian)/u'                         => 'APG Austrian Power Grid',
+];
+$ids = get_posts( [ 'post_type' => 'portfolio', 'post_status' => 'any', 'numberposts' => -1, 'fields' => 'ids' ] );
+foreach ( $ids as $id ) {
+	$old = (string) get_post_meta( $id, '_sb_kunde', true );
+	$neu = $old === '' ? '' : preg_replace( array_keys( $rename ), array_values( $rename ), $old );
+	if ( $neu !== $old ) {
+		$log( sprintf( 'Kunde umbenennen (%s): %s → %s', get_the_title( $id ), $old, $neu ) );
+		$write && update_post_meta( $id, '_sb_kunde', $neu );
+	}
+	// Alte Namen im Seiteninhalt (z. B. „Client:“ der alten Salient-Seiten) nur melden, nicht ändern.
+	$content = (string) get_post_field( 'post_content', $id );
+	if ( preg_match( '/Ostertag\s*architects|ÖBB Infra\b|\bIBV\b/iu', $content ) ) {
+		WP_CLI::warning( 'Alter Kundenname im Seiteninhalt – bitte von Hand prüfen: ' . get_the_title( $id ) . " (ID $id)" );
 	}
 }
 
