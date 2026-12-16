@@ -49,3 +49,10 @@
 - Nicht getestet: echtes Salient 18.2.1 (kommerziell, nicht verfügbar) → Live-Vorschau vor Aktivierung.
 - `tools/setup.php` (WP-CLI, Probelauf ohne Argument, speichern mit `schreiben`): Felder, Galerien, Credits,
   neue Projekte als Entwurf, Startseite 3356 als Entwurf.
+
+## 16.12.2026 abends
+- Entwurf: Startseite in 5 Kapiteln als bildschirmfüllende Slides (Einrasten, Punkte-Navigation rechts),
+  Unterseiten #leistungen, #projekte, #profil, #kontakt statt einer langen Seite.
+- Teaser (schwarz, nur Logo/Headline/Footer): `teaser.html`, Artifact https://claude.ai/artifact/1ZYD6TnZ5yZjpmcyu5afqW,
+  im Child-Theme als Vorlage `templates/page-teaser.php`.
+- Offen: Kapitel-/Unterseitenstruktur ins Child-Theme übertragen (aktuell dort noch eine lange Startseite).

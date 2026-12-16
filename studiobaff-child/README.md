@@ -12,7 +12,7 @@ Typografisches Layout für studiobaff.com auf Basis von Salient. Salient bleibt 
 - **Bausteine** für Seiten – als Shortcodes und als WPBakery-Elemente (Kategorie „studiobaff“):
   `[sb_hero]`, `[sb_statement]`, `[sb_services]`, `[sb_featured]`, `[sb_index]`, `[sb_clients]`,
   `[sb_profile]`, `[sb_contact]`, `[sb_head]` – Beispiele in `inc/shortcodes.php`.
-- **Seitenvorlage** „studiobaff – volle Breite“.
+- **Seitenvorlagen** „studiobaff – volle Breite“ und „studiobaff – Teaser (schwarz)“ (nur Logo, Headline, Footer – als Übergangs-Startseite: neue Seite mit dieser Vorlage anlegen und unter *Einstellungen → Lesen* als Startseite wählen).
 - **REST-API**: Portfolio, Projekt-Kategorien und Felder sind freigegeben (`/wp-json/wp/v2/portfolio`),
   damit neue Projekte auch per App-Passwort angelegt werden können.
 - **DE/EN**: Oberflächentexte sind für Polylang registriert (Gruppe „studiobaff“), englische Vorgaben eingebaut.
