@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>studiobaff – Entwurf 2026</title>
-<meta name="claude:search" content="Website-Entwurf für ein kleines Studio für Fotografie, 3D-Visualisierung, Drohne, 360° und Web-Apps. Große Typografie, wenige starke Projektbilder, ein filterbares Projektverzeichnis mit Kunden, Jahren und aufklappbaren Bildern. Reduziertes Schwarz-Weiß mit einem blauen Akzent, ähnlich einer Studio- oder Agentur-Portfolioseite.">
+<meta name="claude:search" content="Website-Entwurf für ein kleines Studio für Fotografie, 3D-Visualisierung, Drohne, 360° und Web-Apps. Große Typografie, wenige starke Projektbilder, ein filterbares Projektverzeichnis mit Kunden, Jahren und aufklappbaren Bildern. Reduziertes Schwarz-Weiß ohne Buntfarbe, ähnlich einer Studio- oder Agentur-Portfolioseite.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
@@ -126,7 +126,7 @@ footer a{text-decoration:none;margin-left:20px}
 .pbar button:hover{border-color:var(--ink)}
 .pbar .n{margin-left:auto;font-size:14px;color:var(--mute);padding:0 8px;font-variant-numeric:tabular-nums}
 .ph h1{font-size:clamp(44px,8vw,128px);padding:clamp(32px,6vw,72px) 0 clamp(24px,3vw,40px);max-width:16ch}
-.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);margin:0}
 .stats div{padding:14px 16px 18px;border-right:1px solid var(--line)}.stats div:first-child{padding-left:0}.stats div:last-child{border:0}
 .stats dt{font-size:13px;color:var(--mute)}.stats dd{margin:4px 0 0;font-family:"Instrument Serif",serif;font-size:clamp(20px,1.9vw,28px);line-height:1.15}
 .pdesc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding:clamp(24px,4vw,48px) 0}
@@ -343,7 +343,7 @@ const show=()=>{
  if(!id.startsWith('p-')){if(pj.classList.contains('on')){pj.classList.remove('on');document.body.classList.remove('lock')}return}
  let L=view.some(p=>'p-'+p[0]===id)?view:P;const i=L.findIndex(p=>'p-'+p[0]===id);if(i<0)return;
  const p=L[i],nx=L[(i+1)%L.length],pv_=L[(i-1+L.length)%L.length];
- const st=[['Jahr',p[1]],['Kunde',p[3]],['Leistung',t(p[4])],['Bereich',p[5].split(' ').map(k=>t(AREA[k])).join(', ')],['Bilder',p[6].length||'–']];
+ const st=[['Jahr',p[1]],['Kunde',p[3]],['Leistung',t(p[4])],['Bereich',p[5].split(' ').map(k=>t(AREA[k])).join(', ')]];
  const vid=p[9]?`<figure class="pf bleed"><div class="pi"><img src="img/${p[9][0]}.jpg" alt="${esc(p[9][2])}"><a class="live play" href="${esc(p[9][1])}" target="_blank" rel="noopener">▶&nbsp; ${t('Film ansehen')} · ${p[9][3]}</a><span class="cr">${t('Film: studiobaff')}</span></div><figcaption class="capw"><span>${esc(t(p[9][2]))} – ${t('auf der Website direkt im Player (Vimeo)')}</span></figcaption></figure>`:'';
  const imgs=p[6].length?p[6].map((m,j)=>`<figure class="pf bleed"><div class="pi"><img src="img/${m[0]}.jpg" alt="${esc(t(m[1]))}"><span class="cr">${esc(t(m[2]))}</span></div>${j===0&&p[8]?`<a class="live" href="${esc(p[8])}" target="_blank" rel="noopener">${t('Interaktiv ansehen ↗')}</a>`:''}<figcaption class="capw"><span>${esc(t(m[1]))}</span></figcaption></figure>`).join(''):`<figure class="pf bleed"><div class="ptype">${esc(t(p[2]))}</div>${p[8]?`<a class="live" href="${esc(p[8])}" target="_blank" rel="noopener">${t('Interaktiv ansehen ↗')}</a>`:''}<figcaption class="capw"><span>${t('Auf der Website als eingebettete 3D-Ansicht (iframe)')}</span></figcaption></figure>`;
  pj.innerHTML=`<div class="pbar"><div class="w"><a href="#projekte">${t('← Projekte')}</a><span class="n">${i+1} / ${L.length}</span><a href="#p-${pv_[0]}" aria-label="Vorheriges Projekt">←<span class="t2">&nbsp;${t('Vorheriges')}</span></a><a href="#p-${nx[0]}" aria-label="Nächstes Projekt"><span class="t2">${t('Nächstes')}&nbsp;</span>→</a></div></div>
