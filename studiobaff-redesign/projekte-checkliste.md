@@ -1,76 +1,47 @@
 # Checkliste Projektsammlung
 
-Abhaken = bestätigt. Antwort einfach dahinter schreiben (oder im Chat). Details: `projekte-sammlung.md`.
+Stand 17.12.2026 nach Prüfformular. Details: `projekte-sammlung.md`.
 
 ## Projekte
-- [ ] **ÖBB Flughafenspange** (2023) – ÖBB – 3D-Animation
-  - [ ] Mit Geoconsult?
-  - [ ] Kunde: ÖBB direkt oder über Planer?
-  - [ ] Leistung bestätigen. Bahnhof „Enzersdorf“ = Enzersdorf an der Fischa?
-- [ ] **Haltestelle Lauterach** (2013) – ÖBB-Infrastruktur (Bauherr laut Vimeo-Text) – 3D-Animation
-  - [ ] Auftraggeber (ÖBB / Ostertag?). Video 2023 gehört zum selben Projekt oder ist es ein neues (z. B. Drohne)?
-- [ ] **Der neue Bahnhof Lienz** (2019) – ? – 3D-Animation, Film
-  - [ ] Kunde fehlt (ÖBB-Infrastruktur / ostertag ARCHITECTS?).
-- [ ] **Der neue Bahnhof Lustenau** (2015–16) – ? – 3D-Animation
-  - [ ] Kunde fehlt (ÖBB-Infrastruktur / ostertag ARCHITECTS?).
-- [ ] **S1 Tunnel Donau-Lobau** (2016) – ASFINAG – 3D-Animation, Erklärfilm
-  - [ ] Mit Geoconsult?
-  - [ ] Auftraggeber ASFINAG direkt?
-  - [ ] Welche Fassung zeigen (mit Sprecherin = Vorschlag)?
-- [ ] **ASFINAG / ÖGG – Nationalpark-Karte** (2021) – ASFINAG / ÖGG – Kartenanimation
-  - [ ] Mit Geoconsult?
-  - [ ] Gehört „Baustelleneinrichtung“ (vimeo.com/625159795, 2021-10-07, „Video zu Zwängen vor Ort“) dazu?
-  - [ ] Bezug zu S1 Lobau?
-- [ ] **APG Zentralraum Oberösterreich** (2021) – APG Austrian Power Grid – Film, Zeitraffer, Drohne
-  - [ ] Mit Geoconsult?
-  - [ ] Leistung bestätigen (3D-Anteil?). Gehört „Linz Timelapse“ (vimeo.com/585838698, TL132) dazu?
-- [ ] **Anschlussstelle Stockerau Mitte** (2022) – ? – ?
-  - [ ] Mit Geoconsult?
-  - [ ] Kunde (ASFINAG?), Leistung und Kurztext fehlen.
-- [ ] **Pottendorfer Linie – Zeitraffer Infobox** (2020) – ÖBB – Zeitraffer
-  - [ ] Zeitraum der Aufnahmen?
-  - [ ] Eigenes Projekt oder Teil von Ebreichsdorf/Pottendorfer Linie?
+- [ ] **ÖBB Flughafenspange** (2023) – ÖBB-Infrastruktur – 3D-Animation
+- [ ] **Haltestelle Lauterach** (2013) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
+  - [ ] Video 2023 (BHf Lauterach 2023 03): gehört dazu, eigenes Projekt oder weglassen?
+- [ ] **Der neue Bahnhof Lienz** (2019) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation, Film
+- [ ] **Der neue Bahnhof Lustenau** (2015–16) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
+- [ ] **S1 Tunnel Donau-Lobau** (2016–21) – ASFINAG / Geoconsult – 3D-Animation, Erklärfilm, Kartenanimation
+- [ ] **APG Zentralraum Oberösterreich** (2021) – APG Austrian Power Grid / Geoconsult – Konzept, Film, Videoschnitt, animierte Karte, Zeitraffer, Drohne
+- [x] **Anschlussstelle Stockerau Mitte und Park-and-Ride** (2022) – ASFINAG und ÖBB-Infrastruktur – ?
+  - [ ] Leistung fehlt noch.
 - [x] **Güterzentrum Wien Süd – Ausbaustufe 1** (2015) – ÖBB-Infrastruktur / Geoconsult – Interaktive Tour, 3D
-- [ ] **Bio Wipptal – Zeitraffer** (2015) – ? – Zeitraffer
-  - [ ] Kunde?
-  - [ ] Was ist Bio Wipptal?
-  - [ ] Welche der drei Fassungen ist die richtige?
-  - [ ] Zusammen mit Gossensass?
-- [ ] **Gossensass** (2014) – ? – ?
-  - [ ] Inhalt, Kunde, Leistung fehlen. Bezug zu Bio Wipptal / Brennerbasistunnel?
+- [x] **Bio Wipptal – Zeitraffer** (2015) – Bio Wipptal – Zeitraffer
 - [x] **MMG Mafraq–Ghweifat Motorway – PPP Proposal** (2011) – STRABAG – 3D-Animation
 - [ ] **ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg** (2011) – ÖSGI – Eventfilm, Mehrkamera
-  - [ ] Öffentlich zeigen oder nur intern?
-  - [ ] Neue Kategorie „Event & Livestream“ ok?
-  - [ ] Gehört „Hofburg Tanz Hiphop“ (2012) dazu?
-- [ ] **AthesiaIC 10 Award Ceremony** (2016) – ? – Eventfilm
-  - [ ] Kunde (Athesia?), Ort, Leistung fehlen. Zeigen?
-- [ ] **For Forest – Zeitraffer Tag/Nacht** (2019) – ? – Zeitraffer
-  - [ ] Auftrag oder freie Arbeit?
-  - [ ] Kunde?
+- [ ] **AthesiaIC 10 Award Ceremony** (2016) – Athesia – Eventfilm
+  - [ ] Kurztext (Ort, Anlass) fehlt.
+- [ ] **For Forest – Zeitraffer Tag/Nacht** (2019) – For Forest – Zeitraffer
 - [ ] **Zeitraffer & freie Arbeiten** (2012–13) – studiobaff (frei) – Zeitraffer, Film
-  - [ ] Überhaupt zeigen?
-  - [ ] Als Sammelprojekt oder weglassen?
-- [ ] **Brücke Ebenfurth – Gaussian Splat** (2026) – ÖBB – Gaussian Splat, Drohne
-  - [ ] Schreibweise: Ebenfurth (Ort) – „Erstzbrücke“ = Ersatzbrücke?
-  - [ ] Jahr 2026 bestätigen.
+  - [ ] Überhaupt zeigen? Als Sammelprojekt oder weglassen?
+- [ ] **Brücke Ebenfurth – Gaussian Splat** (2026) – ÖBB-Infrastruktur – Gaussian Splat, Drohne
+- [ ] **IVB – Panoramatour** (?) – IVB Innsbrucker Verkehrsbetriebe / Geoconsult – Panoramatour (360°)
+  - [ ] Jahr, Titel/Thema, Link zur Tour fehlen.
+- [ ] **Netz Niederösterreich – Fotomontagen** (?) – Netz Niederösterreich – Fotomontage
+  - [ ] Jahr, Thema (Leitung/Umspannwerk?), Bilder fehlen.
 
-## Ergänzungen bestehende Projekte
-- [ ] Ebreichsdorf: FPV-Video hochkant + Kurzfilm Mai 2023 als weitere Videos aufnehmen
-- [ ] Ebreichsdorf / Pottendorfer Linie: Rohmaterial (raw footage) nicht zeigen
-- [ ] Bahnhof Hall: Kunde, Jahr, Leistung
+## Bestehende Projekte
+- [x] Ebreichsdorf: FPV hochkant, Kurzfilm Mai 2023, Zeitraffer Pottendorfer Linie als weitere Videos
+- [x] Rohmaterial nicht zeigen
+- [ ] Bahnhof Hall: Jahr und Leistung (Kunde: ÖBB-Infrastruktur / ostertag ARCHITECTS)
 
 ## Kunden
-- [x] IBV → richtig **IVB** = Innsbrucker Verkehrsbetriebe und Stubaitalbahn GmbH
+- [x] IBV → IVB Innsbrucker Verkehrsbetriebe
 - [x] Geoconsult = Geoconsult Wien ZT Ges.m.b.H.
-- [x] Anzeigenamen übernehmen (ÖBB-Infrastruktur, ostertag ARCHITECTS …)?
-- [ ] Netz Niederösterreich: Projekte (Name · Jahr · Leistung · Link)
-- [ ] IVB: Projekte (Name · Jahr · Leistung · Link)
-- [ ] Kundenliste „Für“ ergänzen: ASFINAG, APG Austrian Power Grid, Geoconsult, STRABAG, Netz Niederösterreich, IVB
+- [x] Kurze Anzeigenamen
+- [x] Startseite Auswahl, eigene Seite „Kunden“ mit allen
+- [ ] 8 unsichere Schreibweisen in `kunden-alte-seite.md`
 
 ## Quellen
 - [ ] SmugMug: Screenshot der Organize-Struktur oder Teilen-Links
-- [ ] Panoramatouren (360°): Links
+- [ ] Panoramatouren (360°): Links (u. a. IVB)
 - [ ] Weitere SuperSplat-Szenen
 - [ ] Projekte 2024–2026 ohne Online-Medien
-- [ ] Neue Kategorie „Event & Livestream“ ok?
+- [x] Kategorie „Event & Livestream“

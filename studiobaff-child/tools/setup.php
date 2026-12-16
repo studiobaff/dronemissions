@@ -55,7 +55,7 @@ $projects = [
 		'bilder' => [ [ '15-01-2025_18-10-05', 'Verkaufsraum als 360°-Panorama', '360°: studiobaff' ] ] ],
 	'bahnhof-kirchberg' => [ 'jahr' => '2020', 'kunde' => $OI, 'leistung' => '3D-Visualisierung', 'cats' => [ 'infrastruktur', '3d' ], 'text' => 'Barrierefreier Umbau mit neuem Personentunnel und Liften.',
 		'bilder' => [ [ 'Bhf_Kirchberg_rev4_Take_5_1_CMP', 'Neues Stationsgebäude', $VI ] ] ],
-	'bahnhof-ebreichsdorf-eroeffnet' => [ 'video' => 'https://vimeo.com/836466744', 'jahr' => '2018–23', 'kunde' => $OI, 'leistung' => 'Visualisierung, Drohne, Baudoku', 'cats' => [ 'infrastruktur', '3d', 'photo' ], 'featured' => 1,
+	'bahnhof-ebreichsdorf-eroeffnet' => [ 'video' => 'https://vimeo.com/836466744', 'weitere' => [ 'https://vimeo.com/836466072', 'https://vimeo.com/825418913', 'https://vimeo.com/484194571' ], 'jahr' => '2018–23', 'kunde' => $OI, 'leistung' => 'Visualisierung, Drohne, Baudoku', 'cats' => [ 'infrastruktur', '3d', 'photo' ], 'featured' => 1,
 		'text' => 'Neue Trasse der Pottendorfer Linie: von den Planungsbildern 2018 bis zur fotografischen Dokumentation der Eröffnung 2023, am Boden und aus der Luft.',
 		'bilder' => [ [ 'DJI_0813', 'Bahnhof, Busbahnhof und Park-and-Ride aus der Luft', 'Drohne: studiobaff' ], [ '06_BHF_Ebreichsdorf_202309_0452-Bearbeitet', 'Bahnhofsgebäude mit Bahnsteigdach', $FO ], [ '06_BHF_Ebreichsdorf_202309_0361', 'Vorplatz und Zugang', $FO ], [ '06_BHF_Ebreichsdorf_202309_0490', 'Radboxen am Zugang', $FO ], [ 'Ebreichsdorf_v3_rev4_04_', 'Planungsvisualisierung 2018', $VI ] ] ],
 	'bahnhof-ebreichsdorf-eroeffnet-2' => [ 'jahr' => '2023', 'kunde' => $OI, 'leistung' => '3D-Visualisierung', 'cats' => [ 'infrastruktur', '3d' ], 'text' => 'Modernisierung zur barrierefreien Mobilitätsdrehscheibe in Vorarlberg.',
@@ -84,6 +84,8 @@ $projects = [
 		'bilder' => [ [ 'ST6N_Familie_HIRES_BR_1_0000_1', 'ST6N und ST6N junior', 'Produktvisualisierung: studiobaff · Hersteller: Hussl' ], [ 'ST6N_Familie_HIRES_BR_Magenta_1_0005_1', '', 'Produktvisualisierung: studiobaff · Hersteller: Hussl' ], [ 'ST6N_Familie_HIRES_snow0032', '', 'Produktvisualisierung: studiobaff · Hersteller: Hussl' ] ] ],
 	'2699' => [ 'jahr' => '2003', 'kunde' => 'ATV+ / Dirnberger Felice', 'leistung' => '3D-Logo, Visual Media', 'cats' => [ 'design', '3d' ], 'text' => 'Logo in 3D für den Start des ersten privaten österreichweiten Senders.',
 		'bilder' => [ [ 'wpid824-Atvplus-009', '', 'studiobaff' ], [ 'atvplusprint04fin_work', '', 'studiobaff' ] ] ],
+	// Bahnhof Hall: Kunde laut Florian (ostertag), Jahr und Leistung noch offen.
+	'oebb-bahnhof-hall' => [ 'jahr' => '', 'kunde' => $OI, 'leistung' => '', 'cats' => [ 'infrastruktur' ], 'bilder' => [] ],
 	// Ältere Doppel-Einträge: Felder setzen, aber nicht auf die Startseite.
 	'bahnhof-ebreichsdorf' => [ 'jahr' => '2018', 'kunde' => $OI, 'leistung' => '3D-Visualisierung', 'cats' => [ 'infrastruktur', '3d' ],
 		'bilder' => [ [ 'Ebreichsdorf_v3_rev4_04_', 'Übersicht', $VI ], [ 'Ebreichsdorf_v3_rev4_03_Vorplatz', 'Vorplatz', $VI ], [ 'Ebreichsdorf_v3_rev4_03_Bahnsteig', 'Bahnsteig', $VI ] ] ],
@@ -135,7 +137,7 @@ foreach ( $projects as $slug => $d ) {
 	if ( ! $write ) {
 		continue;
 	}
-	$meta = [ '_sb_jahr' => $d['jahr'], '_sb_kunde' => $d['kunde'], '_sb_leistung' => $d['leistung'], '_sb_beschreibung' => $d['text'] ?? '', '_sb_galerie' => implode( ',', $gal ), '_sb_featured' => ! empty( $d['featured'] ) ? '1' : '', '_sb_video' => $d['video'] ?? '' ];
+	$meta = [ '_sb_jahr' => $d['jahr'], '_sb_kunde' => $d['kunde'], '_sb_leistung' => $d['leistung'], '_sb_beschreibung' => $d['text'] ?? '', '_sb_galerie' => implode( ',', $gal ), '_sb_featured' => ! empty( $d['featured'] ) ? '1' : '', '_sb_video' => $d['video'] ?? '', '_sb_videos_weitere' => implode( "\n", $d['weitere'] ?? [] ) ];
 	foreach ( $meta as $k => $v ) {
 		if ( $v === '' ) {
 			continue;

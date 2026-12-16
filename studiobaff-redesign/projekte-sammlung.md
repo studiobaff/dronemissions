@@ -5,37 +5,38 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 
 **Kunde-Schreibweise (Florian):** Endkunde / Auftraggeber bzw. Partner, z. B. „ÖBB-Infrastruktur / Geoconsult“, „ÖBB-Infrastruktur / ostertag ARCHITECTS“. Geoconsult Wien ZT ist meist Partner (Zusammenarbeit) für ASFINAG, ÖBB-Infrastruktur und APG.
 
-## A. Neue Projekte (18)
+## A. Neue Projekte (17, davon 4 bestätigt)
 
-| # | Slug | Projekt | Jahr | Kunde | Leistung (Vorschlag) | Kategorien | Hauptvideo / Embed | weitere Videos | Offen |
+| # | Slug | Projekt | Jahr | Kunde | Leistung | Kategorien | Hauptvideo / Embed | weitere Videos | Status / offen |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB-Infrastruktur | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | Mit Geoconsult? Kunde: ÖBB direkt oder über Planer? Leistung bestätigen. Bahnhof „Enzersdorf“ = Enzersdorf an der Fischa? |
-| 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013 | ÖBB-Infrastruktur | 3D-Animation | infrastruktur, 3d | https://vimeo.com/63314440 | 813141102 | Auftraggeber (ÖBB / Ostertag?). Video 2023 gehört zum selben Projekt oder ist es ein neues (z. B. Drohne)? |
-| 3 | `bahnhof-lienz` | Der neue Bahnhof Lienz | 2019 | **?** | 3D-Animation, Film | infrastruktur, 3d | https://vimeo.com/334322140 | – | Kunde fehlt (ÖBB-Infrastruktur / ostertag ARCHITECTS?). |
-| 4 | `bahnhof-lustenau` | Der neue Bahnhof Lustenau | 2015–16 | **?** | 3D-Animation | infrastruktur, 3d | https://vimeo.com/173999218 | 122740550 | Kunde fehlt (ÖBB-Infrastruktur / ostertag ARCHITECTS?). |
-| 5 | `asfinag-s1-tunnel-donau-lobau` | S1 Tunnel Donau-Lobau | 2016 | ASFINAG | 3D-Animation, Erklärfilm | infrastruktur, 3d | https://vimeo.com/160916857 | 158902480 | Mit Geoconsult? Auftraggeber ASFINAG direkt? Welche Fassung zeigen (mit Sprecherin = Vorschlag)? |
-| 6 | `asfinag-oegg-nationalpark-karte` | ASFINAG / ÖGG – Nationalpark-Karte | 2021 | ASFINAG / ÖGG | Kartenanimation | infrastruktur, 3d | https://vimeo.com/627477471 | 626618431 | Mit Geoconsult? Gehört „Baustelleneinrichtung“ (vimeo.com/625159795, 2021-10-07, „Video zu Zwängen vor Ort“) dazu? Bezug zu S1 Lobau? |
-| 7 | `apg-zentralraum-ooe` | APG Zentralraum Oberösterreich | 2021 | APG Austrian Power Grid | Film, Zeitraffer, Drohne | infrastruktur, photo | https://vimeo.com/652586727 | 598905445, 586717325 | Mit Geoconsult? Leistung bestätigen (3D-Anteil?). Gehört „Linz Timelapse“ (vimeo.com/585838698, TL132) dazu? |
-| 8 | `anschlussstelle-stockerau-mitte` | Anschlussstelle Stockerau Mitte und Park-and-Ride | 2022 | ASFINAG und ÖBB-Infrastruktur | **?** | infrastruktur | https://vimeo.com/736902942 | – | Leistung (3D-Animation?) fehlt. |
-| 9 | `oebb-pottendorfer-linie-zeitraffer` | Pottendorfer Linie – Zeitraffer Infobox | 2020 | ÖBB-Infrastruktur | Zeitraffer | infrastruktur, photo | https://vimeo.com/484194571 | – | Zeitraum der Aufnahmen? Eigenes Projekt oder Teil von Ebreichsdorf/Pottendorfer Linie? |
-| 10 | `gueterzentrum-wien-sued` | Güterzentrum Wien Süd – Ausbaustufe 1 | 2015 | ÖBB-Infrastruktur / Geoconsult | Interaktive Tour, 3D | infrastruktur, 3d | https://vimeo.com/124553885 | – | ✅ bestätigt |
-| 11 | `bio-wipptal` | Bio Wipptal – Zeitraffer | 2015 | Bio Wipptal | Zeitraffer | photo | https://vimeo.com/136232162 | – | Welche der drei Fassungen ist die richtige? Zusammen mit Gossensass? Kurztext fehlt. |
-| 12 | `gossensass` | Gossensass | 2014 | **?** | **?** | infrastruktur | https://vimeo.com/86353881 | – | Inhalt, Kunde, Leistung fehlen. Bezug zu Bio Wipptal / Brennerbasistunnel? |
-| 13 | `mmg-mafraq-ghweifat-motorway` | MMG Mafraq–Ghweifat Motorway – PPP Proposal | 2011 | STRABAG | 3D-Animation | infrastruktur, 3d | https://vimeo.com/21695184 | – | ✅ bestätigt |
-| 14 | `oesgi-feier-hofburg` | ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg | 2011 | ÖSGI | Eventfilm, Mehrkamera | event | https://vimeo.com/61815521 | 61874164, 61815517, 61815516, 61815515, 61815514, 61812205, 61807527, 44506352 | Öffentlich zeigen oder nur intern? Neue Kategorie „Event & Livestream“ ok? Gehört „Hofburg Tanz Hiphop“ (2012) dazu? |
-| 15 | `athesia-ic-10-award` | AthesiaIC 10 Award Ceremony | 2016 | **?** | Eventfilm | event | https://vimeo.com/159062797 | – | Kunde (Athesia?), Ort, Leistung fehlen. Zeigen? |
-| 16 | `forforest-zeitraffer` | For Forest – Zeitraffer Tag/Nacht | 2019 | **?** | Zeitraffer | photo | https://vimeo.com/367978215 | – | Auftrag oder freie Arbeit? Kunde? |
-| 17 | `freie-zeitraffer` | Zeitraffer & freie Arbeiten | 2012–13 | studiobaff (frei) | Zeitraffer, Film | photo | https://vimeo.com/63176577 | 45096417, 48385379 | Überhaupt zeigen? Als Sammelprojekt oder weglassen? |
-| 18 | `ebenfurth-gaussian-splat` | Brücke Ebenfurth – Gaussian Splat | 2026 | ÖBB-Infrastruktur | Gaussian Splat, Drohne | spatial, infrastruktur | https://superspl.at/s?id=c4c7bc62 | – | Schreibweise: Ebenfurth (Ort) – „Erstzbrücke“ = Ersatzbrücke? Jahr 2026 bestätigen. |
+| 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB-Infrastruktur | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | alles beantwortet – Häkchen fehlt |
+| 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/63314440 | 813141102 | Video 2023 (BHf Lauterach 2023 03): gehört dazu, eigenes Projekt oder weglassen? |
+| 3 | `bahnhof-lienz` | Der neue Bahnhof Lienz | 2019 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation, Film | infrastruktur, 3d | https://vimeo.com/334322140 | – | alles beantwortet – Häkchen fehlt |
+| 4 | `bahnhof-lustenau` | Der neue Bahnhof Lustenau | 2015–16 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/173999218 | 122740550 | alles beantwortet – Häkchen fehlt |
+| 5 | `asfinag-s1-tunnel-donau-lobau` | S1 Tunnel Donau-Lobau | 2016–21 | ASFINAG / Geoconsult | 3D-Animation, Erklärfilm, Kartenanimation | infrastruktur, 3d | https://vimeo.com/160916857 | 627477471, 626618431, 625159795 | alles beantwortet – Häkchen fehlt |
+| 6 | `apg-zentralraum-ooe` | APG Zentralraum Oberösterreich | 2021 | APG Austrian Power Grid / Geoconsult | Konzept, Film, Videoschnitt, animierte Karte, Zeitraffer, Drohne | infrastruktur, photo, 3d | https://vimeo.com/652586727 | 598905445, 586717325, 585838698 | alles beantwortet – Häkchen fehlt |
+| 7 | `anschlussstelle-stockerau-mitte` | Anschlussstelle Stockerau Mitte und Park-and-Ride | 2022 | ASFINAG und ÖBB-Infrastruktur | **?** | infrastruktur | https://vimeo.com/736902942 | – | ✅ bestätigt – Leistung fehlt noch. |
+| 8 | `gueterzentrum-wien-sued` | Güterzentrum Wien Süd – Ausbaustufe 1 | 2015 | ÖBB-Infrastruktur / Geoconsult | Interaktive Tour, 3D | infrastruktur, 3d | https://vimeo.com/124553885 | – | ✅ bestätigt |
+| 9 | `bio-wipptal` | Bio Wipptal – Zeitraffer | 2015 | Bio Wipptal | Zeitraffer | photo | https://vimeo.com/136232162 | – | ✅ bestätigt |
+| 10 | `mmg-mafraq-ghweifat-motorway` | MMG Mafraq–Ghweifat Motorway – PPP Proposal | 2011 | STRABAG | 3D-Animation | infrastruktur, 3d | https://vimeo.com/21695184 | – | ✅ bestätigt |
+| 11 | `oesgi-feier-hofburg` | ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg | 2011 | ÖSGI | Eventfilm, Mehrkamera | event | https://vimeo.com/61815521 | 61874164, 61815517, 61815516, 61815515, 61815514, 61812205, 61807527, 44506352 | alles beantwortet – Häkchen fehlt |
+| 12 | `athesia-ic-10-award` | AthesiaIC 10 Award Ceremony | 2016 | Athesia | Eventfilm | event | https://vimeo.com/159062797 | – | Kurztext (Ort, Anlass) fehlt. |
+| 13 | `forforest-zeitraffer` | For Forest – Zeitraffer Tag/Nacht | 2019 | For Forest | Zeitraffer | photo | https://vimeo.com/367978215 | – | alles beantwortet – Häkchen fehlt |
+| 14 | `freie-zeitraffer` | Zeitraffer & freie Arbeiten | 2012–13 | studiobaff (frei) | Zeitraffer, Film | photo | https://vimeo.com/63176577 | 45096417, 48385379 | Überhaupt zeigen? Als Sammelprojekt oder weglassen? |
+| 15 | `ebenfurth-gaussian-splat` | Brücke Ebenfurth – Gaussian Splat | 2026 | ÖBB-Infrastruktur | Gaussian Splat, Drohne | spatial, infrastruktur | https://superspl.at/s?id=c4c7bc62 | – | alles beantwortet – Häkchen fehlt |
+| 16 | `ivb-panoramatour` | IVB – Panoramatour | **?** | IVB Innsbrucker Verkehrsbetriebe / Geoconsult | Panoramatour (360°) | spatial, infrastruktur | – | – | Jahr, Titel/Thema, Link zur Tour fehlen. |
+| 17 | `netz-noe-fotomontagen` | Netz Niederösterreich – Fotomontagen | **?** | Netz Niederösterreich | Fotomontage | infrastruktur, 3d, photo | – | – | Jahr, Thema (Leitung/Umspannwerk?), Bilder fehlen. |
+
+**Zusammengelegt / entfernt (Prüfformular 17.12.2026):** Nationalpark-Karte + Baustelleneinrichtung → Teil von S1 Lobau; Pottendorfer Zeitraffer → Ebreichsdorf; Gossensass → nicht zeigen; S1-Fassung ohne Untergrunderkundung → nicht zeigen.
 
 ## B. Ergänzungen zu bestehenden Projekten
 
 | Projekt (Slug) | Ergänzung | Quelle | Vorschlag |
 |---|---|---|---|
-| `bahnhof-ebreichsdorf-eroeffnet` | FPV-Video hochkant (vimeo.com/836466072), Kurzfilm Mai 2023 (vimeo.com/825418913) | Vimeo 2023 | als weitere Videos aufnehmen |
-| `bahnhof-ebreichsdorf-eroeffnet` | Rohmaterial Dawn (838014678) und Daytime (838013670) | Vimeo 2023-06-20, „raw footage“, Lizenzhinweis | **nicht zeigen** (Rohmaterial für Redaktionen) |
+| `bahnhof-ebreichsdorf-eroeffnet` | FPV-Video hochkant (836466072), Kurzfilm Mai 2023 (825418913), Zeitraffer Pottendorfer Linie 2020 (484194571) | Vimeo | ✅ in setup.php als weitere Videos |
+| `bahnhof-ebreichsdorf-eroeffnet` | Rohmaterial Dawn (838014678) und Daytime (838013670) | Vimeo 2023-06-20, „raw footage“ | ✅ nicht zeigen |
 | Pottendorfer Linie | „PODONOE Technischer Ausbau Footage“ (838014104) | Vimeo 2023-06-20 | Rohmaterial – nicht zeigen |
-| `oebb-bahnhof-hall` | Projekt existiert auf studiobaff.com, fehlt aber in `setup.php` (keine Kunde/Jahr-Angaben auf der Seite) | /portfolio/oebb-bahnhof-hall/ | Kunde, Jahr, Leistung von Florian |
+| `oebb-bahnhof-hall` | Kunde ÖBB-Infrastruktur / ostertag ARCHITECTS (Florian: „ostertag“), in setup.php ergänzt | Prüfformular | Jahr, Leistung fehlen |
 | `bahnhof-wampersdorf`, `bahnhof-hennersdorf-finished` | Video bereits in `setup.php` verknüpft | – | – |
 
 ## C. Doppel / Rohmaterial (nicht als eigenes Projekt)
@@ -47,7 +48,7 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 
 ## D. Vorgeschlagene neue Kategorie
 
-- `event` – **Event & Livestream** (ÖSGI-Feier Hofburg 2011, AthesiaIC Award 2016). Ist in `setup.php` ergänzt.
+- `event` – **Event & Livestream** (ÖSGI-Feier Hofburg 2011, AthesiaIC Award 2016) – ✅ bestätigt, in `setup.php` ergänzt.
 
 ## E. Fehlt noch – bitte von Florian (kurz: Projekt · Kunde · Jahr · Link)
 
