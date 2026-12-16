@@ -61,10 +61,12 @@ Abhaken = bestätigt. Antwort einfach dahinter schreiben (oder im Chat). Details
 - [ ] Bahnhof Hall: Kunde, Jahr, Leistung
 
 ## Kunden
-- [ ] IBV: voller Name
+- [x] IBV → richtig **IVB** = Innsbrucker Verkehrsbetriebe und Stubaitalbahn GmbH
+- [ ] Geoconsult: ZT GmbH (Puch/Hallein) oder Wien ZT Ges.m.b.H.?
+- [ ] Anzeigenamen übernehmen (ÖBB-Infrastruktur, ostertag ARCHITECTS …)?
 - [ ] Netz Niederösterreich: Projekte (Name · Jahr · Leistung · Link)
-- [ ] IBV: Projekte (Name · Jahr · Leistung · Link)
-- [ ] Kundenliste „Für“ ergänzen: ASFINAG, APG Austrian Power Grid, Geoconsult ZT, STRABAG, Netz Niederösterreich, IBV
+- [ ] IVB: Projekte (Name · Jahr · Leistung · Link)
+- [ ] Kundenliste „Für“ ergänzen: ASFINAG, APG Austrian Power Grid, Geoconsult ZT, STRABAG, Netz Niederösterreich, IVB
 
 ## Quellen
 - [ ] SmugMug: Screenshot der Organize-Struktur oder Teilen-Links

@@ -64,4 +64,5 @@
 - SmugMug: photoservice.studiobaff.com ist erreichbar, zeigt öffentlich aber keine Galerien. Login wird nicht
   über Claude gemacht (keine Passwörter). Offen: Galerieliste von Florian (Export/Screenshot von Organize oder Share-Links).
 - Bahnhof Hall (`oebb-bahnhof-hall`) existiert online, fehlt aber in `setup.php`.
+- Prüfformular mit Häkchen/Dropdowns: `projekte-pruefen.html`, als Artifact https://claude.ai/artifact/9sPfkaXLs9C2W5kdsG6qNH (privat); Antworten per „kopieren“ in den Chat. Checkliste: `projekte-checkliste.md`. Firmennamen geprüft (Sammlung Abschnitt F, IBV → IVB).
 - Noch offen: Panoramatouren, weitere SuperSplat-Szenen, Projekte 2024–2026 ohne Online-Medien.

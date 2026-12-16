@@ -9,15 +9,15 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 
 | # | Slug | Projekt | Jahr | Kunde | Leistung (Vorschlag) | Kategorien | Hauptvideo / Embed | weitere Videos | Offen |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | Mit Geoconsult ZT? Kunde: ÖBB direkt oder über Planer? Leistung bestätigen. Bahnhof „Enzersdorf“ = Enzersdorf an der Fischa? |
-| 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013 | ÖBB Infra (Bauherr laut Vimeo-Text) | 3D-Animation | infrastruktur, 3d | https://vimeo.com/63314440 | 813141102 | Auftraggeber (ÖBB / Ostertag?). Video 2023 gehört zum selben Projekt oder ist es ein neues (z. B. Drohne)? |
+| 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB Infra | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | Mit Geoconsult ZT? Kunde: ÖBB direkt oder über Planer? Leistung bestätigen. Bahnhof „Enzersdorf“ = Enzersdorf an der Fischa? |
+| 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013 | ÖBB Infra | 3D-Animation | infrastruktur, 3d | https://vimeo.com/63314440 | 813141102 | Auftraggeber (ÖBB / Ostertag?). Video 2023 gehört zum selben Projekt oder ist es ein neues (z. B. Drohne)? |
 | 3 | `bahnhof-lienz` | Der neue Bahnhof Lienz | 2019 | **?** | 3D-Animation, Film | infrastruktur, 3d | https://vimeo.com/334322140 | – | Kunde fehlt (ÖBB Infra / Ostertagarchitects?). |
 | 4 | `bahnhof-lustenau` | Der neue Bahnhof Lustenau | 2015–16 | **?** | 3D-Animation | infrastruktur, 3d | https://vimeo.com/173999218 | 122740550 | Kunde fehlt (ÖBB Infra / Ostertagarchitects?). |
 | 5 | `asfinag-s1-tunnel-donau-lobau` | S1 Tunnel Donau-Lobau | 2016 | ASFINAG | 3D-Animation, Erklärfilm | infrastruktur, 3d | https://vimeo.com/160916857 | 158902480 | Mit Geoconsult ZT? Auftraggeber ASFINAG direkt? Welche Fassung zeigen (mit Sprecherin = Vorschlag)? |
 | 6 | `asfinag-oegg-nationalpark-karte` | ASFINAG / ÖGG – Nationalpark-Karte | 2021 | ASFINAG / ÖGG | Kartenanimation | infrastruktur, 3d | https://vimeo.com/627477471 | 626618431 | Mit Geoconsult ZT? Gehört „Baustelleneinrichtung“ (vimeo.com/625159795, 2021-10-07, „Video zu Zwängen vor Ort“) dazu? Bezug zu S1 Lobau? |
 | 7 | `apg-zentralraum-ooe` | APG Zentralraum Oberösterreich | 2021 | APG Austrian Power Grid | Film, Zeitraffer, Drohne | infrastruktur, photo | https://vimeo.com/652586727 | 598905445, 586717325 | Mit Geoconsult ZT? Leistung bestätigen (3D-Anteil?). Gehört „Linz Timelapse“ (vimeo.com/585838698, TL132) dazu? |
-| 8 | `anschlussstelle-stockerau-mitte` | Anschlussstelle Stockerau Mitte | 2022 | **?** | **?** | infrastruktur | https://vimeo.com/736902942 | – | Mit Geoconsult ZT? Kunde (ASFINAG?), Leistung und Kurztext fehlen. |
-| 9 | `oebb-pottendorfer-linie-zeitraffer` | Pottendorfer Linie – Zeitraffer Infobox | 2020 | ÖBB | Zeitraffer | infrastruktur, photo | https://vimeo.com/484194571 | – | Zeitraum der Aufnahmen? Eigenes Projekt oder Teil von Ebreichsdorf/Pottendorfer Linie? |
+| 8 | `anschlussstelle-stockerau-mitte` | Anschlussstelle Stockerau Mitte und Park-and-Ride | 2022 | ASFINAG und ÖBB Infra | **?** | infrastruktur | https://vimeo.com/736902942 | – | Leistung (3D-Animation?) fehlt. |
+| 9 | `oebb-pottendorfer-linie-zeitraffer` | Pottendorfer Linie – Zeitraffer Infobox | 2020 | ÖBB Infra | Zeitraffer | infrastruktur, photo | https://vimeo.com/484194571 | – | Zeitraum der Aufnahmen? Eigenes Projekt oder Teil von Ebreichsdorf/Pottendorfer Linie? |
 | 10 | `gueterzentrum-wien-sued` | Güterzentrum Wien Süd – Ausbaustufe 1 | 2015 | ÖBB Infra / Geoconsult ZT | Interaktive Tour, 3D | infrastruktur, 3d | https://vimeo.com/124553885 | – | ✅ bestätigt |
 | 11 | `bio-wipptal` | Bio Wipptal – Zeitraffer | 2015 | **?** | Zeitraffer | photo | https://vimeo.com/136232162 | – | Kunde? Was ist Bio Wipptal? Welche der drei Fassungen ist die richtige? Zusammen mit Gossensass? |
 | 12 | `gossensass` | Gossensass | 2014 | **?** | **?** | infrastruktur | https://vimeo.com/86353881 | – | Inhalt, Kunde, Leistung fehlen. Bezug zu Bio Wipptal / Brennerbasistunnel? |
@@ -26,7 +26,7 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 | 15 | `athesia-ic-10-award` | AthesiaIC 10 Award Ceremony | 2016 | **?** | Eventfilm | event | https://vimeo.com/159062797 | – | Kunde (Athesia?), Ort, Leistung fehlen. Zeigen? |
 | 16 | `forforest-zeitraffer` | For Forest – Zeitraffer Tag/Nacht | 2019 | **?** | Zeitraffer | photo | https://vimeo.com/367978215 | – | Auftrag oder freie Arbeit? Kunde? |
 | 17 | `freie-zeitraffer` | Zeitraffer & freie Arbeiten | 2012–13 | studiobaff (frei) | Zeitraffer, Film | photo | https://vimeo.com/63176577 | 45096417, 48385379 | Überhaupt zeigen? Als Sammelprojekt oder weglassen? |
-| 18 | `ebenfurth-gaussian-splat` | Brücke Ebenfurth – Gaussian Splat | 2026 | ÖBB | Gaussian Splat, Drohne | spatial, infrastruktur | https://superspl.at/s?id=c4c7bc62 | – | Schreibweise: Ebenfurth (Ort) – „Erstzbrücke“ = Ersatzbrücke? Jahr 2026 bestätigen. |
+| 18 | `ebenfurth-gaussian-splat` | Brücke Ebenfurth – Gaussian Splat | 2026 | ÖBB Infra | Gaussian Splat, Drohne | spatial, infrastruktur | https://superspl.at/s?id=c4c7bc62 | – | Schreibweise: Ebenfurth (Ort) – „Erstzbrücke“ = Ersatzbrücke? Jahr 2026 bestätigen. |
 
 ## B. Ergänzungen zu bestehenden Projekten
 
@@ -57,8 +57,21 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 4. Projekte ohne Online-Medien (z. B. Fotoaufträge, UVP-Begleitung, Planausstellungen, Websites seit 2023)
 5. Jüngere Arbeiten 2024–2026 (Vimeo endet im Juni 2023)
 
-## F. Weitere Kunden (Florian, 16.12.2026) – noch ohne Projekte in der Liste
+## F. Kundenverzeichnis – Firmennamen geprüft (16.12.2026)
 
-- Netz Niederösterreich
-- IBV (voller Name offen)
-- Für die Kundenliste „Für“ (Startseite) vorgeschlagen: ASFINAG, APG Austrian Power Grid, Geoconsult ZT, STRABAG, Netz Niederösterreich, IBV
+Vorschlag: auf der Website den kurzen Anzeigenamen, im Impressum/Referenzblatt den Firmenbuchnamen.
+
+| Anzeige (Vorschlag) | Firmenbuchname | Quelle |
+|---|---|---|
+| ÖBB-Infrastruktur | ÖBB-Infrastruktur AG | allgemein bekannt, nicht neu geprüft |
+| ASFINAG | Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft | allgemein bekannt, nicht neu geprüft |
+| APG Austrian Power Grid | Austrian Power Grid AG (FN 177696v, Wien) | apg.at Impressum, Firmenbuch |
+| Netz Niederösterreich | Netz Niederösterreich GmbH (FN 268133p, Maria Enzersdorf) | Firmenbuch, evn.at |
+| IVB Innsbrucker Verkehrsbetriebe | Innsbrucker Verkehrsbetriebe und Stubaitalbahn GmbH (FN 37318f) | Firmenbuch, ivb.at – Abkürzung **IVB**, nicht IBV |
+| Geoconsult | Geoconsult ZT GmbH (FN 47056a, Puch bei Hallein) **oder** Geoconsult Wien ZT Gesellschaft m.b.H. (FN 132094g, Wien) | Firmenbuch – welche ist der Auftraggeber? |
+| ostertag ARCHITECTS | ostertag ARCHITECTS ZT GmbH (FN 408466k, Wien, seit 2014) | Firmenbuch – Schreibweise der Firma selbst: „ostertag ARCHITECTS“ |
+| STRABAG | STRABAG SE | allgemein bekannt, nicht neu geprüft |
+| ÖGG | Österreichische Gesellschaft für Geomechanik (Salzburg) | oegg.at |
+
+- Kundenliste „Für“ (Startseite), Vorschlag: ÖBB-Infrastruktur, ASFINAG, APG Austrian Power Grid, Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Geoconsult, ostertag ARCHITECTS, STRABAG, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt
+- Für Netz Niederösterreich und IVB fehlen noch Projekte.
