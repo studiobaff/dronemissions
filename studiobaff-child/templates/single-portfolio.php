@@ -58,6 +58,10 @@ while ( have_posts() ) :
 			<?php endif; ?>
 		</div>
 
+		<?php if ( $p['video'] ) : ?>
+			<div class="sb-video sb-bleed"><iframe src="<?php echo esc_url( $p['video'] ); ?>" title="<?php echo esc_attr( 'Film: ' . $p['titel'] ); ?>" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+		<?php endif; ?>
+
 		<?php if ( $p['embed'] ) : ?>
 			<div class="sb-embed sb-bleed"><iframe src="<?php echo esc_url( $p['embed'] ); ?>" title="<?php echo esc_attr( sb_t( 'Interaktiv ansehen' ) . ': ' . $p['titel'] ); ?>" loading="lazy" allow="fullscreen; xr-spatial-tracking" allowfullscreen></iframe></div>
 		<?php endif; ?>
@@ -68,7 +72,7 @@ while ( have_posts() ) :
 				foreach ( $p['galerie'] as $k => $att ) {
 					echo sb_figure( $att, 'sb-fig sb-bleed', 'sb-wide', $k > 0 ); // phpcs:ignore WordPress.Security.EscapeOutput
 				}
-				if ( ! $p['galerie'] && ! $p['embed'] ) {
+				if ( ! $p['galerie'] && ! $p['embed'] && ! $p['video'] ) {
 					echo '<div class="sb-ptype sb-bleed">' . esc_html( $p['claim'] ?: $p['titel'] ) . '</div>';
 				}
 				?>

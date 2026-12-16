@@ -48,7 +48,7 @@ $projects = [
 		'bilder' => [ [ '15-01-2025_18-10-05', 'Verkaufsraum als 360°-Panorama', '360°: studiobaff' ] ] ],
 	'bahnhof-kirchberg' => [ 'jahr' => '2020', 'kunde' => $OI, 'leistung' => '3D-Visualisierung', 'cats' => [ 'infrastruktur', '3d' ], 'text' => 'Barrierefreier Umbau mit neuem Personentunnel und Liften.',
 		'bilder' => [ [ 'Bhf_Kirchberg_rev4_Take_5_1_CMP', 'Neues Stationsgebäude', $VI ] ] ],
-	'bahnhof-ebreichsdorf-eroeffnet' => [ 'jahr' => '2018–23', 'kunde' => $OI, 'leistung' => 'Visualisierung, Drohne, Baudoku', 'cats' => [ 'infrastruktur', '3d', 'photo' ], 'featured' => 1,
+	'bahnhof-ebreichsdorf-eroeffnet' => [ 'video' => 'https://vimeo.com/836466744', 'jahr' => '2018–23', 'kunde' => $OI, 'leistung' => 'Visualisierung, Drohne, Baudoku', 'cats' => [ 'infrastruktur', '3d', 'photo' ], 'featured' => 1,
 		'text' => 'Neue Trasse der Pottendorfer Linie: von den Planungsbildern 2018 bis zur fotografischen Dokumentation der Eröffnung 2023, am Boden und aus der Luft.',
 		'bilder' => [ [ 'DJI_0813', 'Bahnhof, Busbahnhof und Park-and-Ride aus der Luft', 'Drohne: studiobaff' ], [ '06_BHF_Ebreichsdorf_202309_0452-Bearbeitet', 'Bahnhofsgebäude mit Bahnsteigdach', $FO ], [ '06_BHF_Ebreichsdorf_202309_0361', 'Vorplatz und Zugang', $FO ], [ '06_BHF_Ebreichsdorf_202309_0490', 'Radboxen am Zugang', $FO ], [ 'Ebreichsdorf_v3_rev4_04_', 'Planungsvisualisierung 2018', $VI ] ] ],
 	'bahnhof-ebreichsdorf-eroeffnet-2' => [ 'jahr' => '2023', 'kunde' => $OI, 'leistung' => '3D-Visualisierung', 'cats' => [ 'infrastruktur', '3d' ], 'text' => 'Modernisierung zur barrierefreien Mobilitätsdrehscheibe in Vorarlberg.',
@@ -57,14 +57,14 @@ $projects = [
 		'bilder' => [ [ 'Auhof_Website_Mockup_banner', 'Webshop auf Desktop und Smartphone', 'Webdesign & Umsetzung: studiobaff' ] ] ],
 	'weltapotheke' => [ 'jahr' => '2018–22', 'kunde' => 'Weltapotheke Wien', 'leistung' => 'Website, Webshop, Betreuung', 'cats' => [ 'web' ],
 		'bilder' => [ [ 'Weltapotheke_Website_Mockup_banner', 'Webshop auf Desktop und Smartphone', 'Webdesign & Umsetzung: studiobaff' ] ] ],
-	'bahnhof-wampersdorf' => [ 'jahr' => '2021', 'kunde' => 'Ostertagarchitects', 'leistung' => '3D-Modelling, Rendering', 'cats' => [ 'infrastruktur', '3d' ],
+	'bahnhof-wampersdorf' => [ 'video' => 'https://vimeo.com/712797290', 'jahr' => '2021', 'kunde' => 'Ostertagarchitects', 'leistung' => '3D-Modelling, Rendering', 'cats' => [ 'infrastruktur', '3d' ],
 		'bilder' => [ [ 'Bhf_Wampersdorf_rev2_Take1', 'Bahnsteigdach und Vorplatz', $VI ], [ 'Bhf_Wampersdorf_rev2_Take2', '', $VI ] ] ],
 	'oswaldschleife' => [ 'jahr' => '2021', 'kunde' => $OI, 'leistung' => '3D, Fotografie', 'cats' => [ 'infrastruktur', '3d', 'photo' ], 'text' => 'Verlängerung der Brücke für ein zusätzliches Gleis, neue Verkleidung, teilweise Gründach.',
 		'bilder' => [ [ 'Wittmayergasse_Rev5_Camera_8256x5504_21-01-09-09-1727', 'Verlängerte Brücke mit zusätzlichem Gleis', $VI ], [ 'Wittmayergasse_Rev5_Camera_8256x5504_21-01-09-09-1720', '', $VI ] ] ],
 	'oebb-wientalquerung' => [ 'jahr' => '2018', 'kunde' => $OI, 'leistung' => '3D, Fotografie', 'cats' => [ 'infrastruktur', '3d', 'photo' ], 'featured' => 1,
 		'text' => 'Rund 300 Meter lange neue Brücke der S80 über das Wiental – Visualisierung in reale Fotografie montiert.',
 		'bilder' => [ [ 'Verbindungsbahn-Bruecke-013c_CMP', 'Neue Brücke, in die Fotografie des Bestands montiert', 'Fotomontage: studiobaff' ], [ 'Verbindungsbahn-Bruecke-038_2_CMP', '', 'Fotomontage: studiobaff' ] ] ],
-	'bahnhof-hennersdorf-finished' => [ 'jahr' => '2015–18', 'kunde' => $OI, 'leistung' => '3D, Fotografie, Film', 'cats' => [ 'infrastruktur', '3d', 'photo' ],
+	'bahnhof-hennersdorf-finished' => [ 'video' => 'https://vimeo.com/327951876', 'jahr' => '2015–18', 'kunde' => $OI, 'leistung' => '3D, Fotografie, Film', 'cats' => [ 'infrastruktur', '3d', 'photo' ],
 		'text' => 'Ausbau der Pottendorfer Linie: Renderings in der Planung, Film und Fotografie nach Fertigstellung.',
 		'bilder' => [ [ 'BHF_Hennersdorf_BrickAW_005', 'Bahnhof Hennersdorf bei Nacht', $FO ], [ 'BHF_Hennersdorf_BrickAW_001', '', $FO ], [ 'BHF_Hennersdorf_BrickAW_003', '', $FO ], [ 'BHF_Hennerdorf_rev2.0.00_00_04_02', 'Standbild aus dem Projektfilm', 'Film: studiobaff' ], [ 'Hennersdorf_rev5.2_Dcol_Cam_1_Comp', 'Planungsvisualisierung', $VI ] ] ],
 	'bahnhof-achau' => [ 'jahr' => '2015', 'kunde' => $OI, 'leistung' => '3D-Visualisierung', 'cats' => [ 'infrastruktur', '3d' ],
@@ -128,7 +128,7 @@ foreach ( $projects as $slug => $d ) {
 	if ( ! $write ) {
 		continue;
 	}
-	$meta = [ '_sb_jahr' => $d['jahr'], '_sb_kunde' => $d['kunde'], '_sb_leistung' => $d['leistung'], '_sb_beschreibung' => $d['text'] ?? '', '_sb_galerie' => implode( ',', $gal ), '_sb_featured' => ! empty( $d['featured'] ) ? '1' : '' ];
+	$meta = [ '_sb_jahr' => $d['jahr'], '_sb_kunde' => $d['kunde'], '_sb_leistung' => $d['leistung'], '_sb_beschreibung' => $d['text'] ?? '', '_sb_galerie' => implode( ',', $gal ), '_sb_featured' => ! empty( $d['featured'] ) ? '1' : '', '_sb_video' => $d['video'] ?? '' ];
 	foreach ( $meta as $k => $v ) {
 		if ( $v === '' ) {
 			continue;

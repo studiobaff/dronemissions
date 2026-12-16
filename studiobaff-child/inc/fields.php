@@ -9,6 +9,7 @@ function sb_fields(): array {
 		'_sb_leistung'     => [ 'Leistung', 'text', 'kurz, z. B. Visualisierung, Drohne, Baudoku' ],
 		'_sb_beschreibung' => [ 'Kurzbeschreibung', 'textarea', '1–3 Sätze, erscheint oben in der Projektansicht' ],
 		'_sb_link'         => [ 'Link (live ansehen)', 'url', 'App, Panoramatour, Vimeo, SuperSplat …' ],
+		'_sb_video'        => [ 'Film (Vimeo/YouTube)', 'url', 'Adresse des Videos, z. B. https://vimeo.com/836466744 – wird als Player über den Bildern gezeigt' ],
 		'_sb_embed'        => [ 'Einbetten (iframe-Adresse)', 'url', 'optional: wird als interaktive Ansicht in der Projektseite gezeigt, z. B. https://superspl.at/s?id=…' ],
 		'_sb_claim'        => [ 'Text-Kachel', 'text', 'für Projekte ohne Bild: großer Satz auf der Startseiten-Kachel' ],
 		'_sb_featured'     => [ 'Auf der Startseite zeigen', 'checkbox', 'unter „Ausgewählte Arbeiten“ (Reihenfolge: Feld „Reihenfolge“ rechts bei Seiten-Attribute, sonst neueste zuerst)' ],

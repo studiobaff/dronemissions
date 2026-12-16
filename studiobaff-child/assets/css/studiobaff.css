@@ -110,6 +110,8 @@ body.sb-page .main-content>.row{padding:0!important}
 .sb-pdesc p{font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:52ch}
 .sb-gallery .sb-fig{margin-bottom:clamp(28px,4vw,56px)}
 .sb-gallery img{height:auto;max-height:92vh}
+.sb-video{margin-bottom:clamp(28px,4vw,56px);background:#000}
+.sb-video iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;max-height:92vh;border:0}
 .sb-embed{margin-bottom:clamp(28px,4vw,56px)}
 .sb-embed iframe{display:block;width:100%;height:min(80vh,820px);border:0;background:#111}
 .sb-ptype{background:var(--sb-acc);color:#fff;min-height:60vh;display:flex;align-items:flex-end;padding:clamp(24px,4vw,48px);font-family:var(--sb-serif);font-size:clamp(48px,9vw,140px);line-height:.95;margin-bottom:clamp(28px,4vw,56px)}

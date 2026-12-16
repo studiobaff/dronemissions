@@ -78,6 +78,7 @@ function sb_project( int $id ): array {
 		'claim'    => $m( '_sb_claim' ),
 		'link'     => $m( '_sb_link' ),
 		'embed'    => $m( '_sb_embed' ),
+		'video'    => sb_video_src( $m( '_sb_video' ) ),
 		'featured' => (bool) $m( '_sb_featured' ),
 		'terms'    => is_array( $terms ) ? $terms : [],
 		'thumb'    => $thumb ?: ( $gal[0] ?? 0 ),
@@ -98,6 +99,17 @@ function sb_project_ids(): array {
 	}
 	arsort( $sort, SORT_NUMERIC );
 	return $ids = array_keys( $sort );
+}
+
+/** Vimeo-/YouTube-Adresse in eine Player-Adresse umwandeln. */
+function sb_video_src( string $url ): string {
+	if ( preg_match( '~vimeo\.com/(?:video/)?(\d+)(?:/(\w+))?~', $url, $m ) ) {
+		return 'https://player.vimeo.com/video/' . $m[1] . ( ! empty( $m[2] ) ? '?h=' . $m[2] . '&' : '?' ) . 'dnt=1&title=0&byline=0&portrait=0';
+	}
+	if ( preg_match( '~(?:youtu\.be/|youtube\.com/(?:watch\?v=|embed/|shorts/))([\w-]{11})~', $url, $m ) ) {
+		return 'https://www.youtube-nocookie.com/embed/' . $m[1] . '?rel=0';
+	}
+	return '';
 }
 
 /** Credit eines Bildes (Feld „Credit“ in der Mediathek). */
