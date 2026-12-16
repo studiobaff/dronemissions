@@ -12,7 +12,14 @@ defined( 'ABSPATH' ) || exit;
  * [sb_index titel="Projektverzeichnis"]
  * [sb_clients titel="Für"]ÖBB Infrastruktur, Ostertagarchitects, …[/sb_clients]
  * [sb_profile titel="Profil" zahl="25+" label="Jahre Projekterfahrung"]Absätze …[/sb_profile]
- * [sb_contact titel="Sie wollen Ihr Projekt <em>sichtbar</em> machen?" button="Kontakt aufnehmen →" link="/contact/"]Text[/sb_contact]
+ * [sb_contact titel="Sie wollen Ihr Projekt <em>sichtbar</em> machen?" button="Kontakt aufnehmen →" link="/contact/" ton="akzent" adresse="ja"]Text[/sb_contact]
+ *
+ * Kapitel (Startseite als Folge bildschirmfüllender Slides, rechts Kapitelpunkte):
+ * [sb_slide name="Haltung" ton="schwarz"] … beliebige Bausteine … [/sb_slide]   ton: weiss | schwarz | grau | akzent
+ * [sb_teaser titel="Was wir tun" link="/leistungen/" rechts="Alle Leistungen →"]Eine Leistung pro Zeile[/sb_teaser]
+ *
+ * Unterseiten:
+ * [sb_pagetitle intro="Einleitungssatz"]Leistungen[/sb_pagetitle]
  */
 
 const SB_INLINE = [ 'em' => [], 'span' => [], 'br' => [], 'strong' => [] ];
@@ -151,11 +158,61 @@ add_shortcode( 'sb_profile', function ( $a, $c = '' ) {
 } );
 
 add_shortcode( 'sb_contact', function ( $a, $c = '' ) {
-	$a = shortcode_atts( [ 'titel' => 'Sie wollen Ihr Projekt <em>sichtbar</em> machen?', 'button' => 'Kontakt aufnehmen →', 'link' => '/contact/' ], $a );
+	$a = shortcode_atts( [
+		'titel'   => 'Sie wollen Ihr Projekt <em>sichtbar</em> machen?',
+		'button'  => 'Kontakt aufnehmen →',
+		'link'    => '/contact/',
+		'ton'     => 'schwarz',
+		'adresse' => '',
+		'anschrift' => 'studiobaff.com OG<br>Gentzgasse 6/17<br>1180 Wien',
+		'telefon' => '+43 1 952 1930',
+		'email'   => 'office@studiobaff.com',
+	], $a );
+	$blau = in_array( $a['ton'], [ 'akzent', 'blau' ], true );
+	$seite = $a['adresse'] !== '';
+	$btn  = $a['button'] !== '' && $a['link'] !== '' ? sprintf( '<a class="sb-btn%s" href="%s">%s</a>', $blau ? ' sb-inv' : '', esc_url( $a['link'] ), esc_html( $a['button'] ) ) : '';
+	$adr  = '';
+	if ( $seite ) {
+		$tel  = preg_replace( '/[^\d+]/', '', $a['telefon'] );
+		$adr  = '<div class="sb-adr">'
+			. '<div><span>' . esc_html( sb_t( 'Adresse' ) ) . '</span><p>' . wp_kses( $a['anschrift'], SB_INLINE ) . '</p></div>'
+			. '<div><span>' . esc_html( sb_t( 'Telefon' ) ) . '</span><p><a href="tel:' . esc_attr( $tel ) . '">' . esc_html( $a['telefon'] ) . '</a></p></div>'
+			. '<div><span>E-Mail</span><p><a href="mailto:' . esc_attr( antispambot( $a['email'] ) ) . '">' . esc_html( antispambot( $a['email'] ) ) . '</a></p></div></div>';
+	}
 	return sprintf(
-		'<div class="sb sb-dark sb-ct" id="kontakt"><div class="sb-w"><h2>%s</h2><p>%s</p><a class="sb-btn" href="%s">%s</a></div></div>',
-		wp_kses( $a['titel'], SB_INLINE ), esc_html( wp_strip_all_tags( (string) $c ) ), esc_url( $a['link'] ), esc_html( $a['button'] )
+		'<div class="sb %1$s sb-ct%2$s" id="kontakt"><div class="sb-w"><%5$s>%3$s</%5$s><p>%4$s</p>%6$s%7$s</div></div>',
+		$blau ? 'sb-acc' : 'sb-dark', $seite ? ' sb-ctpage' : '',
+		wp_kses( $a['titel'], SB_INLINE ), esc_html( wp_strip_all_tags( (string) $c ) ), $seite ? 'h1' : 'h2', $btn, $adr
 	);
+} );
+
+/* Kapitel: bildschirmfüllende Slides mit eigenem Hintergrund */
+const SB_TON = [ 'weiss' => '', 'schwarz' => 'sb-dark', 'grau' => 'sb-soft', 'akzent' => 'sb-acc', 'blau' => 'sb-acc' ];
+
+add_shortcode( 'sb_slide', function ( $a, $c = '' ) {
+	$a    = shortcode_atts( [ 'name' => '', 'ton' => 'weiss' ], $a );
+	$c    = preg_replace( '#^\s*</p>|<p>\s*$|<p>\s*</p>#', '', trim( (string) $c ) );
+	$inner = do_shortcode( shortcode_unautop( $c ) );
+	$typ  = str_contains( $inner, 'sb-hero' ) ? ' sb-slide-hero' : '';
+	return sprintf(
+		'<section class="sb sb-slide %s%s"%s>%s</section>',
+		esc_attr( SB_TON[ $a['ton'] ] ?? '' ), $typ, $a['name'] !== '' ? ' data-ch="' . esc_attr( $a['name'] ) . '"' : '', $inner
+	);
+} );
+
+add_shortcode( 'sb_teaser', function ( $a, $c = '' ) {
+	$a     = shortcode_atts( [ 'titel' => 'Was wir tun', 'link' => '/leistungen/', 'rechts' => 'Alle Leistungen →' ], $a );
+	$items = '';
+	foreach ( sb_lines( $c ) as $line ) {
+		$t      = trim( explode( '|', $line )[0] );
+		$items .= $t !== '' ? '<li><a href="' . esc_url( $a['link'] ) . '">' . esc_html( $t ) . '</a></li>' : '';
+	}
+	return '<div class="sb sb-w">' . sb_head( $a['titel'], $a['rechts'], $a['link'] ) . '<ul class="sb-tsvc">' . $items . '</ul></div>';
+} );
+
+add_shortcode( 'sb_pagetitle', function ( $a, $c = '' ) {
+	$a = shortcode_atts( [ 'intro' => '' ], $a );
+	return '<div class="sb sb-w sb-pg"><h1>' . sb_inline( $c ) . '</h1>' . ( $a['intro'] !== '' ? '<p class="sb-intro">' . esc_html( $a['intro'] ) . '</p>' : '' ) . '</div>';
 } );
 
 /* WPBakery: dieselben Bausteine als Elemente im Page Builder */
@@ -178,5 +235,21 @@ add_action( 'vc_before_init', function () {
 	];
 	foreach ( $els as $base => [ $name, $params ] ) {
 		vc_map( [ 'name' => $name, 'base' => $base, 'category' => $cat, 'params' => $params, 'show_settings_on_create' => true ] );
+	}
+	// Kapitel als Container, in den die anderen Bausteine gezogen werden
+	vc_map( [
+		'name'                    => 'Kapitel (Slide)',
+		'base'                    => 'sb_slide',
+		'category'                => $cat,
+		'is_container'            => true,
+		'content_element'         => true,
+		'as_parent'               => [ 'except' => 'sb_slide' ],
+		'js_view'                 => 'VcColumnView',
+		'show_settings_on_create' => true,
+		'params'                  => [ $f( 'textfield', 'name', 'Name (erscheint bei den Kapitelpunkten)' ), $f( 'dropdown', 'ton', 'Hintergrund', [ 'value' => [ 'Weiß' => 'weiss', 'Schwarz' => 'schwarz', 'Grau' => 'grau', 'Akzentfarbe' => 'akzent' ] ] ) ],
+	] );
+	if ( class_exists( 'WPBakeryShortCodesContainer' ) && ! class_exists( 'WPBakeryShortCode_Sb_Slide' ) ) {
+		// Von WPBakery für Container verlangt (bedingte Klassendeklaration).
+		class WPBakeryShortCode_Sb_Slide extends WPBakeryShortCodesContainer {} // phpcs:ignore
 	}
 } );

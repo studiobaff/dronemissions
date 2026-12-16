@@ -25,6 +25,9 @@ const SB_EN = [
 	'Projekte filtern'         => 'Filter projects',
 	'Vorheriges Projekt'       => 'Previous project',
 	'Nächstes Projekt (Taste)' => 'Next project',
+	'Adresse'                  => 'Address',
+	'Telefon'                  => 'Phone',
+	'Kapitel'                  => 'Chapters',
 ];
 
 add_action( 'init', function () {

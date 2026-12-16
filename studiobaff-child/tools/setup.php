@@ -163,15 +163,10 @@ foreach ( $new as [ $title, $slug, $meta, $c ] ) {
 	}
 }
 
-/* 5. Startseite als Entwurf */
+/* 5. Startseite (Kapitel als Slides) und Unterseiten – alles als Entwurf */
 $hero = $find( 'BHF_Hennersdorf_BrickAW_005' );
 $img  = fn( $f ) => $find( $f );
-$home = <<<HTML
-[sb_hero bild="{$hero}" lead="Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen." info="Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero]
-
-[sb_statement]Wir finden Bilder für das, was <span>speziell, neu oder schwer zu fassen ist</span> – und machen es verständlich.[/sb_statement]
-
-[sb_services titel="Was wir tun"]
+$services = <<<TXT
 Infrastruktur & öffentlicher Raum | Bahnhöfe, Trassen, Brücken, Straßen, Leitungen. Wir betreuen UVP-Verfahren visuell und gestalten Planausstellungen und Bürgerbeteiligung. | {$img('Wittmayergasse_Rev5_Camera_8256x5504_21-01-09-09-1727')}
 Fotografie, Video & Drohne | Architektur, Baustellen, Produkte, Luftaufnahmen, Events und Livestreams. | {$img('DJI_0813')}
 Spatial Capture & 360° | Panoramen auch aus der Luft, Photogrammetrie, Gaussian Splats, Vorher-nachher-Vergleiche. | {$img('15-01-2025_18-10-05')}
@@ -179,39 +174,83 @@ Spatial Capture & 360° | Panoramen auch aus der Luft, Photogrammetrie, Gaussian
 Web-Apps, Websites & Shops | Museumsanwendungen, KI-Apps, Onlineshops – gebaut und betreut. | {$img('Weltapotheke_Website_Mockup_banner')}
 Grafik & Typografie | Plakate, Logos, Erscheinungsbilder. Unser Ursprung. | {$img('Reel_009')}
 Kommunikation & Konzept | Inhalte ordnen, Geschichten finden, Komplexes verständlich machen. | {$img('Ebreichsdorf_v3_rev4_04_')}
-[/sb_services]
+TXT;
+$titles   = implode( "\n", array_map( fn( $l ) => trim( explode( '|', $l )[0] ), explode( "\n", $services ) ) );
+$intro    = 'Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.';
+$cta      = 'Sie wollen Ihr Projekt <em>sichtbar</em> machen?';
 
-[sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="#verzeichnis"]
+$pages = [
+	'home' => [ 'Home – Neu 2026', 3356, <<<HTML
+[sb_slide name="Start"][sb_hero bild="{$hero}" lead="Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen." info="Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero][/sb_slide]
+
+[sb_slide name="Haltung" ton="schwarz"][sb_statement]Wir finden Bilder für das, was <span>speziell, neu oder schwer zu fassen ist</span> – und machen es verständlich.[/sb_statement][/sb_slide]
+
+[sb_slide name="Leistungen"][sb_teaser titel="Was wir tun" link="/leistungen/" rechts="Alle Leistungen →"]
+{$titles}
+[/sb_teaser][/sb_slide]
+
+[sb_slide name="Arbeiten" ton="grau"][sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="/projekte/"][/sb_slide]
+
+[sb_slide name="Kontakt" ton="akzent"][sb_contact titel="{$cta}" button="Kontakt aufnehmen →" link="/contact/" ton="akzent"]{$intro}[/sb_contact][/sb_slide]
+HTML ],
+	'leistungen' => [ 'Leistungen – Neu 2026', 0, <<<HTML
+[sb_pagetitle intro="Sieben Bereiche, ein Ziel: Vorhaben verständlich machen – vom ersten Rendering bis zur Luftaufnahme der Eröffnung."]Leistungen[/sb_pagetitle]
+
+[sb_services titel=""]
+{$services}
+[/sb_services]
+HTML ],
+	'projekte' => [ 'Projekte – Neu 2026', 0, <<<HTML
+[sb_pagetitle]Projekte[/sb_pagetitle]
 
 [sb_index titel="Projektverzeichnis"]
 
 [sb_clients titel="Für"]ÖBB Infrastruktur, Ostertagarchitects, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günter Eder, ATV+[/sb_clients]
+HTML ],
+	'profil' => [ 'Profil – Neu 2026', 0, <<<HTML
+[sb_pagetitle]Profil[/sb_pagetitle]
 
-[sb_profile titel="Profil" zahl="25+" label="Jahre Projekterfahrung"]
+[sb_profile titel="" zahl="25+" label="Jahre Projekterfahrung"]
 studiobaff ist ein kleines Studio in Wien. Wir kommen aus Grafik, Typografie und Architekturvisualisierung – heute begleiten wir vor allem Infrastrukturvorhaben, vom ersten Rendering bis zur Luftaufnahme der Eröffnung.
 
 Dazu kommen Fotografie, 360°-Räume und digitale Anwendungen, zuletzt eine KI-App für ein Museum. Ein Team, ein Ansprechpartner, vom Konzept bis zur Umsetzung.
 [/sb_profile]
+HTML ],
+	'kontakt' => [ 'Kontakt – Neu 2026', 0, <<<HTML
+[sb_contact titel="{$cta}" button="" ton="akzent" adresse="ja"]{$intro}[/sb_contact]
+HTML ],
+];
 
-[sb_contact titel="Sie wollen Ihr Projekt <em>sichtbar</em> machen?" button="Kontakt aufnehmen →" link="/contact/"]Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.[/sb_contact]
-HTML;
-
-$draft = get_post( 3356 );
-$page  = [ 'post_type' => 'page', 'post_status' => 'draft', 'post_title' => 'Home – Neu 2026', 'post_content' => $home ];
-if ( $draft && $draft->post_type === 'page' ) {
-	$page['ID']          = 3356;
-	$page['post_status'] = $draft->post_status === 'publish' ? 'publish' : $draft->post_status;
-	$log( 'Startseiten-Entwurf 3356 befüllen (Status bleibt: ' . $page['post_status'] . ')' );
-} else {
-	$log( 'Startseiten-Entwurf neu anlegen' );
-}
-if ( $write ) {
-	$id = wp_insert_post( wp_slash( $page ), true );
-	if ( ! is_wp_error( $id ) ) {
-		update_post_meta( $id, '_wp_page_template', 'templates/page-studiobaff.php' );
-		update_post_meta( $id, '_wpb_vc_js_status', 'false' ); // im klassischen Editor öffnen
-		$log( 'Vorschau: ' . get_preview_post_link( $id ) );
+foreach ( $pages as $key => [ $title, $fixed, $content ] ) {
+	$page = [ 'post_type' => 'page', 'post_status' => 'draft', 'post_title' => $title, 'post_content' => $content ];
+	$old  = $fixed ? get_post( $fixed ) : null;
+	if ( ! $old || $old->post_type !== 'page' ) {
+		$found = get_posts( [ 'post_type' => 'page', 'post_status' => 'any', 'meta_key' => '_sb_setup', 'meta_value' => $key, 'numberposts' => 1 ] );
+		$old   = $found[0] ?? null;
 	}
+	if ( $old ) {
+		if ( $old->post_status === 'publish' && ! $fixed ) {
+			$log( "$title ist schon veröffentlicht – bleibt unverändert" );
+			continue;
+		}
+		$page['ID']          = $old->ID;
+		$page['post_status'] = $old->post_status;
+		$log( "$title (ID {$old->ID}) befüllen – Status bleibt: {$old->post_status}" );
+	} else {
+		$log( "$title neu als Entwurf anlegen" );
+	}
+	if ( ! $write ) {
+		continue;
+	}
+	$id = wp_insert_post( wp_slash( $page ), true );
+	if ( is_wp_error( $id ) ) {
+		WP_CLI::warning( $id->get_error_message() );
+		continue;
+	}
+	update_post_meta( $id, '_sb_setup', $key );
+	update_post_meta( $id, '_wp_page_template', 'templates/page-studiobaff.php' );
+	update_post_meta( $id, '_wpb_vc_js_status', 'false' ); // im klassischen Editor öffnen
+	$log( '  Vorschau: ' . get_preview_post_link( $id ) );
 }
 
 WP_CLI::success( $write ? 'Fertig.' : 'Probelauf beendet – mit „schreiben“ ausführen, um zu speichern.' );

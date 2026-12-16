@@ -11,7 +11,12 @@ Typografisches Layout für studiobaff.com auf Basis von Salient. Salient bleibt 
 - **Credit-Feld** in der Mediathek (Bildunterschrift = WordPress-Feld „Beschriftung“).
 - **Bausteine** für Seiten – als Shortcodes und als WPBakery-Elemente (Kategorie „studiobaff“):
   `[sb_hero]`, `[sb_statement]`, `[sb_services]`, `[sb_featured]`, `[sb_index]`, `[sb_clients]`,
-  `[sb_profile]`, `[sb_contact]`, `[sb_head]` – Beispiele in `inc/shortcodes.php`.
+  `[sb_profile]`, `[sb_contact]`, `[sb_head]`, `[sb_teaser]`, `[sb_pagetitle]` – Beispiele in `inc/shortcodes.php`.
+- **Kapitel als Slides**: `[sb_slide name="Haltung" ton="schwarz"]…[/sb_slide]` (WPBakery: „Kapitel (Slide)“,
+  andere Bausteine hineinziehen). Jedes Kapitel füllt den Bildschirm, hat einen eigenen Hintergrund
+  (weiß, schwarz, grau, Akzentfarbe), rastet am Desktop beim Scrollen leicht ein, rechts erscheinen Kapitelpunkte.
+- **Akzentfarbe** unter *Design → Customizer → Farben → studiobaff Akzentfarbe*. Die Textfarbe darauf
+  (weiß oder schwarz) wird automatisch gewählt.
 - **Seitenvorlagen** „studiobaff – volle Breite“ und „studiobaff – Teaser (schwarz)“ (nur Logo, Headline, Footer – als Übergangs-Startseite: neue Seite mit dieser Vorlage anlegen und unter *Einstellungen → Lesen* als Startseite wählen).
 - **REST-API**: Portfolio, Projekt-Kategorien und Felder sind freigegeben (`/wp-json/wp/v2/portfolio`),
   damit neue Projekte auch per App-Passwort angelegt werden können.
@@ -40,9 +45,15 @@ Typografisches Layout für studiobaff.com auf Basis von Salient. Salient bleibt 
 
    Es füllt die bestehenden Projekte (Kunde, Jahr, Leistung, Bilder, Unterschriften, Credits),
    legt Art-O-Mat Plus und den Gaussian Splat als **Entwurf** an und befüllt „Home – Neu 2026“
-   (ID 3356) als **Entwurf**. Es löscht und veröffentlicht nichts; vorhandene Werte bleiben.
+   (ID 3356, fünf Kapitel) als **Entwurf**. Dazu kommen vier neue Entwürfe für die Unterseiten:
+   „Leistungen – Neu 2026“, „Projekte – Neu 2026“ (Verzeichnis + Kunden), „Profil – Neu 2026“ und
+   „Kontakt – Neu 2026“ (mit Adresse). Es löscht und veröffentlicht nichts; vorhandene Werte bleiben,
+   die bestehenden Seiten Leistungen, Projekte, Profil und Kontakt werden nicht angefasst.
    Ohne WP-CLI: Felder im Portfolio-Editor von Hand ausfüllen.
 5. „Home – Neu 2026“ in der Vorschau prüfen, dann unter *Einstellungen → Lesen* als Startseite wählen.
+6. Unterseiten umstellen, ohne dass sich Adressen ändern: Inhalt des jeweiligen Entwurfs kopieren,
+   in die bestehende Seite (/leistungen/, /projekte/, /profil/, /contact/) einfügen und dort die Vorlage
+   „studiobaff – volle Breite“ wählen. Der alte Inhalt bleibt als Revision erhalten.
 
 ## Neues Projekt anlegen
 

@@ -56,3 +56,12 @@
 - Teaser (schwarz, nur Logo/Headline/Footer): `teaser.html`, Artifact https://claude.ai/artifact/1ZYD6TnZ5yZjpmcyu5afqW,
   im Child-Theme als Vorlage `templates/page-teaser.php`.
 - Offen: Kapitel-/Unterseitenstruktur ins Child-Theme übertragen (aktuell dort noch eine lange Startseite).
+
+## 16.12.2026 spätabends – Kapitel im Child-Theme (v1.1.0)
+
+- Neu: `[sb_slide]` (WPBakery-Container „Kapitel (Slide)“), `[sb_teaser]`, `[sb_pagetitle]`, `[sb_contact ton="akzent" adresse="ja"]`.
+- Kapitelpunkte + Einrasten per JS (`assets/js/studiobaff.js`), `scroll-padding-top` = Salient-Headerhöhe.
+- `tools/setup.php` legt Startseite (5 Kapitel) und vier Unterseiten-Entwürfe an (Merkmal `_sb_setup`), bestehende Seiten bleiben unberührt.
+- Akzentfarbe im Customizer (`sb_accent`), Textfarbe darauf automatisch.
+- Lokal getestet: 1440 und 390 px, keine JS-/PHP-Fehler, kein seitliches Scrollen.
+- **Offen: Farbe.** Florian mag das Blau nicht. Varianten in `farbvarianten.png` (Schwarz, Signalorange, Tannengrün, Sand). Bei Sand: Hover-Farbe der Leistungsliste und aktiver Kapitelpunkt brauchen eine dunklere Ersatzfarbe.
