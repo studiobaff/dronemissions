@@ -56,3 +56,9 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 3. SmugMug-Galerien: öffentliche oder „nicht gelistete“ Galerie-Links (kein Passwort!)
 4. Projekte ohne Online-Medien (z. B. Fotoaufträge, UVP-Begleitung, Planausstellungen, Websites seit 2023)
 5. Jüngere Arbeiten 2024–2026 (Vimeo endet im Juni 2023)
+
+## F. Weitere Kunden (Florian, 16.12.2026) – noch ohne Projekte in der Liste
+
+- Netz Niederösterreich
+- IBV (voller Name offen)
+- Für die Kundenliste „Für“ (Startseite) vorgeschlagen: ASFINAG, APG Austrian Power Grid, Geoconsult ZT, STRABAG, Netz Niederösterreich, IBV
