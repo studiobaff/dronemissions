@@ -41,3 +41,11 @@
 4. Projektverzeichnis als kleiner Shortcode im Child-Theme (WP_Query auf `portfolio`),
    neue Projekte erscheinen automatisch. „Startseite“-Kategorie/Tag für kuratierte Auswahl.
 5. Startseite mit WPBakery-Zeilen nachbauen (Nectar Slider entfällt), Entwurfsseite 3356 nutzen.
+
+## Child-Theme (16.12.2026)
+- Ordner `studiobaff-child/`, fertiges ZIP `studiobaff-child.zip` (Installation: siehe `studiobaff-child/README.md`).
+- Lokal getestet (WP 7.3-alpha, PHP 8.3, Salient-Platzhalter): keine PHP-Fehler, Startseite, Verzeichnis-Filter,
+  Projektansicht, Pfeiltasten, REST-Anlage von Projekten (201) funktionieren; Desktop + 390 px ohne Querscrollen.
+- Nicht getestet: echtes Salient 18.2.1 (kommerziell, nicht verfügbar) → Live-Vorschau vor Aktivierung.
+- `tools/setup.php` (WP-CLI, Probelauf ohne Argument, speichern mit `schreiben`): Felder, Galerien, Credits,
+  neue Projekte als Entwurf, Startseite 3356 als Entwurf.

@@ -1,0 +1,182 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+
+/*
+ * Bausteine für Seiten. Funktionieren im klassischen Editor, in Gutenberg (Shortcode-Block)
+ * und in WPBakery (eigene Elemente unter „studiobaff“).
+ *
+ * [sb_hero bild="123" lead="…" info="…"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero]
+ * [sb_statement]Wir finden Bilder für das, was <span>speziell …</span> – und machen es verständlich.[/sb_statement]
+ * [sb_services titel="Was wir tun"]Titel | Text | Bild-ID (eine Zeile pro Leistung)[/sb_services]
+ * [sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="/projekte/"]
+ * [sb_index titel="Projektverzeichnis"]
+ * [sb_clients titel="Für"]ÖBB Infrastruktur, Ostertagarchitects, …[/sb_clients]
+ * [sb_profile titel="Profil" zahl="25+" label="Jahre Projekterfahrung"]Absätze …[/sb_profile]
+ * [sb_contact titel="Sie wollen Ihr Projekt <em>sichtbar</em> machen?" button="Kontakt aufnehmen →" link="/contact/"]Text[/sb_contact]
+ */
+
+const SB_INLINE = [ 'em' => [], 'span' => [], 'br' => [], 'strong' => [] ];
+
+/** Inhalt aus Editor/WPBakery säubern: Absatz-Tags weg, Zeilen behalten. */
+function sb_lines( ?string $c ): array {
+	$c = preg_replace( '#<br\s*/?>|</p>\s*<p>#i', "\n", (string) $c );
+	$c = wp_strip_all_tags( $c );
+	return array_values( array_filter( array_map( 'trim', preg_split( '/\R/', html_entity_decode( $c ) ) ) ) );
+}
+
+function sb_inline( ?string $c ): string {
+	return wp_kses( trim( shortcode_unautop( (string) preg_replace( '#^</p>|<p>$#', '', trim( (string) $c ) ) ) ), SB_INLINE );
+}
+
+function sb_head( string $titel, string $rechts = '', string $link = '' ): string {
+	if ( $titel === '' ) {
+		return '';
+	}
+	$r = $link ? '<a href="' . esc_url( $link ) . '">' . esc_html( $rechts ) . '</a>' : ( $rechts !== '' ? '<span>' . esc_html( $rechts ) . '</span>' : '' );
+	return '<div class="sb-sh"><h2>' . wp_kses( $titel, SB_INLINE ) . '</h2>' . $r . '</div>';
+}
+
+add_shortcode( 'sb_hero', function ( $a, $c = '' ) {
+	$a   = shortcode_atts( [ 'bild' => '', 'lead' => '', 'info' => '' ], $a );
+	$fig = $a['bild'] ? sb_figure( (int) $a['bild'], 'sb-fig sb-bleed sb-heroimg', 'sb-wide', false ) : '';
+	return sprintf(
+		'<div class="sb sb-hero"><div class="sb-w"><h1>%s</h1><div class="sb-lead"><p>%s</p><p class="sb-info">%s</p></div></div>%s</div>',
+		sb_inline( $c ), esc_html( $a['lead'] ), wp_kses( $a['info'], SB_INLINE ), $fig
+	);
+} );
+
+add_shortcode( 'sb_statement', function ( $a, $c = '' ) {
+	return '<div class="sb sb-dark sb-state"><div class="sb-w"><p>' . sb_inline( $c ) . '</p></div></div>';
+} );
+
+add_shortcode( 'sb_head', function ( $a ) {
+	$a = shortcode_atts( [ 'titel' => '', 'rechts' => '', 'link' => '' ], $a );
+	return '<div class="sb sb-w">' . sb_head( $a['titel'], $a['rechts'], $a['link'] ) . '</div>';
+} );
+
+add_shortcode( 'sb_services', function ( $a, $c = '' ) {
+	$a     = shortcode_atts( [ 'titel' => 'Was wir tun' ], $a );
+	$items = '';
+	$n     = 0;
+	foreach ( sb_lines( $c ) as $line ) {
+		$p = array_map( 'trim', explode( '|', $line ) );
+		if ( $p[0] === '' ) {
+			continue;
+		}
+		$n++;
+		$img    = ! empty( $p[2] ) ? wp_get_attachment_image( (int) $p[2], 'sb-thumb', false, [ 'loading' => 'lazy', 'alt' => '' ] ) : '';
+		$items .= '<li><h3>' . esc_html( $p[0] ) . '</h3><p>' . esc_html( $p[1] ?? '' ) . '</p><div class="sb-th">' . $img . '</div></li>';
+	}
+	return '<section class="sb sb-sec sb-w" id="leistungen">' . sb_head( $a['titel'], $n ? $n . ' ' . ( sb_is_en() ? 'fields' : 'Bereiche' ) : '' ) . '<ul class="sb-svc">' . $items . '</ul></section>';
+} );
+
+add_shortcode( 'sb_featured', function ( $a ) {
+	$a   = shortcode_atts( [ 'titel' => 'Ausgewählte Arbeiten', 'anzahl' => 4, 'link' => '' ], $a );
+	$q   = get_posts( [
+		'post_type'        => 'portfolio',
+		'post_status'      => 'publish',
+		'numberposts'      => (int) $a['anzahl'],
+		'meta_key'         => '_sb_featured',
+		'meta_value'       => '1',
+		'orderby'          => [ 'menu_order' => 'ASC', 'date' => 'DESC' ],
+		'fields'           => 'ids',
+		'suppress_filters' => false,
+	] );
+	// Text-Kacheln (ohne Bild) nie in die breite erste Position setzen.
+	if ( count( $q ) > 1 ) {
+		$first = sb_project( $q[0] );
+		if ( ! $first['thumb'] || $first['claim'] !== '' ) {
+			[ $q[0], $q[1] ] = [ $q[1], $q[0] ];
+		}
+	}
+	$out = '';
+	foreach ( $q as $i => $id ) {
+		$p   = sb_project( $id );
+		$cls = 'sb-c' . ( $i % 4 + 1 );
+		if ( $p['thumb'] && $p['claim'] === '' ) {
+			$im = '<div class="sb-im">' . wp_get_attachment_image( $p['thumb'], 'large', false, [ 'loading' => 'lazy', 'sizes' => '(min-width:900px) 60vw, 100vw' ] ) . '</div>';
+		} else {
+			$im   = '<div class="sb-im sb-type"><span>' . esc_html( $p['leistung'] ) . '</span><b>' . esc_html( $p['claim'] ?: $p['titel'] ) . '</b></div>';
+			$cls .= ' sb-hastype';
+		}
+		$out .= sprintf(
+			'<a class="sb-card %s" href="%s">%s<h3>%s</h3><div class="sb-meta"><span>%s</span><span>%s</span></div></a>',
+			esc_attr( $cls ), esc_url( $p['url'] ), $im, esc_html( $p['kunde'] && $p['claim'] ? $p['kunde'] : $p['titel'] ), esc_html( $p['leistung'] ), esc_html( $p['jahr'] )
+		);
+	}
+	return '<section class="sb sb-sec" id="arbeiten"><div class="sb-w">' . sb_head( $a['titel'], $a['link'] ? sb_t( 'Alle Projekte →' ) : '', $a['link'] ) . '</div><div class="sb-feat">' . $out . '</div></section>';
+} );
+
+add_shortcode( 'sb_index', function ( $a ) {
+	$a     = shortcode_atts( [ 'titel' => 'Projektverzeichnis' ], $a );
+	$ids   = sb_project_ids();
+	$rows  = '';
+	$used  = [];
+	foreach ( $ids as $id ) {
+		$p    = sb_project( $id );
+		$cats = [];
+		foreach ( $p['terms'] as $t ) {
+			$cats[]             = $t->slug;
+			$used[ $t->slug ] = $t->name;
+		}
+		$prev  = $p['thumb'] ? wp_get_attachment_image_url( $p['thumb'], 'sb-thumb' ) : '';
+		$rows .= sprintf(
+			'<div class="sb-row" data-cats="%s"><a href="%s"%s><span class="sb-y">%s</span><span class="sb-t">%s</span><span class="sb-k">%s</span><span class="sb-l">%s</span><span class="sb-pl" aria-hidden="true">→</span></a></div>',
+			esc_attr( implode( ' ', $cats ) ), esc_url( $p['url'] ), $prev ? ' data-img="' . esc_url( $prev ) . '"' : '',
+			esc_html( $p['jahr'] ), esc_html( $p['titel'] ), esc_html( $p['kunde'] ), esc_html( $p['leistung'] )
+		);
+	}
+	asort( $used );
+	$flt = '<button type="button" data-f="" aria-pressed="true">' . esc_html( sb_t( 'Alle' ) ) . '</button>';
+	foreach ( $used as $slug => $name ) {
+		$flt .= '<button type="button" data-f="' . esc_attr( $slug ) . '" aria-pressed="false">' . esc_html( $name ) . '</button>';
+	}
+	$cnt = count( $ids );
+	return '<section class="sb sb-sec sb-w sb-index" id="verzeichnis">'
+		. sb_head( $a['titel'], $cnt . ' ' . sb_t( 'Projekte' ) )
+		. '<div class="sb-filters" role="group" aria-label="' . esc_attr( sb_t( 'Projekte filtern' ) ) . '">' . $flt . '</div>'
+		. '<div class="sb-idx">' . $rows . '</div><div class="sb-pv" aria-hidden="true"><img alt=""></div></section>';
+} );
+
+add_shortcode( 'sb_clients', function ( $a, $c = '' ) {
+	$a     = shortcode_atts( [ 'titel' => 'Für', 'rechts' => 'Auswahl' ], $a );
+	$names = array_filter( array_map( 'trim', preg_split( '/[,\n]/', implode( "\n", sb_lines( $c ) ) ) ) );
+	return '<section class="sb sb-sec sb-w sb-cl">' . sb_head( $a['titel'], $a['rechts'] ) . '<p>' . implode( '<i>/</i>', array_map( 'esc_html', $names ) ) . '</p></section>';
+} );
+
+add_shortcode( 'sb_profile', function ( $a, $c = '' ) {
+	$a = shortcode_atts( [ 'titel' => 'Profil', 'zahl' => '25+', 'label' => 'Jahre Projekterfahrung' ], $a );
+	$t = wpautop( wp_kses_post( shortcode_unautop( (string) $c ) ) );
+	return '<section class="sb sb-sec sb-w" id="profil">' . sb_head( $a['titel'] ) . '<div class="sb-pro"><div><div class="sb-big">' . esc_html( $a['zahl'] ) . '</div><p class="sb-small">' . esc_html( $a['label'] ) . '</p></div><div>' . $t . '</div></div></section>';
+} );
+
+add_shortcode( 'sb_contact', function ( $a, $c = '' ) {
+	$a = shortcode_atts( [ 'titel' => 'Sie wollen Ihr Projekt <em>sichtbar</em> machen?', 'button' => 'Kontakt aufnehmen →', 'link' => '/contact/' ], $a );
+	return sprintf(
+		'<div class="sb sb-dark sb-ct" id="kontakt"><div class="sb-w"><h2>%s</h2><p>%s</p><a class="sb-btn" href="%s">%s</a></div></div>',
+		wp_kses( $a['titel'], SB_INLINE ), esc_html( wp_strip_all_tags( (string) $c ) ), esc_url( $a['link'] ), esc_html( $a['button'] )
+	);
+} );
+
+/* WPBakery: dieselben Bausteine als Elemente im Page Builder */
+add_action( 'vc_before_init', function () {
+	if ( ! function_exists( 'vc_map' ) ) {
+		return;
+	}
+	$cat = 'studiobaff';
+	$f   = fn( $type, $name, $heading, $extra = [] ) => array_merge( [ 'type' => $type, 'param_name' => $name, 'heading' => $heading ], $extra );
+	$els = [
+		'sb_hero'      => [ 'Startbild mit Headline', [ $f( 'textarea_html', 'content', 'Headline (kursiv = <em>)' ), $f( 'textfield', 'lead', 'Einleitung' ), $f( 'textfield', 'info', 'Info rechts (Zeilenumbruch = <br>)' ), $f( 'attach_image', 'bild', 'Bild (Beschriftung + Credit aus Mediathek)' ) ] ],
+		'sb_statement' => [ 'Statement (schwarz)', [ $f( 'textarea_html', 'content', 'Text (grau = <span>)' ) ] ],
+		'sb_head'      => [ 'Abschnittstitel', [ $f( 'textfield', 'titel', 'Titel' ), $f( 'textfield', 'rechts', 'Text rechts' ), $f( 'textfield', 'link', 'Link rechts' ) ] ],
+		'sb_services'  => [ 'Leistungen', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Was wir tun' ] ), $f( 'textarea', 'content', 'Eine Zeile pro Leistung: Titel | Text | Bild-ID' ) ] ],
+		'sb_featured'  => [ 'Ausgewählte Arbeiten', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Ausgewählte Arbeiten' ] ), $f( 'textfield', 'anzahl', 'Anzahl', [ 'value' => '4' ] ), $f( 'textfield', 'link', 'Link „Alle Projekte“' ) ] ],
+		'sb_index'     => [ 'Projektverzeichnis', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Projektverzeichnis' ] ) ] ],
+		'sb_clients'   => [ 'Kundenliste', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Für' ] ), $f( 'textarea', 'content', 'Namen, mit Komma getrennt' ) ] ],
+		'sb_profile'   => [ 'Profil', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Profil' ] ), $f( 'textfield', 'zahl', 'Große Zahl', [ 'value' => '25+' ] ), $f( 'textfield', 'label', 'Text unter der Zahl' ), $f( 'textarea_html', 'content', 'Text' ) ] ],
+		'sb_contact'   => [ 'Kontaktabschluss', [ $f( 'textfield', 'titel', 'Titel' ), $f( 'textarea', 'content', 'Text' ), $f( 'textfield', 'button', 'Button' ), $f( 'textfield', 'link', 'Link' ) ] ],
+	];
+	foreach ( $els as $base => [ $name, $params ] ) {
+		vc_map( [ 'name' => $name, 'base' => $base, 'category' => $cat, 'params' => $params, 'show_settings_on_create' => true ] );
+	}
+} );
