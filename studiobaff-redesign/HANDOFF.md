@@ -11,6 +11,14 @@
 - Bilder: alle aus studiobaff.com (Projektseiten/Medienbibliothek), verkleinert.
 - Kunden/Jahre: aus den „Client/Created“-Angaben der bestehenden Projektseiten.
 
+## Stand 16.12. nachmittags
+- Projektansicht (#p-…): Überblick Jahr/Kunde/Leistung/Bereich/Bilder, Vor/Zurück-Buttons + Pfeiltasten,
+  Bilder randabfallend, Bildunterschrift klein darunter, Credit vertikal im Bild.
+- DE/EN-Umschalter (Wörterbuch `EN` im Script; in WordPress später per Polylang/WPML).
+- Logo Helvetica Regular.
+- Projekte müssen inhaltlich neu aufgearbeitet werden: Verzeichnis zeigt nur Bestand von studiobaff.com
+  (meist 2013–2023). Neue Projekte (SmugMug, Vimeo, Panoramen, Splats) fehlen noch – Liste vom Kunden nötig.
+
 ## Platzhalter / offen
 - Art-O-Mat Plus (Museum der Moderne, 2026) und SuperSplat-Szene Ebenfurth ergänzt; Logo in Helvetica.
 - Splat-Titel auf superspl.at lautet „ÖBB Ebenfruth Erstzbrücke v2.2“ – Schreibweise klären.

@@ -30,6 +30,7 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:16px
 nav{display:flex;gap:clamp(12px,2.4vw,32px);overflow-x:auto;scrollbar-width:none}
 nav a{text-decoration:none;font-size:15px;white-space:nowrap;padding:12px 0}
 nav a:hover{color:var(--acc)}
+.lg{background:none;border:1px solid var(--line);border-radius:99px;min-width:44px;min-height:36px;font-size:13px;padding:0 10px;align-self:center}.lg:hover{border-color:var(--ink)}
 
 /* hero */
 .hero h1{font-size:clamp(54px,11.5vw,188px);padding:clamp(28px,6vw,72px) 0 clamp(20px,3vw,36px);max-width:12ch}
@@ -79,17 +80,12 @@ section.w{padding-bottom:clamp(64px,9vw,128px)}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .idx{border-top:1px solid var(--ink)}
 .row{border-bottom:1px solid var(--line)}
-.row>button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:96px minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr) 28px;gap:20px;align-items:baseline;width:100%;padding:16px 0}
-.row>button:focus-visible{outline:2px solid var(--acc)}
+.row>a{text-decoration:none;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:96px minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr) 28px;gap:20px;align-items:baseline;width:100%;padding:16px 0}
 .row .t{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.4vw,36px);line-height:1.1}
 .row .y,.row .k,.row .l{font-size:15px}.row .y{font-variant-numeric:tabular-nums;color:var(--mute)}
 .row .l{color:var(--mute)}
 .row .pl{font-size:24px;transition:transform .25s;justify-self:end}
-.row>button:hover .t{color:var(--acc)}
-.row.open .pl{transform:rotate(45deg)}
-.det{display:none;padding:0 0 28px 116px}
-.row.open .det{display:block}
-.det p{max-width:62ch;margin:0 0 16px}
+.row>a:hover .t{color:var(--acc)}.row>a:hover .pl{transform:translateX(4px)}
 .strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .strip figure{margin:0;flex:0 0 auto;height:clamp(180px,26vw,340px);scroll-snap-align:start}
 .strip img{width:auto;height:100%}
@@ -117,84 +113,112 @@ footer a{text-decoration:none;margin-left:20px}
 /* hover preview (desktop) */
 #pv{position:fixed;z-index:30;width:300px;aspect-ratio:3/2;pointer-events:none;opacity:0;transition:opacity .2s;overflow:hidden}
 
+/* bleed */
+.bleed{width:100vw;margin-left:calc(50% - 50vw)}
+.capw{padding-inline:clamp(16px,4vw,48px)}
+.feat.bleed{gap:6px}.feat.bleed .card>:not(.im){padding-inline:clamp(16px,2vw,24px)}
+/* project view */
+#pj{position:fixed;inset:0;z-index:40;background:var(--bg);overflow-y:auto;display:none}
+#pj.on{display:block}body.lock{overflow:hidden}
+.pbar{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.pbar .w{display:flex;align-items:center;gap:8px;height:64px}
+.pbar button,.pbar a{background:none;border:1px solid var(--line);border-radius:99px;padding:0 16px;min-height:44px;font-size:15px;text-decoration:none;display:inline-flex;align-items:center}
+.pbar button:hover{border-color:var(--ink)}
+.pbar .n{margin-left:auto;font-size:14px;color:var(--mute);padding:0 8px;font-variant-numeric:tabular-nums}
+.ph h1{font-size:clamp(44px,8vw,128px);padding:clamp(32px,6vw,72px) 0 clamp(24px,3vw,40px);max-width:16ch}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);margin:0}
+.stats div{padding:14px 16px 18px 0;border-right:1px solid var(--line)}.stats div:last-child{border:0}
+.stats dt{font-size:13px;color:var(--mute)}.stats dd{margin:4px 0 0;font-family:"Instrument Serif",serif;font-size:clamp(20px,1.9vw,28px);line-height:1.15}
+.pdesc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding:clamp(24px,4vw,48px) 0}
+.pdesc p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:52ch}
+.pf{margin:0 0 clamp(28px,4vw,56px);position:relative}
+.pf img{height:auto;max-height:92vh;object-fit:cover}
+.pf figcaption{padding-top:8px;font-size:13px;color:var(--mute)}
+.pi{position:relative}.cr{position:absolute;right:8px;bottom:12px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;letter-spacing:.02em;color:#fff;opacity:.85;text-shadow:0 0 6px rgba(0,0,0,.6);pointer-events:none}
+.live{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--acc);color:#fff;text-decoration:none;padding:18px 28px;border-radius:99px;font-size:17px}
+.ptype{background:var(--acc);color:#fff;min-height:60vh;display:flex;align-items:flex-end;padding:clamp(24px,4vw,48px);font-family:"Instrument Serif",serif;font-size:clamp(48px,9vw,140px);line-height:.95}
+.pnext{display:block;text-decoration:none;border-top:2px solid var(--ink);padding:16px 0 clamp(48px,8vw,96px)}
+.pnext span{font-size:15px;color:var(--mute)}.pnext b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(40px,7vw,104px);line-height:1}
+.pnext:hover b{color:var(--acc)}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{border:0;border-top:1px solid var(--line)}.pdesc{grid-template-columns:minmax(0,1fr)}.pbar .t2{display:none}}
 @media(max-width:900px){
  .hero .lead{grid-template-columns:minmax(0,1fr)}.hero .lead p+p{justify-self:start;text-align:left}
  .svc li{grid-template-columns:minmax(0,1fr) 88px;gap:6px 16px}.svc p{grid-column:1}.svc .th{grid-row:1/3;grid-column:2;opacity:1;height:64px}
  .c1,.c2,.c3,.c4{grid-column:span 12}.c2 .im{min-height:280px}
- .row>button{grid-template-columns:56px minmax(0,1fr) 24px;gap:4px 12px}
+ .row>a{grid-template-columns:56px minmax(0,1fr) 24px;gap:4px 12px}
  .row .k,.row .l{grid-column:2;font-size:14px}.row .pl{grid-row:1;grid-column:3}
- .det{padding-left:0}
- .pro{grid-template-columns:minmax(0,1fr)}
+  .pro{grid-template-columns:minmax(0,1fr)}
  #pv{display:none}
 }
-@media(max-width:600px){nav a:not(.k){display:none}.pic{height:56vh}footer a{margin:0 16px 0 0}}
+@media(max-width:600px){nav a:not(.k){display:none}nav{gap:12px}.pic{height:56vh}footer a{margin:0 16px 0 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 <header><div class="w"><a class="logo" href="#top">studiobaff</a>
-<nav><a href="#arbeiten">Arbeiten</a><a href="#leistungen">Leistungen</a><a class="k" href="#verzeichnis">Verzeichnis</a><a href="#profil">Profil</a><a class="k" href="#kontakt">Kontakt</a></nav></div></header>
+<nav><a href="#arbeiten" data-t>Arbeiten</a><a href="#leistungen" data-t>Leistungen</a><a class="k" href="#verzeichnis" data-t>Verzeichnis</a><a href="#profil" data-t>Profil</a><a class="k" href="#kontakt" data-t>Kontakt</a><button id="lg" class="lg" aria-label="Sprache wechseln">EN</button></nav></div></header>
 
 <main id="top">
 <div class="hero w">
- <h1>Wir machen Komplexes <em>sichtbar.</em></h1>
+ <h1 data-t>Wir machen Komplexes <em>sichtbar.</em></h1>
  <div class="lead">
-  <p>Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.</p>
-  <p>Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien</p>
+  <p data-t>Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.</p>
+  <p data-t>Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien</p>
  </div>
- <figure class="pic" style="margin:0"><img src="img/hero.jpg" alt="Bahnhof Hennersdorf bei Nacht, Lichtspuren auf der Straße"></figure>
- <div class="cap"><span>Bahnhof Hennersdorf – Fotografie</span><span>ÖBB Infra / Ostertagarchitects</span></div>
+ <figure class="pic bleed" style="margin-top:0;margin-bottom:0"><img src="img/hero.jpg" alt="Bahnhof Hennersdorf bei Nacht, Lichtspuren auf der Straße"><span class="cr" data-t>Fotografie: studiobaff · Auftrag: ÖBB Infra / Ostertagarchitects</span></figure>
+ <div class="cap"><span data-t>Bahnhof Hennersdorf bei Nacht</span></div>
 </div>
 
 <div class="dark state"><div class="w">
- <p>Wir finden Bilder für das, was <span>speziell, neu oder schwer zu fassen ist</span> – und machen es verständlich.</p>
+ <p data-t>Wir finden Bilder für das, was <span>speziell, neu oder schwer zu fassen ist</span> – und machen es verständlich.</p>
 </div></div>
 
 <section id="leistungen" class="w" style="padding-top:clamp(64px,9vw,128px)">
- <div class="sh"><h2>Was wir tun</h2><span>7 Bereiche</span></div>
+ <div class="sh"><h2 data-t>Was wir tun</h2><span data-t>7 Bereiche</span></div>
  <ul class="svc" id="svc"></ul>
 </section>
 
 <section id="arbeiten" class="w">
- <div class="sh"><h2>Ausgewählte Arbeiten</h2><a href="#verzeichnis">Alle Projekte →</a></div>
- <div class="feat">
-  <a class="card c1" href="#p-ebreichsdorf"><div class="im"><img src="img/ebr-air.jpg" alt="Luftaufnahme Bahnhof Ebreichsdorf mit Park-and-Ride-Anlage"></div><h3>Bahnhof Ebreichsdorf</h3><div class="meta"><span>Visualisierung · Drohne · Baudokumentation</span><span>2018–2023</span></div></a>
-  <a class="card c2" href="#p-mdm"><div class="im"><span class="small" style="color:#fff;opacity:.8">Art-O-Mat Plus</span><b>Ein Museum, ein Archiv und dein Blick.</b></div><h3>Museum der Moderne Salzburg</h3><div class="meta"><span>KI-Web-App</span><span>2026</span></div></a>
-  <a class="card c3" href="#p-welt360"><div class="im"><img src="img/welt360.jpg" alt="360-Grad-Panorama Verkaufsraum Weltapotheke"></div><h3>Weltapotheke 360°</h3><div class="meta"><span>360°-Panorama</span><span>2025</span></div></a>
-  <a class="card c4" href="#p-wiental"><div class="im"><img src="img/wiental.jpg" alt="Visualisierung der neuen Brücke der Verbindungsbahn über das Wiental"></div><h3>Wientalquerung der Verbindungsbahn</h3><div class="meta"><span>3D-Visualisierung · Fotografie</span><span>2018</span></div></a>
+ <div class="sh"><h2 data-t>Ausgewählte Arbeiten</h2><a href="#verzeichnis" data-t>Alle Projekte →</a></div>
+ <div class="feat bleed">
+  <a class="card c1" href="#p-ebreichsdorf"><div class="im"><img src="img/ebr-air.jpg" alt="Luftaufnahme Bahnhof Ebreichsdorf mit Park-and-Ride-Anlage"></div><h3>Bahnhof Ebreichsdorf</h3><div class="meta"><span data-t>Visualisierung · Drohne · Baudokumentation</span><span>2018–2023</span></div></a>
+  <a class="card c2" href="#p-mdm"><div class="im"><span class="small" style="color:#fff;opacity:.8">Art-O-Mat Plus</span><b data-t>Ein Museum, ein Archiv und dein Blick.</b></div><h3>Museum der Moderne Salzburg</h3><div class="meta"><span data-t>KI-Web-App</span><span>2026</span></div></a>
+  <a class="card c3" href="#p-welt360"><div class="im"><img src="img/welt360.jpg" alt="360-Grad-Panorama Verkaufsraum Weltapotheke"></div><h3>Weltapotheke 360°</h3><div class="meta"><span data-t>360°-Panorama</span><span>2025</span></div></a>
+  <a class="card c4" href="#p-wiental"><div class="im"><img src="img/wiental.jpg" alt="Visualisierung der neuen Brücke der Verbindungsbahn über das Wiental"></div><h3>Wientalquerung der Verbindungsbahn</h3><div class="meta"><span data-t>3D-Visualisierung · Fotografie</span><span>2018</span></div></a>
  </div>
 </section>
 
 <section id="verzeichnis" class="w">
- <div class="sh"><h2>Projektverzeichnis</h2><span class="count" id="cnt"></span></div>
+ <div class="sh"><h2 data-t>Projektverzeichnis</h2><span class="count" id="cnt"></span></div>
  <div class="filters" id="flt" role="group" aria-label="Projekte filtern"></div>
  <div class="idx" id="idx"></div>
 </section>
 
 <section class="w cl">
- <div class="sh"><h2>Für</h2><span>Auswahl</span></div>
+ <div class="sh"><h2 data-t>Für</h2><span data-t>Auswahl</span></div>
  <p id="cli"></p>
 </section>
 
 <section id="profil" class="w">
  <div class="sh"><h2>Profil</h2></div>
  <div class="pro">
-  <div><div class="big">25+</div><p class="small" style="margin-top:12px">Jahre Projekterfahrung</p></div>
+  <div><div class="big">25+</div><p class="small" style="margin-top:12px" data-t>Jahre Projekterfahrung</p></div>
   <div>
-   <p>studiobaff ist ein kleines Studio in Wien. Wir kommen aus Grafik, Typografie und Architekturvisualisierung – heute begleiten wir vor allem Infrastrukturvorhaben, vom ersten Rendering bis zur Luftaufnahme der Eröffnung.</p>
-   <p>Dazu kommen Fotografie, 360°-Räume und digitale Anwendungen, zuletzt eine KI-App für ein Museum. Ein Team, ein Ansprechpartner, vom Konzept bis zur Umsetzung.</p>
+   <p data-t>studiobaff ist ein kleines Studio in Wien. Wir kommen aus Grafik, Typografie und Architekturvisualisierung – heute begleiten wir vor allem Infrastrukturvorhaben, vom ersten Rendering bis zur Luftaufnahme der Eröffnung.</p>
+   <p data-t>Dazu kommen Fotografie, 360°-Räume und digitale Anwendungen, zuletzt eine KI-App für ein Museum. Ein Team, ein Ansprechpartner, vom Konzept bis zur Umsetzung.</p>
   </div>
  </div>
 </section>
 </main>
 
 <div class="dark ct" id="kontakt"><div class="w">
- <h2>Sie wollen Ihr Projekt <em>sichtbar</em> machen?</h2>
- <p>Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.</p>
- <a class="btn" href="https://www.studiobaff.com/contact/">Kontakt aufnehmen →</a>
+ <h2 data-t>Sie wollen Ihr Projekt <em>sichtbar</em> machen?</h2>
+ <p data-t>Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.</p>
+ <a class="btn" href="https://www.studiobaff.com/contact/" data-t>Kontakt aufnehmen →</a>
 </div></div>
-<footer><div class="w"><span>© studiobaff · Entwurf Dezember 2026, Bilder aus studiobaff.com</span><span><a href="https://www.studiobaff.com/impressum/">Impressum</a><a href="https://www.studiobaff.com/datenschutzerklaerung/">Datenschutz</a></span></div></footer>
+<footer><div class="w"><span data-t>© studiobaff · Entwurf Dezember 2026, Bilder aus studiobaff.com</span><span><a href="https://www.studiobaff.com/impressum/" data-t>Impressum</a><a href="https://www.studiobaff.com/datenschutzerklaerung/" data-t>Datenschutz</a></span></div></footer>
 <div id="pv"><img alt=""></div>
+<div id="pj" tabindex="-1" role="dialog" aria-label="Projekt"></div>
 
 <script>
 {
@@ -208,43 +232,67 @@ const S=[
  ['Kommunikation & Konzept','Inhalte ordnen, Geschichten finden, Komplexes verständlich machen.','ebr-r','infra']
 ];
 const F=[['alle','Alle'],['infra','Infrastruktur'],['foto','Fotografie & Drohne'],['spatial','360° & Spatial'],['3d','3D & Animation'],['web','Web & Apps'],['grafik','Grafik & Design']];
-const OI='ÖBB Infra / Ostertagarchitects';
+const OI='ÖBB Infra / Ostertagarchitects',FO='Fotografie: studiobaff',VI='3D-Visualisierung: studiobaff',DR='Drohne: studiobaff',WE='Webdesign & Umsetzung: studiobaff';
 const P=[
- ['mdm','2026','Art-O-Mat Plus','Museum der Moderne Salzburg','KI-Web-App','web',['artomat'],'Besucherinnen und Besucher stellen mit KI aus dem Archiv des Museums ihren eigenen Kunstkosmos zusammen. Zweisprachig, barrierearm, im Browser.','https://art-o-mat-plus.museumdermoderne.at/'],
+ ['mdm','2026','Art-O-Mat Plus','Museum der Moderne Salzburg','KI-Web-App','web',[['artomat','Startseite der App mit Werken aus der Sammlung','Konzept & Umsetzung: studiobaff']],'Besucherinnen und Besucher stellen mit KI aus dem Archiv des Museums ihren eigenen Kunstkosmos zusammen. Zweisprachig, barrierearm, im Browser.','https://art-o-mat-plus.museumdermoderne.at/'],
  ['splat','2026','Brücke Ebenfurth – Gaussian Splat','ÖBB','Gaussian Splat, Drohne','spatial infra',[],'Begehbares 3D-Modell aus Luftaufnahmen, direkt im Browser.','https://superspl.at/scene/c4c7bc62'],
- ['welt360','2025','Weltapotheke 360°','Weltapotheke Wien','360°-Panorama','spatial foto',['welt360'],'Virtueller Rundgang durch den Verkaufsraum.'],
- ['ebreichsdorf','2018–23','Bahnhof Ebreichsdorf',OI,'Visualisierung, Drohne, Baudoku','infra 3d foto',['ebr-air','ebr-1','ebr-2','ebr-3','ebr-r'],'Neue Trasse der Pottendorfer Linie: von den Planungsbildern 2018 bis zur fotografischen Dokumentation der Eröffnung 2023, am Boden und aus der Luft.'],
- ['hard','2023','Bahnhof Hard-Fußach',OI,'3D-Visualisierung','infra 3d',['hard'],'Modernisierung zur barrierefreien Mobilitätsdrehscheibe in Vorarlberg.'],
- ['wamp','2021','Bahnhof Wampersdorf','Ostertagarchitects','3D-Modelling, Rendering','infra 3d',['wamp'],''],
- ['oswald','2021','Wittmayerbrücke, Oswaldschleife',OI,'3D, Fotografie','infra 3d foto',['oswald'],'Verlängerung der Brücke für ein zusätzliches Gleis, neue Verkleidung, teilweise Gründach.'],
- ['kirchberg','2020','Bahnhof Kirchberg in Tirol',OI,'3D-Visualisierung','infra 3d',['kirchberg'],'Barrierefreier Umbau mit neuem Personentunnel und Liften.'],
- ['auhof','2020–22','Apotheke im Auhofcenter','Apotheke im Auhofcenter','Website, Webshop, Betreuung','web',['auhof'],'Onlineshop, Mailing, Kundenlisten, Social Media – laufend betreut.'],
- ['weltshop','2018–22','Weltapotheke Webshop','Weltapotheke Wien','Website, Webshop, Betreuung','web',['welt'],''],
- ['wiental','2018','Wientalquerung der Verbindungsbahn',OI,'3D, Fotografie','infra 3d foto',['wiental'],'Rund 300 Meter lange neue Brücke der S80 über das Wiental – Visualisierung in reale Fotografie montiert.'],
- ['henn','2015–18','Bahnhof Hennersdorf',OI,'3D, Fotografie, Film','infra 3d foto',['hero','henn-film'],'Ausbau der Pottendorfer Linie: Renderings in der Planung, Film und Fotografie nach Fertigstellung.'],
- ['achau','2015','Bahnhof Achau',OI,'3D-Visualisierung','infra 3d',['achau'],''],
- ['schau','2014','Schauspielhaus Plakatserie','Günter Eder / Jung von Matt','3D, Fotografie, Plakat','grafik 3d',['schau'],''],
- ['hussl','2013','Hussl ST6N','Hussl','Produktvisualisierung','3d grafik',['hussl'],'Stuhlfamilie in allen Farb- und Lehnenvarianten.'],
- ['atv','2003','ATV+ Senderlogo','ATV+ / Dirnberger Felice','3D-Logo, Visual Media','grafik 3d',['atv'],'Logo in 3D für den Start des ersten privaten österreichweiten Senders.']
+ ['welt360','2025','Weltapotheke 360°','Weltapotheke Wien','360°-Panorama','spatial foto',[['welt360','Verkaufsraum als 360°-Panorama','360°: studiobaff']],'Virtueller Rundgang durch den Verkaufsraum.'],
+ ['ebreichsdorf','2018–23','Bahnhof Ebreichsdorf',OI,'Visualisierung, Drohne, Baudoku','infra 3d foto',[['ebr-air','Bahnhof, Busbahnhof und Park-and-Ride aus der Luft',DR],['ebr-1','Bahnhofsgebäude mit Bahnsteigdach',FO],['ebr-2','Vorplatz und Zugang',FO],['ebr-3','Radboxen am Zugang',FO],['ebr-r','Planungsvisualisierung 2018',VI]],'Neue Trasse der Pottendorfer Linie: von den Planungsbildern 2018 bis zur fotografischen Dokumentation der Eröffnung 2023, am Boden und aus der Luft.'],
+ ['hard','2023','Bahnhof Hard-Fußach',OI,'3D-Visualisierung','infra 3d',[['hard','Neuer Bahnsteig mit Holzdach',VI]],'Modernisierung zur barrierefreien Mobilitätsdrehscheibe in Vorarlberg.'],
+ ['wamp','2021','Bahnhof Wampersdorf','Ostertagarchitects','3D-Modelling, Rendering','infra 3d',[['wamp','Bahnsteigdach und Vorplatz',VI]],''],
+ ['oswald','2021','Wittmayerbrücke, Oswaldschleife',OI,'3D, Fotografie','infra 3d foto',[['oswald','Verlängerte Brücke mit zusätzlichem Gleis',VI]],'Verlängerung der Brücke für ein zusätzliches Gleis, neue Verkleidung, teilweise Gründach.'],
+ ['kirchberg','2020','Bahnhof Kirchberg in Tirol',OI,'3D-Visualisierung','infra 3d',[['kirchberg','Neues Stationsgebäude',VI]],'Barrierefreier Umbau mit neuem Personentunnel und Liften.'],
+ ['auhof','2020–22','Apotheke im Auhofcenter','Apotheke im Auhofcenter','Website, Webshop, Betreuung','web',[['auhof','Webshop auf Desktop und Smartphone',WE]],'Onlineshop, Mailing, Kundenlisten, Social Media – laufend betreut.'],
+ ['weltshop','2018–22','Weltapotheke Webshop','Weltapotheke Wien','Website, Webshop, Betreuung','web',[['welt','Webshop auf Desktop und Smartphone',WE]],''],
+ ['wiental','2018','Wientalquerung der Verbindungsbahn',OI,'3D, Fotografie','infra 3d foto',[['wiental','Neue Brücke, in die Fotografie des Bestands montiert','Fotomontage: studiobaff']],'Rund 300 Meter lange neue Brücke der S80 über das Wiental – Visualisierung in reale Fotografie montiert.'],
+ ['henn','2015–18','Bahnhof Hennersdorf',OI,'3D, Fotografie, Film','infra 3d foto',[['hero','Bahnhof Hennersdorf bei Nacht',FO],['henn-film','Standbild aus dem Projektfilm','Film: studiobaff']],'Ausbau der Pottendorfer Linie: Renderings in der Planung, Film und Fotografie nach Fertigstellung.'],
+ ['achau','2015','Bahnhof Achau',OI,'3D-Visualisierung','infra 3d',[['achau','Vorplatz mit Unterführung',VI]],''],
+ ['schau','2014','Schauspielhaus Plakatserie','Günter Eder / Jung von Matt','3D, Fotografie, Plakat','grafik 3d',[['schau','Motiv der Plakatserie','3D: studiobaff · Agentur: Jung von Matt']],''],
+ ['hussl','2013','Hussl ST6N','Hussl','Produktvisualisierung','3d grafik',[['hussl','ST6N und ST6N junior','Produktvisualisierung: studiobaff · Hersteller: Hussl']],'Stuhlfamilie in allen Farb- und Lehnenvarianten.'],
+ ['atv','2003','ATV+ Senderlogo','ATV+ / Dirnberger Felice','3D-Logo, Visual Media','grafik 3d',[['atv','Motiv zum Senderstart 2003','studiobaff']],'Logo in 3D für den Start des ersten privaten österreichweiten Senders.']
 ];
+const EN={"Arbeiten": "Work", "Leistungen": "Services", "Verzeichnis": "Index", "Profil": "Profile", "Kontakt": "Contact", "Wir machen Komplexes <em>sichtbar.</em>": "We make complex things <em>visible.</em>", "Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.": "Photography, 3D, film, spatial capture and digital applications – for projects that need explaining.", "Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien": "Infrastructure · Architecture · Culture · Retail<br>For more than 25 years, Vienna", "Bahnhof Hennersdorf bei Nacht": "Hennersdorf station at night", "Fotografie: studiobaff · Auftrag: ÖBB Infra / Ostertagarchitects": "Photography: studiobaff · Client: ÖBB Infra / Ostertagarchitects", "Wir finden Bilder für das, was <span>speziell, neu oder schwer zu fassen ist</span> – und machen es verständlich.": "We find images for what is <span>special, new or hard to grasp</span> – and make it understandable.", "Was wir tun": "What we do", "7 Bereiche": "7 fields", "Ausgewählte Arbeiten": "Selected work", "Alle Projekte →": "All projects →", "Visualisierung · Drohne · Baudokumentation": "Visualisation · Drone · Construction documentation", "Ein Museum, ein Archiv und dein Blick.": "A museum, an archive and your view.", "KI-Web-App": "AI web app", "360°-Panorama": "360° panorama", "3D-Visualisierung · Fotografie": "3D visualisation · Photography", "Projektverzeichnis": "Project index", "Für": "For", "Auswahl": "Selection", "Jahre Projekterfahrung": "Years of project experience", "studiobaff ist ein kleines Studio in Wien. Wir kommen aus Grafik, Typografie und Architekturvisualisierung – heute begleiten wir vor allem Infrastrukturvorhaben, vom ersten Rendering bis zur Luftaufnahme der Eröffnung.": "studiobaff is a small studio in Vienna. We come from graphic design, typography and architectural visualisation – today we mainly accompany infrastructure projects, from the first rendering to the aerial shot of the opening.", "Dazu kommen Fotografie, 360°-Räume und digitale Anwendungen, zuletzt eine KI-App für ein Museum. Ein Team, ein Ansprechpartner, vom Konzept bis zur Umsetzung.": "Add to that photography, 360° spaces and digital applications, most recently an AI app for a museum. One team, one contact, from concept to delivery.", "Sie wollen Ihr Projekt <em>sichtbar</em> machen?": "Want to make your project <em>visible</em>?", "Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.": "We help explain, document, visualise and digitally open up complex projects.", "Kontakt aufnehmen →": "Get in touch →", "© studiobaff · Entwurf Dezember 2026, Bilder aus studiobaff.com": "© studiobaff · Draft December 2026, images from studiobaff.com", "Impressum": "Imprint", "Datenschutz": "Privacy", "Infrastruktur & öffentlicher Raum": "Infrastructure & public space", "Bahnhöfe, Trassen, Brücken, Straßen, Leitungen. Wir betreuen UVP-Verfahren visuell und gestalten Planausstellungen und Bürgerbeteiligung.": "Stations, routes, bridges, roads, power lines. We support environmental impact assessments visually and design plan exhibitions and public participation.", "Fotografie, Video & Drohne": "Photography, video & drone", "Architektur, Baustellen, Produkte, Luftaufnahmen, Events und Livestreams.": "Architecture, construction sites, products, aerial shots, events and livestreams.", "Panoramen auch aus der Luft, Photogrammetrie, Gaussian Splats, Vorher-nachher-Vergleiche.": "Panoramas, also from the air, photogrammetry, Gaussian splats, before-and-after comparisons.", "3D-Visualisierung & Animation": "3D visualisation & animation", "Renderings und Filme für Projekte, bevor sie gebaut sind.": "Renderings and films for projects before they are built.", "Web-Apps, Websites & Shops": "Web apps, websites & shops", "Museumsanwendungen, KI-Apps, Onlineshops – gebaut und betreut.": "Museum applications, AI apps, online shops – built and maintained.", "Grafik & Typografie": "Graphic design & typography", "Plakate, Logos, Erscheinungsbilder. Unser Ursprung.": "Posters, logos, visual identities. Where we started.", "Kommunikation & Konzept": "Communication & concept", "Inhalte ordnen, Geschichten finden, Komplexes verständlich machen.": "Structuring content, finding stories, making complexity understandable.", "Alle": "All", "Infrastruktur": "Infrastructure", "Fotografie & Drohne": "Photography & drone", "Grafik & Design": "Graphic design", "Gaussian Splat, Drohne": "Gaussian splat, drone", "Visualisierung, Drohne, Baudoku": "Visualisation, drone, construction docs", "3D-Visualisierung": "3D visualisation", "3D-Modelling, Rendering": "3D modelling, rendering", "3D, Fotografie": "3D, photography", "Website, Webshop, Betreuung": "Website, web shop, maintenance", "3D, Fotografie, Film": "3D, photography, film", "3D, Fotografie, Plakat": "3D, photography, poster", "Produktvisualisierung": "Product visualisation", "3D-Logo, Visual Media": "3D logo, visual media", "Brücke Ebenfurth – Gaussian Splat": "Ebenfurth bridge – Gaussian splat", "Weltapotheke Webshop": "Weltapotheke web shop", "Schauspielhaus Plakatserie": "Schauspielhaus poster series", "ATV+ Senderlogo": "ATV+ channel logo", "Besucherinnen und Besucher stellen mit KI aus dem Archiv des Museums ihren eigenen Kunstkosmos zusammen. Zweisprachig, barrierearm, im Browser.": "Visitors use AI to assemble their own art cosmos from the museum's archive. Bilingual, accessible, in the browser.", "Begehbares 3D-Modell aus Luftaufnahmen, direkt im Browser.": "Walkable 3D model from aerial imagery, right in the browser.", "Virtueller Rundgang durch den Verkaufsraum.": "Virtual tour of the sales floor.", "Neue Trasse der Pottendorfer Linie: von den Planungsbildern 2018 bis zur fotografischen Dokumentation der Eröffnung 2023, am Boden und aus der Luft.": "New alignment of the Pottendorf line: from the planning images in 2018 to the photographic documentation of the opening in 2023, on the ground and from the air.", "Modernisierung zur barrierefreien Mobilitätsdrehscheibe in Vorarlberg.": "Modernisation into an accessible mobility hub in Vorarlberg.", "Verlängerung der Brücke für ein zusätzliches Gleis, neue Verkleidung, teilweise Gründach.": "Bridge extended for an additional track, new cladding, partly green roof.", "Barrierefreier Umbau mit neuem Personentunnel und Liften.": "Accessible refurbishment with a new passenger tunnel and lifts.", "Onlineshop, Mailing, Kundenlisten, Social Media – laufend betreut.": "Online shop, mailing, customer lists, social media – ongoing support.", "Rund 300 Meter lange neue Brücke der S80 über das Wiental – Visualisierung in reale Fotografie montiert.": "A new bridge of around 300 metres carrying the S80 across the Wien valley – visualisation composited into real photography.", "Ausbau der Pottendorfer Linie: Renderings in der Planung, Film und Fotografie nach Fertigstellung.": "Upgrade of the Pottendorf line: renderings during planning, film and photography after completion.", "Stuhlfamilie in allen Farb- und Lehnenvarianten.": "Chair family in all colour and backrest variants.", "Logo in 3D für den Start des ersten privaten österreichweiten Senders.": "3D logo for the launch of the first private nationwide channel in Austria.", "Startseite der App mit Werken aus der Sammlung": "App start screen with works from the collection", "Konzept & Umsetzung: studiobaff": "Concept & development: studiobaff", "Verkaufsraum als 360°-Panorama": "Sales floor as a 360° panorama", "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft": "Station, bus terminal and park-and-ride from the air", "Drohne: studiobaff": "Drone: studiobaff", "Bahnhofsgebäude mit Bahnsteigdach": "Station building with platform roof", "Fotografie: studiobaff": "Photography: studiobaff", "Vorplatz und Zugang": "Forecourt and entrance", "Radboxen am Zugang": "Bike lockers at the entrance", "Planungsvisualisierung 2018": "Planning visualisation 2018", "3D-Visualisierung: studiobaff": "3D visualisation: studiobaff", "Neuer Bahnsteig mit Holzdach": "New platform with timber roof", "Bahnsteigdach und Vorplatz": "Platform roof and forecourt", "Verlängerte Brücke mit zusätzlichem Gleis": "Extended bridge with additional track", "Neues Stationsgebäude": "New station building", "Webshop auf Desktop und Smartphone": "Web shop on desktop and smartphone", "Webdesign & Umsetzung: studiobaff": "Web design & development: studiobaff", "Neue Brücke, in die Fotografie des Bestands montiert": "New bridge composited into a photograph of the existing site", "Fotomontage: studiobaff": "Photomontage: studiobaff", "Standbild aus dem Projektfilm": "Still from the project film", "Vorplatz mit Unterführung": "Forecourt with underpass", "Motiv der Plakatserie": "Motif from the poster series", "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Agency: Jung von Matt", "ST6N und ST6N junior": "ST6N and ST6N junior", "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Product visualisation: studiobaff · Manufacturer: Hussl", "Motiv zum Senderstart 2003": "Visual for the 2003 channel launch", "Jahr": "Year", "Kunde": "Client", "Leistung": "Service", "Bereich": "Field", "Bilder": "Images", "← Verzeichnis": "← Index", "Vorheriges": "Previous", "Nächstes": "Next", "Nächstes Projekt": "Next project", "Live ansehen ↗": "View live ↗", "Interaktiv ansehen ↗": "View interactive ↗", "Auf der Website als eingebettete 3D-Ansicht (iframe)": "Embedded on the website as an interactive 3D view (iframe)", "Projekte": "projects"};
+let lang='de';try{lang=localStorage.getItem('sb-lang')||'de'}catch(e){}
+const t=x=>lang==='en'&&EN[x]||x;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-$('#svc').innerHTML=S.map(s=>`<li data-img="${s[2]}"><h3>${s[0]}</h3><p>${s[1]}</p><div class="th"><img src="img/${s[2]}.jpg" alt="" loading="lazy"></div></li>`).join('');
-let cur='alle';
+const svc=()=>$('#svc').innerHTML=S.map(s=>`<li data-img="${s[2]}"><h3>${t(s[0])}</h3><p>${t(s[1])}</p><div class="th"><img src="img/${s[2]}.jpg" alt="" loading="lazy"></div></li>`).join('');
+let cur='alle',view=P;
 const draw=()=>{
  const list=P.filter(p=>cur==='alle'||p[5].split(' ').includes(cur));
- $('#cnt').textContent=list.length+' Projekte';
- $('#idx').innerHTML=list.map(p=>`<div class="row" id="p-${p[0]}"><button aria-expanded="false"><span class="y">${esc(p[1])}</span><span class="t">${esc(p[2])}</span><span class="k">${esc(p[3])}</span><span class="l">${esc(p[4])}</span><span class="pl" aria-hidden="true">+</span></button><div class="det">${p[7]?`<p>${esc(p[7])}</p>`:''}<div class="strip">${p[6].length?p[6].map(i=>`<figure><img src="img/${i}.jpg" alt="${esc(p[2])}" loading="lazy"></figure>`).join(''):`<figure class="ty">${esc(p[2])}</figure>`}</div>${p[8]?`<p style="margin-top:16px"><a href="${esc(p[8])}" target="_blank" rel="noopener">Ansehen →</a></p>`:''}</div></div>`).join('');
+ $('#cnt').textContent=list.length+' '+t('Projekte');
+ $('#idx').innerHTML=list.map(p=>`<div class="row"><a href="#p-${p[0]}" data-id="${p[0]}"><span class="y">${esc(p[1])}</span><span class="t">${esc(t(p[2]))}</span><span class="k">${esc(p[3])}</span><span class="l">${esc(t(p[4]))}</span><span class="pl" aria-hidden="true">→</span></a></div>`).join('');
+ view=list;
 };
-$('#flt').innerHTML=F.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]==='alle'}">${f[1]}</button>`).join('');
+const flt=()=>$('#flt').innerHTML=F.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]===cur}">${t(f[1])}</button>`).join('');
 $('#flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.f;for(const x of $('#flt').children)x.setAttribute('aria-pressed',x===b);draw()});
-$('#idx').addEventListener('click',e=>{const b=e.target.closest('.row>button');if(!b)return;const r=b.parentNode,o=!r.classList.contains('open');r.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
-const openRow=()=>{const id=location.hash.slice(1);if(!id.startsWith('p-'))return;let r=document.getElementById(id);if(!r){cur='alle';draw();r=document.getElementById(id)}if(r){r.classList.add('open');r.firstChild.setAttribute('aria-expanded',true);r.scrollIntoView({block:'start'})}};
-draw();openRow();window.addEventListener('hashchange',openRow);
+const AREA=Object.fromEntries(F);
+const pj=$('#pj');
+const show=()=>{
+ const id=location.hash.slice(1);
+ if(!id.startsWith('p-')){if(pj.classList.contains('on')){pj.classList.remove('on');document.body.classList.remove('lock')}return}
+ let L=view.some(p=>'p-'+p[0]===id)?view:P;const i=L.findIndex(p=>'p-'+p[0]===id);if(i<0)return;
+ const p=L[i],nx=L[(i+1)%L.length],pv_=L[(i-1+L.length)%L.length];
+ const st=[['Jahr',p[1]],['Kunde',p[3]],['Leistung',t(p[4])],['Bereich',p[5].split(' ').map(k=>t(AREA[k])).join(', ')],['Bilder',p[6].length||'–']];
+ const imgs=p[6].length?p[6].map((m,j)=>`<figure class="pf bleed"><div class="pi"><img src="img/${m[0]}.jpg" alt="${esc(t(m[1]))}"><span class="cr">${esc(t(m[2]))}</span></div>${j===0&&p[8]?`<a class="live" href="${esc(p[8])}" target="_blank" rel="noopener">${t('Interaktiv ansehen ↗')}</a>`:''}<figcaption class="capw"><span>${esc(t(m[1]))}</span></figcaption></figure>`).join(''):`<figure class="pf bleed"><div class="ptype">${esc(t(p[2]))}</div>${p[8]?`<a class="live" href="${esc(p[8])}" target="_blank" rel="noopener">${t('Interaktiv ansehen ↗')}</a>`:''}<figcaption class="capw"><span>${t('Auf der Website als eingebettete 3D-Ansicht (iframe)')}</span></figcaption></figure>`;
+ pj.innerHTML=`<div class="pbar"><div class="w"><a href="#verzeichnis">${t('← Verzeichnis')}</a><span class="n">${i+1} / ${L.length}</span><a href="#p-${pv_[0]}" aria-label="Vorheriges Projekt">←<span class="t2">&nbsp;${t('Vorheriges')}</span></a><a href="#p-${nx[0]}" aria-label="Nächstes Projekt"><span class="t2">${t('Nächstes')}&nbsp;</span>→</a></div></div>
+ <div class="w ph"><h1>${esc(t(p[2]))}</h1><dl class="stats">${st.map(x=>`<div><dt>${t(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join('')}</dl>
+ <div class="pdesc">${p[7]?`<p>${esc(p[7])}</p>`:'<p></p>'}${p[8]?`<a class="btn" href="${esc(p[8])}" target="_blank" rel="noopener">${t('Live ansehen ↗')}</a>`:''}</div></div>
+ ${imgs}
+ <div class="w"><a class="pnext" href="#p-${nx[0]}"><span>${t('Nächstes Projekt')}</span><b>${esc(t(nx[2]))}</b></a></div>`;
+ pj.classList.add('on');document.body.classList.add('lock');pj.scrollTop=0;pj.focus();
+};
+document.addEventListener('keydown',e=>{if(!pj.classList.contains('on'))return;
+ if(e.key==='Escape')location.hash='verzeichnis';
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const a=pj.querySelectorAll('.pbar a')[e.key==='ArrowRight'?2:1];if(a)location.hash=a.getAttribute('href').slice(1)}});
+const T=[...document.querySelectorAll('[data-t]')];for(const e of T)e.dataset.de=e.innerHTML;
+const apply=()=>{document.documentElement.lang=lang;for(const e of T)e.innerHTML=lang==='en'&&EN[e.dataset.de]||e.dataset.de;$('#lg').textContent=lang==='en'?'DE':'EN';$('#lg').setAttribute('aria-label',lang==='en'?'Deutsch':'English');svc();flt();draw();show()};
+$('#lg').addEventListener('click',()=>{lang=lang==='en'?'de':'en';try{localStorage.setItem('sb-lang',lang)}catch(e){}apply()});
+apply();window.addEventListener('hashchange',show);
 $('#cli').innerHTML=['ÖBB Infrastruktur','Ostertagarchitects','Museum der Moderne Salzburg','Weltapotheke Wien','Apotheke im Auhofcenter','Hussl','Jung von Matt','Günter Eder','ATV+'].map(esc).join('<i>/</i>');
 /* hover preview for project rows */
 const pv=$('#pv'),pi=pv.querySelector('img');
-$('#idx').addEventListener('mousemove',e=>{const r=e.target.closest('.row');if(!r||r.classList.contains('open')){pv.style.opacity=0;return}const p=P.find(x=>'p-'+x[0]===r.id);if(!p||!p[6].length){pv.style.opacity=0;return}const s='img/'+p[6][0]+'.jpg';if(!pi.src.endsWith(s))pi.src=s;pv.style.left=(e.clientX+24)+'px';pv.style.top=(e.clientY-100)+'px';pv.style.opacity=1});
+$('#idx').addEventListener('mousemove',e=>{const r=e.target.closest('.row');if(!r){pv.style.opacity=0;return}const p=P.find(x=>x[0]===r.firstChild.dataset.id);if(!p||!p[6].length){pv.style.opacity=0;return}const s='img/'+p[6][0][0]+'.jpg';if(!pi.src.endsWith(s))pi.src=s;pv.style.left=(e.clientX+24)+'px';pv.style.top=(e.clientY-100)+'px';pv.style.opacity=1});
 $('#idx').addEventListener('mouseleave',()=>pv.style.opacity=0);
 }
 </script>
