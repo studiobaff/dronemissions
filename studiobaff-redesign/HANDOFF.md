@@ -64,4 +64,4 @@
 - `tools/setup.php` legt Startseite (5 Kapitel) und vier Unterseiten-Entwürfe an (Merkmal `_sb_setup`), bestehende Seiten bleiben unberührt.
 - Akzentfarbe im Customizer (`sb_accent`), Textfarbe darauf automatisch.
 - Lokal getestet: 1440 und 390 px, keine JS-/PHP-Fehler, kein seitliches Scrollen.
-- **Offen: Farbe.** Florian mag das Blau nicht. Varianten in `farbvarianten.png` (Schwarz, Signalorange, Tannengrün, Sand). Bei Sand: Hover-Farbe der Leistungsliste und aktiver Kapitelpunkt brauchen eine dunklere Ersatzfarbe.
+- **Farbe entschieden: Schwarz/Weiß** (16.12.). Standard-Akzent #111111, Hover in Grau (`--sb-hl`), Vorschau und Theme 1.1.1 umgestellt. Varianten-Bild `farbvarianten.png` bleibt zum Vergleich.
