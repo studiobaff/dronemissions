@@ -127,7 +127,7 @@ footer a{text-decoration:none;margin-left:20px}
 .pbar .n{margin-left:auto;font-size:14px;color:var(--mute);padding:0 8px;font-variant-numeric:tabular-nums}
 .ph h1{font-size:clamp(44px,8vw,128px);padding:clamp(32px,6vw,72px) 0 clamp(24px,3vw,40px);max-width:16ch}
 .stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);margin:0}
-.stats div{padding:14px 16px 18px 0;border-right:1px solid var(--line)}.stats div:last-child{border:0}
+.stats div{padding:14px 16px 18px;border-right:1px solid var(--line)}.stats div:first-child{padding-left:0}.stats div:last-child{border:0}
 .stats dt{font-size:13px;color:var(--mute)}.stats dd{margin:4px 0 0;font-family:"Instrument Serif",serif;font-size:clamp(20px,1.9vw,28px);line-height:1.15}
 .pdesc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding:clamp(24px,4vw,48px) 0}
 .pdesc p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:52ch}
@@ -180,7 +180,7 @@ nav a[aria-current=page]{color:var(--acc)}
 .svc .th{opacity:1;height:120px}.svc li{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 180px}
 @media(max-width:900px){.tsvc{columns:1}.dots{display:none}.adr{grid-template-columns:minmax(0,1fr)}.svc li{grid-template-columns:minmax(0,1fr) 88px}.svc .th{height:64px}}
 @media(min-width:901px) and (prefers-reduced-motion:no-preference){html.snap{scroll-snap-type:y proximity}}
-@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{border:0;border-top:1px solid var(--line)}.pdesc{grid-template-columns:minmax(0,1fr)}.pbar .t2{display:none}}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{border:0;border-top:1px solid var(--line)}.stats div:nth-child(odd){padding-left:0}.pdesc{grid-template-columns:minmax(0,1fr)}.pbar .t2{display:none}}
 @media(max-width:900px){
  .s-hero .lead{grid-template-columns:minmax(0,1fr)}.s-hero .lead p+p{justify-self:start;text-align:left}
  .svc li{grid-template-columns:minmax(0,1fr) 88px;gap:6px 16px}.svc p{grid-column:1}.svc .th{grid-row:1/3;grid-column:2;opacity:1;height:64px}
