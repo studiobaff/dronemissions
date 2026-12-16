@@ -26,7 +26,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* header */
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
 header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.logo{font-weight:600;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.logo{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;font-size:21px;letter-spacing:-.03em;text-decoration:none}
 nav{display:flex;gap:clamp(12px,2.4vw,32px);overflow-x:auto;scrollbar-width:none}
 nav a{text-decoration:none;font-size:15px;white-space:nowrap;padding:12px 0}
 nav a:hover{color:var(--acc)}
@@ -147,7 +147,7 @@ footer a{text-decoration:none;margin-left:20px}
 </div>
 
 <div class="dark state"><div class="w">
- <p>Wir finden Bilder für das, was <span>speziell, neu oder schwer zu fassen ist</span> – und machen es verständlich: erklären, dokumentieren, visualisieren, digital zugänglich machen.</p>
+ <p>Wir finden Bilder für das, was <span>speziell, neu oder schwer zu fassen ist</span> – und machen es verständlich.</p>
 </div></div>
 
 <section id="leistungen" class="w" style="padding-top:clamp(64px,9vw,128px)">
@@ -159,7 +159,7 @@ footer a{text-decoration:none;margin-left:20px}
  <div class="sh"><h2>Ausgewählte Arbeiten</h2><a href="#verzeichnis">Alle Projekte →</a></div>
  <div class="feat">
   <a class="card c1" href="#p-ebreichsdorf"><div class="im"><img src="img/ebr-air.jpg" alt="Luftaufnahme Bahnhof Ebreichsdorf mit Park-and-Ride-Anlage"></div><h3>Bahnhof Ebreichsdorf</h3><div class="meta"><span>Visualisierung · Drohne · Baudokumentation</span><span>2018–2023</span></div></a>
-  <a class="card c2" href="#p-mdm"><div class="im"><span class="small" style="color:#fff;opacity:.8">Web-App</span><b>KI im Museum.</b></div><h3>Museum der Moderne Salzburg</h3><div class="meta"><span>KI-App</span><span>aktuell</span></div></a>
+  <a class="card c2" href="#p-mdm"><div class="im"><span class="small" style="color:#fff;opacity:.8">Art-O-Mat Plus</span><b>Ein Museum, ein Archiv und dein Blick.</b></div><h3>Museum der Moderne Salzburg</h3><div class="meta"><span>KI-Web-App</span><span>2026</span></div></a>
   <a class="card c3" href="#p-welt360"><div class="im"><img src="img/welt360.jpg" alt="360-Grad-Panorama Verkaufsraum Weltapotheke"></div><h3>Weltapotheke 360°</h3><div class="meta"><span>360°-Panorama</span><span>2025</span></div></a>
   <a class="card c4" href="#p-wiental"><div class="im"><img src="img/wiental.jpg" alt="Visualisierung der neuen Brücke der Verbindungsbahn über das Wiental"></div><h3>Wientalquerung der Verbindungsbahn</h3><div class="meta"><span>3D-Visualisierung · Fotografie</span><span>2018</span></div></a>
  </div>
@@ -210,7 +210,8 @@ const S=[
 const F=[['alle','Alle'],['infra','Infrastruktur'],['foto','Fotografie & Drohne'],['spatial','360° & Spatial'],['3d','3D & Animation'],['web','Web & Apps'],['grafik','Grafik & Design']];
 const OI='ÖBB Infra / Ostertagarchitects';
 const P=[
- ['mdm','aktuell','Museum der Moderne Salzburg','Museum der Moderne Salzburg','KI-App','web',[],'KI-gestützte Web-App für das Museum. Projektbeschreibung folgt – hier als Beispiel für eine rein typografische Projektdarstellung.'],
+ ['mdm','2026','Art-O-Mat Plus','Museum der Moderne Salzburg','KI-Web-App','web',['artomat'],'Besucherinnen und Besucher stellen mit KI aus dem Archiv des Museums ihren eigenen Kunstkosmos zusammen. Zweisprachig, barrierearm, im Browser.','https://art-o-mat-plus.museumdermoderne.at/'],
+ ['splat','2026','Brücke Ebenfurth – Gaussian Splat','ÖBB','Gaussian Splat, Drohne','spatial infra',[],'Begehbares 3D-Modell aus Luftaufnahmen, direkt im Browser.','https://superspl.at/scene/c4c7bc62'],
  ['welt360','2025','Weltapotheke 360°','Weltapotheke Wien','360°-Panorama','spatial foto',['welt360'],'Virtueller Rundgang durch den Verkaufsraum.'],
  ['ebreichsdorf','2018–23','Bahnhof Ebreichsdorf',OI,'Visualisierung, Drohne, Baudoku','infra 3d foto',['ebr-air','ebr-1','ebr-2','ebr-3','ebr-r'],'Neue Trasse der Pottendorfer Linie: von den Planungsbildern 2018 bis zur fotografischen Dokumentation der Eröffnung 2023, am Boden und aus der Luft.'],
  ['hard','2023','Bahnhof Hard-Fußach',OI,'3D-Visualisierung','infra 3d',['hard'],'Modernisierung zur barrierefreien Mobilitätsdrehscheibe in Vorarlberg.'],
@@ -233,7 +234,7 @@ let cur='alle';
 const draw=()=>{
  const list=P.filter(p=>cur==='alle'||p[5].split(' ').includes(cur));
  $('#cnt').textContent=list.length+' Projekte';
- $('#idx').innerHTML=list.map(p=>`<div class="row" id="p-${p[0]}"><button aria-expanded="false"><span class="y">${esc(p[1])}</span><span class="t">${esc(p[2])}</span><span class="k">${esc(p[3])}</span><span class="l">${esc(p[4])}</span><span class="pl" aria-hidden="true">+</span></button><div class="det">${p[7]?`<p>${esc(p[7])}</p>`:''}<div class="strip">${p[6].length?p[6].map(i=>`<figure><img src="img/${i}.jpg" alt="${esc(p[2])}" loading="lazy"></figure>`).join(''):`<figure class="ty">${esc(p[2])}</figure>`}</div></div></div>`).join('');
+ $('#idx').innerHTML=list.map(p=>`<div class="row" id="p-${p[0]}"><button aria-expanded="false"><span class="y">${esc(p[1])}</span><span class="t">${esc(p[2])}</span><span class="k">${esc(p[3])}</span><span class="l">${esc(p[4])}</span><span class="pl" aria-hidden="true">+</span></button><div class="det">${p[7]?`<p>${esc(p[7])}</p>`:''}<div class="strip">${p[6].length?p[6].map(i=>`<figure><img src="img/${i}.jpg" alt="${esc(p[2])}" loading="lazy"></figure>`).join(''):`<figure class="ty">${esc(p[2])}</figure>`}</div>${p[8]?`<p style="margin-top:16px"><a href="${esc(p[8])}" target="_blank" rel="noopener">Ansehen →</a></p>`:''}</div></div>`).join('');
 };
 $('#flt').innerHTML=F.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]==='alle'}">${f[1]}</button>`).join('');
 $('#flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.f;for(const x of $('#flt').children)x.setAttribute('aria-pressed',x===b);draw()});

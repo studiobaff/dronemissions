@@ -12,7 +12,8 @@
 - Kunden/Jahre: aus den „Client/Created“-Angaben der bestehenden Projektseiten.
 
 ## Platzhalter / offen
-- Museum der Moderne Salzburg (KI-App): keine Beschreibung, kein Jahr, keine Bilder vorhanden.
+- Art-O-Mat Plus (Museum der Moderne, 2026) und SuperSplat-Szene Ebenfurth ergänzt; Logo in Helvetica.
+- Splat-Titel auf superspl.at lautet „ÖBB Ebenfruth Erstzbrücke v2.2“ – Schreibweise klären.
 - Weitere Quellen noch nicht eingebunden: SmugMug (photoservice.studiobaff.com, Login),
   Vimeo (vimeo.com/user/4672990), Panoramatouren, SuperSplat-Profil.
   In der Cloud-Umgebung sind diese Hosts noch nicht freigegeben; SuperSplat-URL fehlt.
