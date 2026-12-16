@@ -49,3 +49,18 @@
 - Nicht getestet: echtes Salient 18.2.1 (kommerziell, nicht verfügbar) → Live-Vorschau vor Aktivierung.
 - `tools/setup.php` (WP-CLI, Probelauf ohne Argument, speichern mit `schreiben`): Felder, Galerien, Credits,
   neue Projekte als Entwurf, Startseite 3356 als Entwurf.
+
+## Projektsammlung (16.12.2026 abends)
+- `projekte-sammlung.md` – Prüftabelle: 18 neue Projekte aus Vimeo (gruppiert, Doppel/Rohmaterial markiert),
+  Ergänzungen zu bestehenden Projekten, offene Fragen pro Projekt.
+- `studiobaff-child/tools/projekte-neu.json` – ein Objekt pro Zeile (slug, titel, jahr, kunde, leistung, kategorien,
+  beschreibung, video, videos_weitere, embed, link, featured, bestaetigt, quelle, offen, thumbnail).
+  Alle Einträge stehen auf `"bestaetigt": false`, bis Florian die Tabelle geprüft hat.
+- `tools/setup.php` Schritt 4b: legt bestätigte JSON-Einträge als Entwurf an (`alle` = auch unbestätigte),
+  füllt nur leere Felder, setzt Vimeo-Vorschaubild als Beitragsbild. Neue Kategorie `event` (Event & Livestream).
+  Weitere Videos landen in `_sb_videos_weitere` (wird im Theme noch nicht angezeigt).
+- Regel: Kunde/Jahr nur aus Quelle; Jahr = Vimeo-Upload-Jahr (ÖSGI: Event 25.6.2011 laut Beschreibung).
+- SmugMug: photoservice.studiobaff.com ist erreichbar, zeigt öffentlich aber keine Galerien. Login wird nicht
+  über Claude gemacht (keine Passwörter). Offen: Galerieliste von Florian (Export/Screenshot von Organize oder Share-Links).
+- Bahnhof Hall (`oebb-bahnhof-hall`) existiert online, fehlt aber in `setup.php`.
+- Noch offen: Panoramatouren, weitere SuperSplat-Szenen, Projekte 2024–2026 ohne Online-Medien.

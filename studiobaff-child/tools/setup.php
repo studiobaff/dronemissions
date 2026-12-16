@@ -10,6 +10,8 @@
  *  2. Bestehende Projekte (per Slug) mit Kunde, Jahr, Leistung, Kurztext, Galerie und Startseiten-Auswahl füllen
  *  3. Bildunterschrift (Beschriftung) und Credit an den Bildern setzen – nur wenn dort noch nichts steht
  *  4. Neue Projekte Art-O-Mat Plus und Gaussian Splat Ebenfurth als ENTWURF anlegen
+ *  4b. Projekte aus tools/projekte-neu.json als ENTWURF anlegen – nur Einträge mit "bestaetigt": true
+ *      (mit „alle“ zusätzlich auch unbestätigte); Vorschaubild aus Vimeo, bestehende Felder bleiben
  *  5. Seite „Home – Neu 2026“ (ID 3356, sonst neu) als ENTWURF mit den Bausteinen befüllen
  * Nichts wird gelöscht, nichts veröffentlicht. Vorher Backup machen.
  */
@@ -17,6 +19,7 @@
 defined( 'ABSPATH' ) || exit;
 
 $write = in_array( 'schreiben', $args ?? [], true );
+$alle  = in_array( 'alle', $args ?? [], true );
 $log   = fn( $m ) => WP_CLI::log( ( $write ? '' : '[Probe] ' ) . $m );
 
 /* 1. Kategorien */
@@ -27,6 +30,7 @@ $cats = [
 	'3d'            => '3D & Animation',
 	'web'           => 'Web & Apps',
 	'design'        => 'Grafik & Design',
+	'event'         => 'Event & Livestream',
 ];
 foreach ( $cats as $slug => $name ) {
 	$t = get_term_by( 'slug', $slug, 'project-type' );
@@ -160,6 +164,54 @@ foreach ( $new as [ $title, $slug, $meta, $c ] ) {
 			update_post_meta( $id, $k, $v );
 		}
 		wp_set_object_terms( $id, $c, 'project-type', true );
+	}
+}
+
+/* 4b. Projekte aus projekte-neu.json (geprüfte Sammlung) */
+$json = json_decode( (string) file_get_contents( __DIR__ . '/projekte-neu.json' ), true ) ?: [];
+if ( $write ) {
+	require_once ABSPATH . 'wp-admin/includes/media.php';
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+}
+foreach ( $json as $j ) {
+	if ( empty( $j['bestaetigt'] ) && ! $alle ) {
+		$log( "Übersprungen (noch nicht bestätigt): {$j['titel']}" );
+		continue;
+	}
+	$meta = [ '_sb_jahr' => $j['jahr'], '_sb_kunde' => $j['kunde'], '_sb_leistung' => $j['leistung'], '_sb_beschreibung' => $j['beschreibung'],
+		'_sb_video' => $j['video'], '_sb_embed' => $j['embed'], '_sb_link' => $j['link'], '_sb_featured' => ! empty( $j['featured'] ) ? '1' : '',
+		'_sb_videos_weitere' => implode( "\n", $j['videos_weitere'] ?? [] ) ];
+	$post = get_page_by_path( $j['slug'], OBJECT, 'portfolio' );
+	$log( ( $post ? 'Felder ergänzen: ' : 'Neues Projekt als Entwurf: ' ) . sprintf( '%-44s %-8s %s', $j['titel'], $j['jahr'], $j['kunde'] ) );
+	if ( ! $write ) {
+		continue;
+	}
+	$id = $post ? $post->ID : wp_insert_post( [ 'post_type' => 'portfolio', 'post_status' => 'draft', 'post_title' => $j['titel'], 'post_name' => $j['slug'] ] );
+	if ( is_wp_error( $id ) || ! $id ) {
+		WP_CLI::warning( "Anlegen fehlgeschlagen: {$j['slug']}" );
+		continue;
+	}
+	foreach ( $meta as $k => $v ) {
+		if ( $v !== '' && get_post_meta( $id, $k, true ) === '' ) {
+			update_post_meta( $id, $k, $v );
+		}
+	}
+	wp_set_object_terms( $id, $j['kategorien'], 'project-type', true );
+	// Vorschaubild aus Vimeo (Feld „thumbnail“, sonst oEmbed), nur wenn noch keins gesetzt ist.
+	if ( $j['video'] !== '' && ! has_post_thumbnail( $id ) ) {
+		$thumb = $j['thumbnail'] ?? '';
+		if ( $thumb === '' ) {
+			$o     = json_decode( (string) wp_remote_retrieve_body( wp_remote_get( 'https://vimeo.com/api/oembed.json?width=1920&url=' . rawurlencode( $j['video'] ) ) ), true );
+			$thumb = $o['thumbnail_url'] ?? '';
+		}
+		if ( $thumb !== '' ) {
+			$att = media_sideload_image( $thumb . ( str_contains( $thumb, '?' ) ? '&' : '?' ) . 'f=.jpg', $id, $j['titel'], 'id' );
+			if ( ! is_wp_error( $att ) ) {
+				set_post_thumbnail( $id, $att );
+				update_post_meta( $att, '_sb_credit', 'Film: studiobaff' );
+			}
+		}
 	}
 }
 
