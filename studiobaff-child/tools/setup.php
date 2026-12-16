@@ -15,6 +15,7 @@
  *  4c. Kundennamen aller Projekte vereinheitlichen (ÖBB-Infrastruktur, ostertag ARCHITECTS, Geoconsult …) –
  *      alte Schreibweisen im Feld „Kunde“ werden überschrieben, im Seiteninhalt nur gemeldet
  *  5. Seite „Home – Neu 2026“ (ID 3356, sonst neu) als ENTWURF mit den Bausteinen befüllen
+ *  5b. Seite „Kunden“ (/kunden/) mit der vollständigen Kundenliste als ENTWURF; Startseite verlinkt „Alle Kunden →“
  * Nichts wird gelöscht, nichts veröffentlicht. Vorher Backup machen.
  */
 
@@ -263,7 +264,7 @@ Kommunikation & Konzept | Inhalte ordnen, Geschichten finden, Komplexes verstän
 
 [sb_index titel="Projektverzeichnis"]
 
-[sb_clients titel="Für"]ÖBB-Infrastruktur, ASFINAG, APG Austrian Power Grid, Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Geoconsult, ostertag ARCHITECTS, STRABAG, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günther Eder Grafisches Büro, ATV+[/sb_clients]
+[sb_clients titel="Für" link="/kunden/"]ÖBB-Infrastruktur, ASFINAG, APG Austrian Power Grid, Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Geoconsult, ostertag ARCHITECTS, STRABAG, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günther Eder Grafisches Büro, ATV+[/sb_clients]
 
 [sb_profile titel="Profil" zahl="25+" label="Jahre Projekterfahrung"]
 studiobaff ist ein kleines Studio in Wien. Wir kommen aus Grafik, Typografie und Architekturvisualisierung – heute begleiten wir vor allem Infrastrukturvorhaben, vom ersten Rendering bis zur Luftaufnahme der Eröffnung.
@@ -289,6 +290,22 @@ if ( $write ) {
 		update_post_meta( $id, '_wp_page_template', 'templates/page-studiobaff.php' );
 		update_post_meta( $id, '_wpb_vc_js_status', 'false' ); // im klassischen Editor öffnen
 		$log( 'Vorschau: ' . get_preview_post_link( $id ) );
+	}
+}
+
+/* 5b. Seite „Kunden“ mit allen Kunden als Entwurf (Quelle: Liste der alten Startseite + neue Kunden) */
+$kunden = <<<TXT
+[sb_clients titel="Kunden" alle="1"]AIT, APG Austrian Power Grid, Apotheke im Auhofcenter, Arch. Albert Wimmer, Arch. ETH/SIA Jost Kutter, Arch. Frank & Partner, Arch. Regine Freimüller, Armani Cosmetics, Artemide, ARWAG, ASFINAG, austrianfashion.net, Außenwirtschaft Österreich, AWO, aws Design, Baduscho, Bauart Architecture, Baumschlager Eberle, Bayer Austria, Bio Wipptal, Blachère Illumination, Blaich & Delugan Architekten, BMW Wien, Bon Ton, Büro X, Christian Harant Design, Cinecraft, Continental Reifen, COR Interlübke, Creativwirtschaft Austria, Delta Projektconsult, Detzlhofer, DMC01, Dorfilm, Duschek & Duschek, EBG, EOOS, EOS, Erich Jakob, Erste Bank, ETL Bestattungen, Eva Blut Accessories, FCP, Flughafen Wien, Frener & Reifer, GC Vision, Geoconsult, gregerpauschitz, Günther Eder Grafisches Büro, Holodeck Architects, Hussl, IAKW-AG, ILF Engineers, Ina Peichl, Ingeborg Kumpfmüller, ITSN, IVB Innsbrucker Verkehrsbetriebe, Jabornegg & Pálffy Architekten, Jung von Matt/Donau, Lilli Hollein Design, List Tour Consult, Lucy.D, L’Oréal Paris/Italy, Migra, Mobilis Collection, Mocca Communication Services, Moser Architekten, Museum der Moderne Salzburg, Mutual Loop, Netz Niederösterreich, Neues Leben, Neusiedler Papierwerke, Nippon Express, Ö3, ÖBB-Infrastruktur, ÖBV, ORF ON, ORF TV, ÖSGI Soka Gakkai International Österreich, ostertag ARCHITECTS, PARC, Platou, Plattform für Tourismus und Architektur, Polka Produktdesign, Prisma Holding, Prodomo, Prof. Boris Podrecca, Prof. Paolo Piva, Raiffeisen evolution, Rebecca International, Riepl Kaufmann Bammer Architecture, Roman Bönsch, Roshbina Real Estate, Sabina Hörtner, Scandia Austria Holding, Schäfer Design, Schauspielhaus Wien, Schiedel, Schnittbogen, Schreiner & Kastler, Shopping City Süd, Smart Living, Söhne & Partner Architekten, Sonia Gangl, Stefan Mussil, STRABAG, Tempore, Theater Foxfire, Themata Kommunikation, Tritthart Architekten, Trodat, TU Wien, TVT, Unique, Universität für angewandte Kunst Wien, Urban Zesch, Urbanspeed, Villeroy & Boch, Weltapotheke Wien, Wiener Klappe, Wiener Konzerthaus, Wiener Tafel, Wirtschaftskammer Wien Creative Space[/sb_clients]
+
+[sb_contact titel="Sie wollen Ihr Projekt <em>sichtbar</em> machen?" button="Kontakt aufnehmen →" link="/contact/"]Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.[/sb_contact]
+TXT;
+$kp = get_page_by_path( 'kunden', OBJECT, 'page' );
+$log( $kp ? 'Seite „Kunden“ existiert (ID ' . $kp->ID . ') – Inhalt wird ersetzt, Status bleibt' : 'Seite „Kunden“ als Entwurf anlegen (/kunden/)' );
+if ( $write ) {
+	$kid = wp_insert_post( wp_slash( [ 'ID' => $kp->ID ?? 0, 'post_type' => 'page', 'post_status' => $kp->post_status ?? 'draft', 'post_title' => 'Kunden', 'post_name' => 'kunden', 'post_content' => $kunden ] ), true );
+	if ( ! is_wp_error( $kid ) ) {
+		update_post_meta( $kid, '_wp_page_template', 'templates/page-studiobaff.php' );
+		update_post_meta( $kid, '_wpb_vc_js_status', 'false' );
 	}
 }
 

@@ -90,6 +90,7 @@ body.sb-page .main-content>.row{padding:0!important}
 /* Kunden / Profil */
 .sb-cl p{font-family:var(--sb-serif);hyphens:auto;overflow-wrap:break-word;font-size:clamp(26px,4.2vw,64px);line-height:1.12}
 .sb-cl i{color:var(--sb-mute);font-style:normal;padding:0 .18em}
+.sb-cl-all p{font-size:clamp(19px,2.1vw,30px);line-height:1.4;hyphens:manual}
 .sb-pro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
 .sb-big{font-family:var(--sb-serif);font-size:clamp(120px,20vw,300px);line-height:.8;letter-spacing:-.03em}
 .sb-pro p{font-size:clamp(18px,1.5vw,21px);line-height:1.45;margin:0 0 1em;max-width:40ch}
