@@ -3,20 +3,22 @@
 Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen über die Vimeo-API), bestehende Projektseiten auf studiobaff.com, superspl.at.
 **Regel:** Kunde und Jahr nur aus Quelle oder Florians Angabe. Jahr = Upload-Jahr auf Vimeo, außer die Beschreibung nennt ein anderes Datum. Leistung und Kurztext sind *Vorschläge*. Spalte „Offen“ bitte beantworten; danach setze ich `bestaetigt: true` in `studiobaff-child/tools/projekte-neu.json`.
 
+**Kunde-Schreibweise (Florian):** Endkunde / Auftraggeber bzw. Partner, z. B. „ÖBB Infra / Geoconsult ZT“, „ÖBB Infra / Ostertagarchitects“. Geoconsult ZT GesmbH ist meist Partner (Zusammenarbeit) für ASFINAG, ÖBB Infra und APG.
+
 ## A. Neue Projekte (18)
 
 | # | Slug | Projekt | Jahr | Kunde | Leistung (Vorschlag) | Kategorien | Hauptvideo / Embed | weitere Videos | Offen |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | Kunde: ÖBB direkt oder über Planer? Leistung bestätigen. Bahnhof „Enzersdorf“ = Enzersdorf an der Fischa? |
+| 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | Mit Geoconsult ZT? Kunde: ÖBB direkt oder über Planer? Leistung bestätigen. Bahnhof „Enzersdorf“ = Enzersdorf an der Fischa? |
 | 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013 | ÖBB Infra (Bauherr laut Vimeo-Text) | 3D-Animation | infrastruktur, 3d | https://vimeo.com/63314440 | 813141102 | Auftraggeber (ÖBB / Ostertag?). Video 2023 gehört zum selben Projekt oder ist es ein neues (z. B. Drohne)? |
 | 3 | `bahnhof-lienz` | Der neue Bahnhof Lienz | 2019 | **?** | 3D-Animation, Film | infrastruktur, 3d | https://vimeo.com/334322140 | – | Kunde fehlt (ÖBB Infra / Ostertagarchitects?). |
 | 4 | `bahnhof-lustenau` | Der neue Bahnhof Lustenau | 2015–16 | **?** | 3D-Animation | infrastruktur, 3d | https://vimeo.com/173999218 | 122740550 | Kunde fehlt (ÖBB Infra / Ostertagarchitects?). |
-| 5 | `asfinag-s1-tunnel-donau-lobau` | S1 Tunnel Donau-Lobau | 2016 | ASFINAG | 3D-Animation, Erklärfilm | infrastruktur, 3d | https://vimeo.com/160916857 | 158902480 | Auftraggeber ASFINAG direkt? Welche Fassung zeigen (mit Sprecherin = Vorschlag)? |
-| 6 | `asfinag-oegg-nationalpark-karte` | ASFINAG / ÖGG – Nationalpark-Karte | 2021 | ASFINAG / ÖGG | Kartenanimation | infrastruktur, 3d | https://vimeo.com/627477471 | 626618431 | Gehört „Baustelleneinrichtung“ (vimeo.com/625159795, 2021-10-07, „Video zu Zwängen vor Ort“) dazu? Bezug zu S1 Lobau? |
-| 7 | `apg-zentralraum-ooe` | APG Zentralraum Oberösterreich | 2021 | APG | Film, Zeitraffer, Drohne | infrastruktur, photo | https://vimeo.com/652586727 | 598905445, 586717325 | Leistung bestätigen (3D-Anteil?). Gehört „Linz Timelapse“ (vimeo.com/585838698, TL132) dazu? |
-| 8 | `anschlussstelle-stockerau-mitte` | Anschlussstelle Stockerau Mitte | 2022 | **?** | **?** | infrastruktur | https://vimeo.com/736902942 | – | Kunde (ASFINAG?), Leistung und Kurztext fehlen. |
+| 5 | `asfinag-s1-tunnel-donau-lobau` | S1 Tunnel Donau-Lobau | 2016 | ASFINAG | 3D-Animation, Erklärfilm | infrastruktur, 3d | https://vimeo.com/160916857 | 158902480 | Mit Geoconsult ZT? Auftraggeber ASFINAG direkt? Welche Fassung zeigen (mit Sprecherin = Vorschlag)? |
+| 6 | `asfinag-oegg-nationalpark-karte` | ASFINAG / ÖGG – Nationalpark-Karte | 2021 | ASFINAG / ÖGG | Kartenanimation | infrastruktur, 3d | https://vimeo.com/627477471 | 626618431 | Mit Geoconsult ZT? Gehört „Baustelleneinrichtung“ (vimeo.com/625159795, 2021-10-07, „Video zu Zwängen vor Ort“) dazu? Bezug zu S1 Lobau? |
+| 7 | `apg-zentralraum-ooe` | APG Zentralraum Oberösterreich | 2021 | APG Austrian Power Grid | Film, Zeitraffer, Drohne | infrastruktur, photo | https://vimeo.com/652586727 | 598905445, 586717325 | Mit Geoconsult ZT? Leistung bestätigen (3D-Anteil?). Gehört „Linz Timelapse“ (vimeo.com/585838698, TL132) dazu? |
+| 8 | `anschlussstelle-stockerau-mitte` | Anschlussstelle Stockerau Mitte | 2022 | **?** | **?** | infrastruktur | https://vimeo.com/736902942 | – | Mit Geoconsult ZT? Kunde (ASFINAG?), Leistung und Kurztext fehlen. |
 | 9 | `oebb-pottendorfer-linie-zeitraffer` | Pottendorfer Linie – Zeitraffer Infobox | 2020 | ÖBB | Zeitraffer | infrastruktur, photo | https://vimeo.com/484194571 | – | Zeitraum der Aufnahmen? Eigenes Projekt oder Teil von Ebreichsdorf/Pottendorfer Linie? |
-| 10 | `gueterzentrum-wien-sued` | Güterzentrum Wien Süd – Ausbaustufe 1 | 2015 | Geoconsult ZT | Interaktive Tour, 3D | infrastruktur, 3d | https://vimeo.com/124553885 | – | ✅ bestätigt |
+| 10 | `gueterzentrum-wien-sued` | Güterzentrum Wien Süd – Ausbaustufe 1 | 2015 | ÖBB Infra / Geoconsult ZT | Interaktive Tour, 3D | infrastruktur, 3d | https://vimeo.com/124553885 | – | ✅ bestätigt |
 | 11 | `bio-wipptal` | Bio Wipptal – Zeitraffer | 2015 | **?** | Zeitraffer | photo | https://vimeo.com/136232162 | – | Kunde? Was ist Bio Wipptal? Welche der drei Fassungen ist die richtige? Zusammen mit Gossensass? |
 | 12 | `gossensass` | Gossensass | 2014 | **?** | **?** | infrastruktur | https://vimeo.com/86353881 | – | Inhalt, Kunde, Leistung fehlen. Bezug zu Bio Wipptal / Brennerbasistunnel? |
 | 13 | `mmg-mafraq-ghweifat-motorway` | MMG Mafraq–Ghweifat Motorway – PPP Proposal | 2011 | STRABAG | 3D-Animation | infrastruktur, 3d | https://vimeo.com/21695184 | – | ✅ bestätigt |

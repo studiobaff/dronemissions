@@ -59,6 +59,7 @@
 - `tools/setup.php` Schritt 4b: legt bestätigte JSON-Einträge als Entwurf an (`alle` = auch unbestätigte),
   füllt nur leere Felder, setzt Vimeo-Vorschaubild als Beitragsbild. Neue Kategorie `event` (Event & Livestream).
   Weitere Videos landen in `_sb_videos_weitere` (wird im Theme noch nicht angezeigt).
+- Kunde-Schreibweise: „Endkunde / Partner“ (z. B. ÖBB Infra / Geoconsult ZT); Geoconsult ZT GesmbH ist meist Partner für ASFINAG, ÖBB Infra, APG.
 - Regel: Kunde/Jahr nur aus Quelle; Jahr = Vimeo-Upload-Jahr (ÖSGI: Event 25.6.2011 laut Beschreibung).
 - SmugMug: photoservice.studiobaff.com ist erreichbar, zeigt öffentlich aber keine Galerien. Login wird nicht
   über Claude gemacht (keine Passwörter). Offen: Galerieliste von Florian (Export/Screenshot von Organize oder Share-Links).
