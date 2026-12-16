@@ -224,7 +224,7 @@ $rename = [
 	'/Geoconsult(\s+Wien)?\s+ZT(\s+Ges\.?\s*m\.?\s*b\.?\s*H\.?|\s+GesmbH|\s+GmbH)?/iu' => 'Geoconsult',
 	'/\bIBV\b/u'                                      => 'IVB Innsbrucker Verkehrsbetriebe',
 	'/\bAPG\b(?! Austrian)/u'                         => 'APG Austrian Power Grid',
-	'/G(ü|ue)nther? Eder(?! Grafisches)/u'            => 'Günther Eder Grafisches Büro',
+	'/G(ü|ue)nth?er Eder(?! Grafisches)/u'            => 'Günther Eder Grafisches Büro',
 ];
 $ids = get_posts( [ 'post_type' => 'portfolio', 'post_status' => 'any', 'numberposts' => -1, 'fields' => 'ids' ] );
 foreach ( $ids as $id ) {
