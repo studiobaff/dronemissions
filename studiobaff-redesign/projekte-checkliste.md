@@ -1,0 +1,47 @@
+# Checkliste Projektsammlung
+
+Stand 17.12.2026 nach Prüfformular. Details: `projekte-sammlung.md`.
+
+## Projekte
+- [ ] **ÖBB Flughafenspange** (2023) – ÖBB-Infrastruktur – 3D-Animation
+- [ ] **Haltestelle Lauterach** (2013) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
+  - [ ] Video 2023 (BHf Lauterach 2023 03): gehört dazu, eigenes Projekt oder weglassen?
+- [ ] **Der neue Bahnhof Lienz** (2019) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation, Film
+- [ ] **Der neue Bahnhof Lustenau** (2015–16) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
+- [ ] **S1 Tunnel Donau-Lobau** (2016–21) – ASFINAG / Geoconsult – 3D-Animation, Erklärfilm, Kartenanimation
+- [ ] **APG Zentralraum Oberösterreich** (2021) – APG Austrian Power Grid / Geoconsult – Konzept, Film, Videoschnitt, animierte Karte, Zeitraffer, Drohne
+- [x] **Anschlussstelle Stockerau Mitte und Park-and-Ride** (2022) – ASFINAG und ÖBB-Infrastruktur – ?
+  - [ ] Leistung fehlt noch.
+- [x] **Güterzentrum Wien Süd – Ausbaustufe 1** (2015) – ÖBB-Infrastruktur / Geoconsult – Interaktive Tour, 3D
+- [x] **Bio Wipptal – Zeitraffer** (2015) – Bio Wipptal – Zeitraffer
+- [x] **MMG Mafraq–Ghweifat Motorway – PPP Proposal** (2011) – STRABAG – 3D-Animation
+- [ ] **ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg** (2011) – ÖSGI – Eventfilm, Mehrkamera
+- [ ] **AthesiaIC 10 Award Ceremony** (2016) – Athesia – Eventfilm
+  - [ ] Kurztext (Ort, Anlass) fehlt.
+- [ ] **For Forest – Zeitraffer Tag/Nacht** (2019) – For Forest – Zeitraffer
+- [ ] **Zeitraffer & freie Arbeiten** (2012–13) – studiobaff (frei) – Zeitraffer, Film
+  - [ ] Überhaupt zeigen? Als Sammelprojekt oder weglassen?
+- [ ] **Brücke Ebenfurth – Gaussian Splat** (2026) – ÖBB-Infrastruktur – Gaussian Splat, Drohne
+- [ ] **IVB – Panoramatour** (?) – IVB Innsbrucker Verkehrsbetriebe / Geoconsult – Panoramatour (360°)
+  - [ ] Jahr, Titel/Thema, Link zur Tour fehlen.
+- [ ] **Netz Niederösterreich – Fotomontagen** (?) – Netz Niederösterreich – Fotomontage
+  - [ ] Jahr, Thema (Leitung/Umspannwerk?), Bilder fehlen.
+
+## Bestehende Projekte
+- [x] Ebreichsdorf: FPV hochkant, Kurzfilm Mai 2023, Zeitraffer Pottendorfer Linie als weitere Videos
+- [x] Rohmaterial nicht zeigen
+- [ ] Bahnhof Hall: Jahr und Leistung (Kunde: ÖBB-Infrastruktur / ostertag ARCHITECTS)
+
+## Kunden
+- [x] IBV → IVB Innsbrucker Verkehrsbetriebe
+- [x] Geoconsult = Geoconsult Wien ZT Ges.m.b.H.
+- [x] Kurze Anzeigenamen
+- [x] Startseite Auswahl, eigene Seite „Kunden“ mit allen
+- [ ] 8 unsichere Schreibweisen in `kunden-alte-seite.md`
+
+## Quellen
+- [ ] SmugMug: Screenshot der Organize-Struktur oder Teilen-Links
+- [ ] Panoramatouren (360°): Links (u. a. IVB)
+- [ ] Weitere SuperSplat-Szenen
+- [ ] Projekte 2024–2026 ohne Online-Medien
+- [x] Kategorie „Event & Livestream“

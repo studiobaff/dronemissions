@@ -10,7 +10,8 @@ defined( 'ABSPATH' ) || exit;
  * [sb_services titel="Was wir tun"]Titel | Text | Bild-ID (eine Zeile pro Leistung)[/sb_services]
  * [sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="/projekte/"]
  * [sb_index titel="Projektverzeichnis"]
- * [sb_clients titel="Für"]ÖBB Infrastruktur, Ostertagarchitects, …[/sb_clients]
+ * [sb_clients titel="Für" link="/kunden/"]ÖBB-Infrastruktur, ostertag ARCHITECTS, …[/sb_clients]   (Auswahl, mit Link „Alle Kunden →“)
+ * [sb_clients titel="Kunden" alle="1"]…alle Namen…[/sb_clients]   (vollständige Liste, alphabetisch, kleiner)
  * [sb_profile titel="Profil" zahl="25+" label="Jahre Projekterfahrung"]Absätze …[/sb_profile]
  * [sb_contact titel="Sie wollen Ihr Projekt <em>sichtbar</em> machen?" button="Kontakt aufnehmen →" link="/contact/" ton="akzent" adresse="ja"]Text[/sb_contact]
  *
@@ -146,9 +147,15 @@ add_shortcode( 'sb_index', function ( $a ) {
 } );
 
 add_shortcode( 'sb_clients', function ( $a, $c = '' ) {
-	$a     = shortcode_atts( [ 'titel' => 'Für', 'rechts' => 'Auswahl' ], $a );
-	$names = array_filter( array_map( 'trim', preg_split( '/[,\n]/', implode( "\n", sb_lines( $c ) ) ) ) );
-	return '<section class="sb sb-sec sb-w sb-cl">' . sb_head( $a['titel'], $a['rechts'] ) . '<p>' . implode( '<i>/</i>', array_map( 'esc_html', $names ) ) . '</p></section>';
+	$a     = shortcode_atts( [ 'titel' => 'Für', 'rechts' => 'Auswahl', 'link' => '', 'alle' => '' ], $a );
+	$names = array_values( array_filter( array_map( 'trim', preg_split( '/[,\n]/', implode( "\n", sb_lines( $c ) ) ) ) ) );
+	$all   = $a['alle'] !== '';
+	if ( $all ) { // vollständige Liste: alphabetisch, Anzahl rechts
+		usort( $names, fn( $x, $y ) => strcmp( remove_accents( mb_strtolower( $x ) ), remove_accents( mb_strtolower( $y ) ) ) );
+		$a['rechts'] = count( $names ) . ' ' . sb_t( 'Kunden' );
+	}
+	$right = $a['link'] !== '' ? sb_t( 'Alle Kunden →' ) : $a['rechts'];
+	return '<section class="sb sb-sec sb-w sb-cl' . ( $all ? ' sb-cl-all' : '' ) . '">' . sb_head( $a['titel'], $right, $a['link'] ) . '<p>' . implode( '<i>/</i>', array_map( 'esc_html', $names ) ) . '</p></section>';
 } );
 
 add_shortcode( 'sb_profile', function ( $a, $c = '' ) {
@@ -229,7 +236,7 @@ add_action( 'vc_before_init', function () {
 		'sb_services'  => [ 'Leistungen', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Was wir tun' ] ), $f( 'textarea', 'content', 'Eine Zeile pro Leistung: Titel | Text | Bild-ID' ) ] ],
 		'sb_featured'  => [ 'Ausgewählte Arbeiten', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Ausgewählte Arbeiten' ] ), $f( 'textfield', 'anzahl', 'Anzahl', [ 'value' => '4' ] ), $f( 'textfield', 'link', 'Link „Alle Projekte“' ) ] ],
 		'sb_index'     => [ 'Projektverzeichnis', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Projektverzeichnis' ] ) ] ],
-		'sb_clients'   => [ 'Kundenliste', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Für' ] ), $f( 'textarea', 'content', 'Namen, mit Komma getrennt' ) ] ],
+		'sb_clients'   => [ 'Kundenliste', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Für' ] ), $f( 'textfield', 'link', 'Link „Alle Kunden“ (z. B. /kunden/)' ), $f( 'textfield', 'alle', 'Vollständige Liste (1 = alphabetisch, kleinere Schrift)' ), $f( 'textarea', 'content', 'Namen, mit Komma getrennt' ) ] ],
 		'sb_profile'   => [ 'Profil', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Profil' ] ), $f( 'textfield', 'zahl', 'Große Zahl', [ 'value' => '25+' ] ), $f( 'textfield', 'label', 'Text unter der Zahl' ), $f( 'textarea_html', 'content', 'Text' ) ] ],
 		'sb_contact'   => [ 'Kontaktabschluss', [ $f( 'textfield', 'titel', 'Titel' ), $f( 'textarea', 'content', 'Text' ), $f( 'textfield', 'button', 'Button' ), $f( 'textfield', 'link', 'Link' ) ] ],
 	];

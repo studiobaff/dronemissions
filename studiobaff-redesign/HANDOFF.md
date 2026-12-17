@@ -65,3 +65,23 @@
 - Akzentfarbe im Customizer (`sb_accent`), Textfarbe darauf automatisch.
 - Lokal getestet: 1440 und 390 px, keine JS-/PHP-Fehler, kein seitliches Scrollen.
 - **Farbe entschieden: Schwarz/Weiß** (16.12.). Standard-Akzent #111111, Hover in Grau (`--sb-hl`), Vorschau und Theme 1.1.1 umgestellt. Varianten-Bild `farbvarianten.png` bleibt zum Vergleich.
+
+## Projektsammlung (16.12.2026 abends)
+- `projekte-sammlung.md` – Prüftabelle: 18 neue Projekte aus Vimeo (gruppiert, Doppel/Rohmaterial markiert),
+  Ergänzungen zu bestehenden Projekten, offene Fragen pro Projekt.
+- `studiobaff-child/tools/projekte-neu.json` – ein Objekt pro Zeile (slug, titel, jahr, kunde, leistung, kategorien,
+  beschreibung, video, videos_weitere, embed, link, featured, bestaetigt, quelle, offen, thumbnail).
+  Alle Einträge stehen auf `"bestaetigt": false`, bis Florian die Tabelle geprüft hat.
+- `tools/setup.php` Schritt 4b: legt bestätigte JSON-Einträge als Entwurf an (`alle` = auch unbestätigte),
+  füllt nur leere Felder, setzt Vimeo-Vorschaubild als Beitragsbild. Neue Kategorie `event` (Event & Livestream).
+  Weitere Videos landen in `_sb_videos_weitere` (wird im Theme noch nicht angezeigt).
+- Kunde-Schreibweise: „Endkunde / Partner“ mit kurzen Anzeigenamen (ÖBB-Infrastruktur / Geoconsult, ÖBB-Infrastruktur / ostertag ARCHITECTS). Geoconsult = Geoconsult Wien ZT Ges.m.b.H., meist Partner für ASFINAG, ÖBB-Infrastruktur, APG. Kundenliste „Für“ in setup.php aktualisiert. Schritt 4c überschreibt alte Kundennamen im Feld `_sb_kunde` aller Projekte (Probelauf zeigt alt → neu); alte Namen im Seiteninhalt werden nur gemeldet.
+- Regel: Kunde/Jahr nur aus Quelle; Jahr = Vimeo-Upload-Jahr (ÖSGI: Event 25.6.2011 laut Beschreibung).
+- SmugMug: photoservice.studiobaff.com ist erreichbar, zeigt öffentlich aber keine Galerien. Login wird nicht
+  über Claude gemacht (keine Passwörter). Offen: Galerieliste von Florian (Export/Screenshot von Organize oder Share-Links).
+- Bahnhof Hall (`oebb-bahnhof-hall`) existiert online, fehlt aber in `setup.php`.
+- Prüfformular mit Häkchen/Dropdowns: `projekte-pruefen.html`, als Artifact https://claude.ai/artifact/9sPfkaXLs9C2W5kdsG6qNH (privat); Antworten per „kopieren“ in den Chat. Checkliste: `projekte-checkliste.md`. Firmennamen geprüft (Sammlung Abschnitt F, IBV → IVB).
+- `kunden-alte-seite.md`: 121 Kunden aus „Unsere Kunden“ der alten Startseite (Bio Wipptal = Kunde, ÖSGI = Soka Gakkai, Geoconsult Wien bestätigt).
+- Kunden: Startseite zeigt Auswahl mit Link „Alle Kunden →“ (/kunden/); neue Seite „Kunden“ (setup.php Schritt 5b, Entwurf) mit 123 Namen alphabetisch, kleinere Schrift (`[sb_clients alle="1"]`). Schreibweisen-Vorschlag alt → neu in `kunden-alte-seite.md`, unsichere Namen dort markiert.
+- Prüfformular-Antworten 17.12. übernommen: 17 Projekte (4 bestätigt); Nationalpark-Karte → S1 Lobau, Pottendorfer Zeitraffer → Ebreichsdorf (setup.php `weitere`), Gossensass nicht zeigen; neu: IVB-Panoramatour, Netz-NÖ-Fotomontagen; Bahnhof Hall in setup.php.
+- Noch offen: Panoramatouren, weitere SuperSplat-Szenen, Projekte 2024–2026 ohne Online-Medien.
