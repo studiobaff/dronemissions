@@ -2,7 +2,7 @@
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
  * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.0.2
+ * Version: 1.0.3
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -20,7 +20,7 @@ add_action( 'template_redirect', function () {
 	}
 	$u    = plugin_dir_url( __FILE__ ) . 'assets/';
 	$home = home_url( '/' );
-	$v    = '1.0.2';
+	$v    = '1.0.3';
 	status_header( 200 );
 	nocache_headers();
 	header( 'Content-Type: text/html; charset=utf-8' );
@@ -53,7 +53,7 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 :focus-visible{outline:2px solid #111;outline-offset:3px}
 .w{width:100%;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
 header .w{display:flex;align-items:center;height:72px}
-.logo{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;font-size:22px;letter-spacing:-.02em}
+.logo{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-size:22px;letter-spacing:-.02em}
 main{flex:1;display:flex;flex-direction:column}
 h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(54px,min(8.5vw,13vh),160px);line-height:1.02;letter-spacing:-.01em;margin:0;padding:clamp(16px,4vh,48px) 0 clamp(16px,2.5vh,32px);max-width:12ch}
 h1 em{font-style:italic}
