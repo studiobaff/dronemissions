@@ -85,3 +85,9 @@
 - Kunden: Startseite zeigt Auswahl mit Link „Alle Kunden →“ (/kunden/); neue Seite „Kunden“ (setup.php Schritt 5b, Entwurf) mit 123 Namen alphabetisch, kleinere Schrift (`[sb_clients alle="1"]`). Schreibweisen-Vorschlag alt → neu in `kunden-alte-seite.md`, unsichere Namen dort markiert.
 - Prüfformular-Antworten 17.12. übernommen: 17 Projekte (4 bestätigt); Nationalpark-Karte → S1 Lobau, Pottendorfer Zeitraffer → Ebreichsdorf (setup.php `weitere`), Gossensass nicht zeigen; neu: IVB-Panoramatour, Netz-NÖ-Fotomontagen; Bahnhof Hall in setup.php.
 - Noch offen: Panoramatouren, weitere SuperSplat-Szenen, Projekte 2024–2026 ohne Online-Medien.
+
+## 17.12.2026 – Projekte übernommen, Startseite „erstes Kapitel“
+- Branch `claude/beautiful-euler-nfjrq2` (Projektsammlung) in diesen Branch gemergt. In `projekte-neu.json` die 8 Projekte mit „alles beantwortet – Häkchen fehlt“ auf `bestaetigt: true` gesetzt (jetzt 12 bestätigt). Offen bleiben: Lauterach (Video 2023?), Athesia (Kurztext), freie Zeitraffer (zeigen?), IVB, Netz NÖ; Stockerau ohne Leistung.
+- Vorschau: 27 Projekte (11 neue mit Vimeo-Film und Vorschaubild `img/v-*.jpg`), Filter „Event & Livestream“, Sortierung nach Endjahr, Kundennamen vereinheitlicht. Englische Texte der neuen Projekte fehlen noch.
+- Neu: Plugin `studiobaff-startseite/` (+ ZIP). Ersetzt nur die Startseite durch das erste Kapitel ohne Menü, ohne Theme-Wechsel, ohne Tracking-Skripte. Deaktivieren = alte Startseite zurück. Lokal getestet (1440/390, keine Fehler). Vorschau-Artifact „studiobaff – Startseite (erstes Kapitel)“.
+- Online: noch nicht. Kein Zugang zur Live-Seite; Installation muss Florian machen (Plugin hochladen und aktivieren, vorher Backup).

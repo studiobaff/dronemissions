@@ -1,0 +1,14 @@
+=== studiobaff – Startseite (erstes Kapitel) ===
+
+Zeigt auf www.studiobaff.com/ nur das erste Kapitel des neuen Auftritts:
+Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild, Fußzeile – ohne Menü.
+
+- Alle anderen Seiten (Projekte, Impressum, Datenschutz …) bleiben, wie sie sind.
+- Kein Theme-Wechsel nötig, Salient bleibt aktiv.
+- Die Seite lädt keine Tracking- oder Cookie-Skripte und keine Google-Schriften
+  (Schriften liegen im Plugin), daher erscheint dort auch kein Cookie-Banner.
+- Angemeldet kann man die alte Startseite weiter ansehen: www.studiobaff.com/?alt
+- Rückgängig: Plugin deaktivieren – die alte Startseite ist sofort wieder da.
+
+Installation: Plugins → Installieren → Plugin hochladen → studiobaff-startseite.zip → Aktivieren.
+Falls ein Cache-Plugin oder Server-Cache aktiv ist: danach Cache leeren.
