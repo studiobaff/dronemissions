@@ -129,3 +129,12 @@
   Cloud-Sitzung). Nichts erfasst, in SmugMug nichts geändert. Diese Aufgabe nur noch **lokal auf SAPO** starten
   (in der Vorschlagskarte „auf diesem Rechner“ wählen, nicht „Cloud“). Alternative ohne Browser: Florian schickt
   Screenshots/Export der Organize-Ansicht oder Share-Links, dann kann auch eine Cloud-Sitzung zuordnen.
+
+## 17.12.2026 nachmittags – SmugMug erfasst (lokale Sitzung auf SAPO)
+- Erfasst über Florians angemeldeten Browser (Organize / SmugMug-API v2), **nur gelesen**, in SmugMug nichts geändert.
+- `smugmug-bestand.md` gefüllt: 1.053 Knoten (155 Ordner, 898 Galerien). Portfolio-relevant gelistet: 563 Galerien / 21.706 Bilder,
+  mit URL, Bildzahl, Datum, Sichtbarkeit, Projektvorschlag. Privat und nicht einzeln gelistet: iOS-Uploads (239), Friends/Family/Vivian (115).
+- Datum in SmugMug = letzte Bildänderung (Umzüge 2022-09 und 2024-06), **nicht Projektjahr**.
+- Ergebnisse zu den offenen Punkten: Netz NÖ = 2 Galerien 2025; Lauterach-Fotos 2023 (Ordner LUSTENAU-HARD-LAUTERACH); Hall = 22 Bilder, Jahr offen; IVB nur „Bhf Rum“, kein Tour-Link.
+- Viele neue Kandidaten (Pottendorfer Linie Baudoku 2020–26, ASFINAG S 10 Nord B, VBB 2025, Bon Ton, Yachting …) → Florian entscheidet.
+- Offen: Bildauswahl (Abschnitt 2) braucht wieder den angemeldeten Browser; `projekte-neu.json` noch nicht geändert.
