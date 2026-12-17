@@ -131,3 +131,8 @@
 - Athesia: Serie „AthesiaIC“ 0–10 (11 Filme, 15.03.2016). Intro-Titel: „Final Pitch Presentation – Athesia Digital Innovation Camp“, Logo „what a VENTURE“ im Bild. Titel/Text als Vorschlag, bleibt unbestätigt; Ort fehlt.
 - IVB und Netz NÖ: auf Vimeo nichts gefunden (Suche IVB, Innsbruck, Netz, EVN, Umspannwerk, Geoconsult, panorama). Braucht Angaben von Florian.
 - Logo: font-weight 300 (Helvetica Neue Light auf Mac/iOS) + antialiased, überall (Prototyp, Teaser, Plugin 1.0.3, Child Theme). Wo keine Light-Variante existiert (Windows/Arial), bleibt Regular.
+
+## 17.12.2026 – Abgleich der beiden Sitzungen (Branch claude/beautiful-euler-nfjrq2)
+- `claude/amazing-gauss-dawesj` (inkl. Logo Light, Plugin 1.0.3) hier hineingemergt. In `projekte-neu.json` gelten Florians direkte Antworten vor den Vimeo-Vorschlägen; Athesia = Titel „Athesia Digital Innovation Camp“ (aus Intro-Film) + Florians Beschreibung „Impulsworkshop“ + 11 Filme, bestätigt; Stockerau = Lokalaugenschein/Drohne als Vorleistung für „Park-and-Ride der Zukunft“, Kategorien infrastruktur+photo; freie Zeitraffer bestätigt (mit Ort).
+- **Für die andere Sitzung:** bitte diesen Branch (`claude/beautiful-euler-nfjrq2`) vor der nächsten Änderung an `projekte-neu.json` hineinmergen – sonst gehen Florians Antworten von 17.12. mittags verloren.
+- Logo unter Windows: Helvetica Light fehlt dort (Arial Regular). Getesteter Vorschlag, nicht übernommen: Fallback `"Inter Tight"` mit Gewicht 300 vor Arial (Google-Font-Link um 300 erweitern; Plugin-Schriftdatei deckt nur 400–600 ab).
