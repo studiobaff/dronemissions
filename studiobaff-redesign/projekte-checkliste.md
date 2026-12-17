@@ -3,13 +3,13 @@
 Stand 17.12.2026 nach Prüfformular. Details: `projekte-sammlung.md`.
 
 ## Projekte
-- [ ] **ÖBB Flughafenspange** (2023) – ÖBB-Infrastruktur – 3D-Animation
+- [x] **ÖBB Flughafenspange** (2023) – ÖBB-Infrastruktur – 3D-Animation
 - [ ] **Haltestelle Lauterach** (2013) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
   - [ ] Video 2023 (BHf Lauterach 2023 03): gehört dazu, eigenes Projekt oder weglassen?
-- [ ] **Der neue Bahnhof Lienz** (2019) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation, Film
-- [ ] **Der neue Bahnhof Lustenau** (2015–16) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
-- [ ] **S1 Tunnel Donau-Lobau** (2016–21) – ASFINAG / Geoconsult – 3D-Animation, Erklärfilm, Kartenanimation
-- [ ] **APG Zentralraum Oberösterreich** (2021) – APG Austrian Power Grid / Geoconsult – Konzept, Film, Videoschnitt, animierte Karte, Zeitraffer, Drohne
+- [x] **Der neue Bahnhof Lienz** (2019) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation, Film
+- [x] **Der neue Bahnhof Lustenau** (2015–16) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
+- [x] **S1 Tunnel Donau-Lobau** (2016–21) – ASFINAG / Geoconsult – 3D-Animation, Erklärfilm, Kartenanimation
+- [x] **APG Zentralraum Oberösterreich** (2021) – APG Austrian Power Grid / Geoconsult – Konzept, Film, Videoschnitt, animierte Karte, Zeitraffer, Drohne
 - [x] **Anschlussstelle Stockerau Mitte und Park-and-Ride** (2022) – ASFINAG und ÖBB-Infrastruktur – ?
   - [ ] Leistung fehlt noch.
 - [x] **Güterzentrum Wien Süd – Ausbaustufe 1** (2015) – ÖBB-Infrastruktur / Geoconsult – Interaktive Tour, 3D
@@ -18,7 +18,7 @@ Stand 17.12.2026 nach Prüfformular. Details: `projekte-sammlung.md`.
 - [ ] **ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg** (2011) – ÖSGI – Eventfilm, Mehrkamera
 - [ ] **AthesiaIC 10 Award Ceremony** (2016) – Athesia – Eventfilm
   - [ ] Kurztext (Ort, Anlass) fehlt.
-- [ ] **For Forest – Zeitraffer Tag/Nacht** (2019) – For Forest – Zeitraffer
+- [x] **For Forest – Zeitraffer Tag/Nacht** (2019) – For Forest – Zeitraffer
 - [ ] **Zeitraffer & freie Arbeiten** (2012–13) – studiobaff (frei) – Zeitraffer, Film
   - [ ] Überhaupt zeigen? Als Sammelprojekt oder weglassen?
 - [ ] **Brücke Ebenfurth – Gaussian Splat** (2026) – ÖBB-Infrastruktur – Gaussian Splat, Drohne
