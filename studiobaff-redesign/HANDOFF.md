@@ -181,3 +181,9 @@
 - Kategorie-Zeilen „X → X“ sind wirkungslos (HTML-Entity-Vergleich), unkritisch.
 - Noch nicht nachgezogen (setup.php lässt Felder bestehender Projekte stehen): Stockerau Leistung/Text, Lauterach Leistung, IVB/Netz NÖ (unbestätigt).
 - Alte Entwürfe 3357 (Leistungen – Neu 2026) und 3358 (Profil – Neu 2026, beide vom 22.07.2026, WPBakery) auf Florians Wunsch in den Papierkorb verschoben (30 Tage wiederherstellbar).
+
+## 17.12.2026 – Check nach Updates (WordPress 7.2)
+
+- WordPress 7.2, Salient 18.5.0, WPBakery 9.0.1.1, alle Plugins aktiv. Startseite (Plugin 1.2.1), /projekte/, /contact/, /impressum/, Datenschutz: 200, keine JS-Fehler, keine 4xx, kein seitliches Scrollen (1440/390). REST-Zugang ok.
+- Bestehend, nicht durch Update verursacht: Borlabs blockiert Google Fonts (Source Sans Pro, Open Sans) bis zur Einwilligung → ohne Einwilligung Ersatzschrift (Serif). Erledigt sich mit dem Child Theme (Schriften lokal).
+- Neues inaktives Theme „ipsum“ 1.0 auf dem Server (nicht von uns).
