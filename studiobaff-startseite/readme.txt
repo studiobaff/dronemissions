@@ -22,4 +22,6 @@ Inhalt und Gestaltung lassen sich über die WordPress-Schnittstelle ändern
 - sb_startseite_body   HTML zwischen <body> und </body>
   Platzhalter: {{home}}, {{assets}}, {{v}}, {{email}}
 Leerer Wert = eingebaute Fassung. Zurücksetzen: alle vier Werte leer speichern.
+Ab 1.1.1: Falls der Server den Header „Authorization“ nicht an PHP weitergibt, wird ersatzweise
+„X-Sb-Auth: benutzer:anwendungspasswort“ (nur REST) akzeptiert.
 Das Anwendungspasswort kann jederzeit unter Benutzer → Profil → Anwendungspasswörter widerrufen werden.

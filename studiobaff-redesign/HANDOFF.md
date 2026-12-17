@@ -134,3 +134,6 @@
 - Lokal getestet: Standard-Ausgabe = 1.0.4 (Haus-Symbol, Light-Logo, kleine Fußzeile); REST-Update mit Anwendungspasswort ändert Titel/CSS/Body; Zurücksetzen auf leer funktioniert; ohne Login 401.
 - Nächster Schritt: Florian installiert 1.1.0 (Version ersetzen!), legt Anwendungspasswort an, hinterlegt es per sicherem Formular für Host www.studiobaff.com (Basic Auth). Danach spielt Claude Änderungen selbst ein.
 - SSH/SFTP (studiobaff.com:22, FTP 21) ist aus dieser Umgebung nicht erreichbar (connection refused); Zugangsdaten dafür lassen sich hier auch nicht sicher hinterlegen.
+- Live-Test: Anmeldung per Anwendungspasswort scheitert – auch absichtlich falsche Basic-Auth-Daten ergeben `rest_not_logged_in` statt `invalid_username` → der Server (nginx/PHP) gibt den Header „Authorization“ nicht an WordPress weiter.
+- 1.1.1: Ersatz-Header `X-Sb-Auth: benutzer:anwendungspasswort` (auch „Basic <base64>“), nur für REST-Anfragen, geprüft mit `wp_authenticate_application_password`. Lokal getestet: richtig → Zugriff, falsch/ohne → 401.
+- Danach Zugangsdaten neu im sicheren Formular hinterlegen: Host www.studiobaff.com, Header `X-Sb-Auth`, ohne Präfix, Wert `benutzer:anwendungspasswort`.

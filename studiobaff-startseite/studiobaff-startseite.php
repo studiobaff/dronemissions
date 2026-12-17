@@ -2,7 +2,7 @@
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
  * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Inhalt und Gestaltung lassen sich über die REST-API (Einstellungen sb_startseite_*) aktualisieren. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SB_STARTSEITE_VERSION = '1.1.0';
+const SB_STARTSEITE_VERSION = '1.1.1';
 
 /** Eingebaute Gestaltung. Gilt, solange die Einstellung sb_startseite_css leer ist. */
 function sb_startseite_default_css() {
@@ -100,6 +100,31 @@ add_action( 'init', function () {
 		);
 	}
 } );
+
+/**
+ * Manche Server geben den Header „Authorization“ nicht an PHP weiter. Dann funktionieren
+ * Anwendungspasswörter nicht. Ersatzweise wird „X-Sb-Auth: benutzer:anwendungspasswort“ akzeptiert –
+ * geprüft wird genau wie bei WordPress-Anwendungspasswörtern, nur für REST-Anfragen.
+ */
+add_filter( 'determine_current_user', function ( $user_id ) {
+	if ( $user_id || empty( $_SERVER['HTTP_X_SB_AUTH'] ) || ! wp_is_application_passwords_available() ) {
+		return $user_id;
+	}
+	$uri = isset( $_SERVER['REQUEST_URI'] ) ? (string) $_SERVER['REQUEST_URI'] : '';
+	if ( false === strpos( $uri, '/wp-json/' ) && false === strpos( $uri, 'rest_route=' ) ) {
+		return $user_id;
+	}
+	$raw = trim( wp_unslash( $_SERVER['HTTP_X_SB_AUTH'] ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
+	if ( 0 === stripos( $raw, 'basic ' ) ) {
+		$raw = (string) base64_decode( substr( $raw, 6 ), true );
+	}
+	$pos = strpos( $raw, ':' );
+	if ( false === $pos ) {
+		return $user_id;
+	}
+	$user = wp_authenticate_application_password( null, substr( $raw, 0, $pos ), substr( $raw, $pos + 1 ) );
+	return ( $user instanceof WP_User ) ? $user->ID : $user_id;
+}, 30 );
 
 add_action( 'template_redirect', function () {
 	if ( ! is_front_page() || is_admin() || is_feed() || wp_doing_ajax() ) {
