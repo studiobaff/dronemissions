@@ -25,3 +25,7 @@ Leerer Wert = eingebaute Fassung. Zurücksetzen: alle vier Werte leer speichern.
 Ab 1.1.1: Falls der Server den Header „Authorization“ nicht an PHP weitergibt, wird ersatzweise
 „X-Sb-Auth: benutzer:anwendungspasswort“ (nur REST) akzeptiert.
 Das Anwendungspasswort kann jederzeit unter Benutzer → Profil → Anwendungspasswörter widerrufen werden.
+
+Ab 1.2.0 – Einrichtung des Child Themes ohne Serverzugang:
+POST /wp-json/sb-startseite/v1/setup  {"args":[]} = Probelauf, {"args":["schreiben"]} = speichern.
+Führt themes/studiobaff-child/tools/setup.php aus und gibt das Protokoll zurück. Nur Administratoren.

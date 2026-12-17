@@ -138,3 +138,9 @@
 - 1.1.1: Ersatz-Header `X-Sb-Auth: benutzer:anwendungspasswort` (auch „Basic <base64>“), nur für REST-Anfragen, geprüft mit `wp_authenticate_application_password`. Lokal getestet: richtig → Zugriff, falsch/ohne → 401.
 - Danach Zugangsdaten neu im sicheren Formular hinterlegen: Host www.studiobaff.com, Header `X-Sb-Auth`, ohne Präfix, Wert `benutzer:anwendungspasswort`.
 - 17.12.: Zugang über X-Sb-Auth funktioniert live (GET /wp/v2/settings liefert sb_startseite_*). Alle vier Werte leer = eingebaute Fassung 1.1.1.
+
+## 17.12.2026 – Einrichtung der ganzen Website vorbereitet
+
+- Plan (Florian: „Ja vorbereiten“): Backup + Updates → Florian lädt `studiobaff-child.zip` (NICHT aktivieren) und `studiobaff-startseite.zip` 1.2.0 hoch → Claude Probelauf → nach OK „schreiben“ (alles Entwurf) → Florian prüft in Live-Vorschau → Theme aktivieren, Plugin zurücknehmen.
+- Plugin 1.2.0: REST-Route `POST /wp-json/sb-startseite/v1/setup` (`args`: schreiben, alle) führt `tools/setup.php` des Child Themes aus; WP-CLI-Ersatz in `includes/wp-cli-shim.php` sammelt das Protokoll. Lokal getestet (Probelauf 82 Zeilen, ohne Login 401).
+- Risiko: Schreiblauf lädt Vorschaubilder → bei kurzem PHP/nginx-Timeout ggf. mehrmals ausführen (setup.php überspringt Vorhandenes).

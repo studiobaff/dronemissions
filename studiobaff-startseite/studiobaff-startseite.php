@@ -2,7 +2,7 @@
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
  * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Inhalt und Gestaltung lassen sich über die REST-API (Einstellungen sb_startseite_*) aktualisieren. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.1.1
+ * Version: 1.2.0
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SB_STARTSEITE_VERSION = '1.1.1';
+const SB_STARTSEITE_VERSION = '1.2.0';
 
 /** Eingebaute Gestaltung. Gilt, solange die Einstellung sb_startseite_css leer ist. */
 function sb_startseite_default_css() {
@@ -125,6 +125,57 @@ add_filter( 'determine_current_user', function ( $user_id ) {
 	$user = wp_authenticate_application_password( null, substr( $raw, 0, $pos ), substr( $raw, $pos + 1 ) );
 	return ( $user instanceof WP_User ) ? $user->ID : $user_id;
 }, 30 );
+
+/**
+ * Einrichtung des Child Themes ohne Serverzugang:
+ * POST /wp-json/sb-startseite/v1/setup  { "args": ["schreiben", "alle"] }  – ohne args = Probelauf.
+ * Führt wp-content/themes/studiobaff-child/tools/setup.php aus (sonst nur per WP-CLI möglich)
+ * und gibt das Protokoll zurück. Nur für Administratoren.
+ */
+add_action( 'rest_api_init', function () {
+	register_rest_route(
+		'sb-startseite/v1',
+		'/setup',
+		array(
+			'methods'             => 'POST',
+			'permission_callback' => function () {
+				return current_user_can( 'manage_options' );
+			},
+			'callback'            => function ( WP_REST_Request $req ) {
+				$file = get_theme_root() . '/studiobaff-child/tools/setup.php';
+				if ( ! is_readable( $file ) ) {
+					return new WP_Error( 'sb_no_theme', 'Child Theme studiobaff-child ist nicht installiert.', array( 'status' => 404 ) );
+				}
+				if ( ! class_exists( 'WP_CLI', false ) ) {
+					require_once __DIR__ . '/includes/wp-cli-shim.php';
+				}
+				SB_Setup_Log::$l = array();
+				$args = array_values( array_intersect( (array) $req->get_param( 'args' ), array( 'schreiben', 'alle' ) ) );
+				if ( function_exists( 'set_time_limit' ) ) {
+					@set_time_limit( 600 ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
+				}
+				$t = microtime( true );
+				try {
+					( function () use ( $file, $args ) {
+						include $file;
+					} )();
+				} catch ( Throwable $e ) {
+					SB_Setup_Log::$l[] = 'Fehler: ' . $e->getMessage();
+				}
+				return array(
+					'args'     => $args,
+					'sekunden' => round( microtime( true ) - $t, 1 ),
+					'log'      => SB_Setup_Log::$l,
+				);
+			},
+		)
+	);
+} );
+
+class SB_Setup_Log {
+	/** @var string[] */
+	public static $l = array();
+}
 
 add_action( 'template_redirect', function () {
 	if ( ! is_front_page() || is_admin() || is_feed() || wp_doing_ajax() ) {
