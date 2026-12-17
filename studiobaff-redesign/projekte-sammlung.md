@@ -11,7 +11,7 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB-Infrastruktur | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | alles beantwortet – Häkchen fehlt |
 | 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/63314440 | – | ✅ bestätigt (17.12.2026) |
-| 2 | `haltestelle-lauterach-luft` | Haltestelle Lauterach – Luftaufnahmen | 2023 | ÖBB-Infrastruktur / ostertag ARCHITECTS | Drohne, Fotografie | infrastruktur, photo | https://vimeo.com/813141102 | – | ✅ bestätigt (getrennt von 3D, 17.12.2026) – Kunde prüfen |
+| 2 | `haltestelle-lauterach-luft` | Haltestelle Lauterach – Luftaufnahmen | 2023 | ÖBB-Infrastruktur | Drohne, Fotografie | infrastruktur, photo | https://vimeo.com/813141102 | – | ✅ bestätigt (getrennt von 3D, 17.12.2026) |
 | 3 | `bahnhof-lienz` | Der neue Bahnhof Lienz | 2019 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation, Film | infrastruktur, 3d | https://vimeo.com/334322140 | – | alles beantwortet – Häkchen fehlt |
 | 4 | `bahnhof-lustenau` | Der neue Bahnhof Lustenau | 2015–16 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/173999218 | 122740550 | alles beantwortet – Häkchen fehlt |
 | 5 | `asfinag-s1-tunnel-donau-lobau` | S1 Tunnel Donau-Lobau | 2016–21 | ASFINAG / Geoconsult | 3D-Animation, Erklärfilm, Kartenanimation | infrastruktur, 3d | https://vimeo.com/160916857 | 627477471, 626618431, 625159795 | alles beantwortet – Häkchen fehlt |

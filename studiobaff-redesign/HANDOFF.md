@@ -106,4 +106,4 @@
 - `freie-zeitraffer`: bleibt unbestätigt, offen = „Nicht zeigen“ → setup.php legt es nicht an.
 - Prototyp: 28 Projekte, EN-Texte ergänzt.
 - Statement neu (Florian, 17.12.): „Wir finden Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We find images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php)
-- Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts wurde von 2013 übernommen – prüfen. Prototyp: 29 Projekte.
+- Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts: ÖBB-Infrastruktur (bestätigt). Prototyp: 29 Projekte.
