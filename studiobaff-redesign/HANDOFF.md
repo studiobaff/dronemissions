@@ -201,3 +201,11 @@
   4. Menü 151 der Position top_nav zuweisen.
   5. Startseiten-Plugin deaktivieren lassen (Florian) bzw. Werte leeren.
   6. Projekte mit Florians neueren Angaben nachziehen (Meta per REST, sobald Theme aktiv).
+
+## 17.12.2026 abends – UMGESCHALTET
+
+- Florian hat studiobaff-child 1.1.4 aktiviert. Danach per REST: alte Seiten 2825/2748/2922/2092 → Entwurf, Slug `…-alt`; neue Seiten 3397 /leistungen/, 3398 /projekte/, 3399 /profil/, 3400 /contact/, 3401 /kunden/ veröffentlicht (Titel ohne „– Neu 2026“); 3356 „Home“ veröffentlicht (Slug home-2, weil „home“ belegt) und als Startseite gesetzt (vorher page_on_front 2129); Menü 151 → top_nav (vorher Menü 87).
+- Geprüft 1440/390: alle Unterseiten 200, neues Menü, keine JS-Fehler, keine 4xx, kein seitliches Scrollen. Projektverzeichnis zeigt 19 veröffentlichte Projekte – die 18 neuen sind noch Entwürfe.
+- Startseite wird weiterhin vom Plugin ausgeliefert, bis Florian es deaktiviert.
+- Rückweg: Salient aktivieren, Seiten-Slugs/Status zurück (siehe oben), page_on_front 2129, Menü 87 → top_nav.
+- Offen: neue Projekte veröffentlichen (Florian fragen), Logo-Text zeigt Website-Titel „studiobaff.com“.
