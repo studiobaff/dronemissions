@@ -109,3 +109,4 @@
 - Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts: ÖBB-Infrastruktur (bestätigt). Prototyp: 29 Projekte.
 - Startseiten-Plugin: Überschrift wieder „Wir machen Komplexes sichtbar.“ (Florian: erster Satz war besser). Der neue Satz „Wir schaffen Bilder …“ bleibt nur als zweites Kapitel (Statement) im Prototyp/Theme. Plugin-Version 1.0.1.
 - Lead-Text: „räumliche Erfassung“ → „Spatial Capture“ auch auf Deutsch (Prototyp, setup.php, Plugin 1.0.2).
+- „Handel“ aus der Zeile „Infrastruktur · Architektur · Kultur“ entfernt (DE/EN, Prototyp, setup.php, Plugin).

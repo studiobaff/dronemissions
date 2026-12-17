@@ -78,7 +78,7 @@ footer a:hover{color:#fff}
   <h1>Wir machen Komplexes <em>sichtbar.</em></h1>
   <div class="lead">
    <p>Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.</p>
-   <p>Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien</p>
+   <p>Infrastruktur · Architektur · Kultur<br>Seit über 25 Jahren, Wien</p>
   </div>
  </div>
  <figure><img src="<?php echo esc_url( $u . 'hero.jpg?v=' . $v ); ?>" width="1800" height="1202" alt="Bahnhof Hennersdorf bei Nacht, Lichtspuren auf der Straße" fetchpriority="high"><span class="cr">Fotografie: studiobaff</span></figure>
