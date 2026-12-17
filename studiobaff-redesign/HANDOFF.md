@@ -150,3 +150,11 @@
 - 1.1.1: Ersatz-Header `X-Sb-Auth: benutzer:anwendungspasswort` (auch „Basic <base64>“), nur für REST-Anfragen, geprüft mit `wp_authenticate_application_password`. Lokal getestet: richtig → Zugriff, falsch/ohne → 401.
 - Danach Zugangsdaten neu im sicheren Formular hinterlegen: Host www.studiobaff.com, Header `X-Sb-Auth`, ohne Präfix, Wert `benutzer:anwendungspasswort`.
 - 17.12.: Zugang über X-Sb-Auth funktioniert live (GET /wp/v2/settings liefert sb_startseite_*). Alle vier Werte leer = eingebaute Fassung 1.1.1.
+
+## 2026-12-17 – Logo auch unter Windows dünn (Branch claude/beautiful-euler-nfjrq2)
+- Logo-Schrift jetzt `"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif`, Stärke 300. Ohne Helvetica (Windows, Android) greift Inter Tight Light.
+- Die vorhandene `InterTight.woff2` ist die variable Google-Datei (byte-gleich), deckt also 300–600 ab; nur die `@font-face`-Angaben wurden auf `300 600` erweitert (fonts.css, Plugin).
+- Geändert: index.html, teaser.html, studiobaff-child (fonts.css, studiobaff.css `--sb-logo`, page-teaser.php), Plugin studiobaff-startseite.php.
+- Versionen: Plugin 1.1.2, Child-Theme 1.1.2; beide ZIPs neu gebaut. **Live erst nach Plugin-Update** (ZIP hochladen; oder sb_startseite_css per REST, falls eigenes CSS gesetzt ist – dann dort `.logo`-Schrift und `@font-face` ebenso anpassen).
+- Entwurf-Artifact (3WDGaiB6NfKhz7XnNDnBRk) ebenfalls aktualisiert.
+- Andere Sitzung (claude/amazing-gauss-dawesj): bitte diesen Branch mergen, bevor Logo/Plugin weiter geändert werden.
