@@ -114,3 +114,12 @@
   Neue Projektkandidaten: Verbindungsbahn Bürgerinfo 2025–26 (26 Videos), Ebenfurth Ersatzbrücke 2026 (20, zum Splat-Projekt), Abbruch Brücke Werkskanal 2026, Park-and-Ride der Zukunft 2022–23 (Stockerau), APG 380-kV-Ersatzneubau 2017, Semmering-Basistunnel 2015, Donaubrücke Mauthausen 2022, ÖBB B60 Unterführung 2021, MAMUZ 2019, Mestiachala 360° 2018; unklar: W15 (Dez 2026), HFG „NS – Warum“, GA WVZ, Zeitraffer OA/NZ. Private Videos (Schule/Familie/Konzerte, SGI intern) markiert.
 - Antworten Florian eingetragen: Stockerau = Lokalaugenschein/Drohne als Vorleistung für Park-and-Ride der Zukunft; Lauterach + Fotodoku auf SmugMug (3D vs. Realität); AthesiaIC = Impulsworkshop (bestätigt); freie Zeitraffer zeigen, mit Ortsangabe (bestätigt); IVB = Panoramatour zur Linie nach Rum (Ort prüfen); Netz NÖ = Fotomontagen Strommasten für Anrainer, UVP-Vorbereitung. 16 von 18 bestätigt.
 - SmugMug: nur über lokale Sitzung mit Florians angemeldetem Browser (Vorschlag „SmugMug-Archiv durchgehen“); Showreel als eigene Sitzung vorgeschlagen.
+
+## 17.12.2026 – SmugMug-Archiv: blockiert (Cloud-Sitzung)
+- Ziel: alle SmugMug-Galerien (auch nicht öffentliche) erfassen, Projekten zuordnen, 3–8 finale Bilder je Projekt vorschlagen.
+- Vorlage angelegt: `smugmug-bestand.md` (Tabellen + offene Punkte Hall, Lauterach, Netz NÖ, IVB).
+- Blockiert: Die Cloud-Sitzung kommt nicht an Florians Browser. Rechner „SAPO“, Ordner `dronemissions` ist in der
+  Remote-Control-Liste, wird Cloud-Sitzungen aber nicht angeboten (Ursache unsicher: Ordner in verstecktem Verzeichnis
+  unter Home/~/Library, Claude-App veraltet, oder Befehle aus Cloud-Sitzungen nicht erlaubt). Keine Browser-Tools verfügbar.
+- Weiter: Aufgabe in einer **lokalen** Sitzung in der Claude-Desktop-App auf SAPO starten (Branch `claude/fervent-hamilton-tntbfc`),
+  Florian meldet sich im integrierten Browser oder in Chrome selbst bei SmugMug an; Claude liest nur.
