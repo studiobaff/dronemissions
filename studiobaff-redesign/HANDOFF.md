@@ -67,5 +67,5 @@
 - Prüfformular mit Häkchen/Dropdowns: `projekte-pruefen.html`, als Artifact https://claude.ai/artifact/9sPfkaXLs9C2W5kdsG6qNH (privat); Antworten per „kopieren“ in den Chat. Checkliste: `projekte-checkliste.md`. Firmennamen geprüft (Sammlung Abschnitt F, IBV → IVB).
 - `kunden-alte-seite.md`: 121 Kunden aus „Unsere Kunden“ der alten Startseite (Bio Wipptal = Kunde, ÖSGI = Soka Gakkai, Geoconsult Wien bestätigt).
 - Kunden: Startseite zeigt Auswahl mit Link „Alle Kunden →“ (/kunden/); neue Seite „Kunden“ (setup.php Schritt 5b, Entwurf) mit 123 Namen alphabetisch, kleinere Schrift (`[sb_clients alle="1"]`). Schreibweisen-Vorschlag alt → neu in `kunden-alte-seite.md`, unsichere Namen dort markiert.
-- Prüfformular-Antworten 17.12. übernommen: 17 Projekte (10 bestätigt); Nationalpark-Karte → S1 Lobau, Pottendorfer Zeitraffer → Ebreichsdorf (setup.php `weitere`), Gossensass nicht zeigen; neu: IVB-Panoramatour, Netz-NÖ-Fotomontagen; Bahnhof Hall in setup.php.
+- Prüfformular-Antworten 17.12. übernommen: 17 Projekte (12 bestätigt); Nationalpark-Karte → S1 Lobau, Pottendorfer Zeitraffer → Ebreichsdorf (setup.php `weitere`), Gossensass nicht zeigen; neu: IVB-Panoramatour, Netz-NÖ-Fotomontagen; Bahnhof Hall in setup.php.
 - Noch offen: Panoramatouren, weitere SuperSplat-Szenen, Projekte 2024–2026 ohne Online-Medien.

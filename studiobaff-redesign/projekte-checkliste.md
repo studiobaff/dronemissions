@@ -15,13 +15,13 @@ Stand 17.12.2026 nach Prüfformular. Details: `projekte-sammlung.md`.
 - [x] **Güterzentrum Wien Süd – Ausbaustufe 1** (2015) – ÖBB-Infrastruktur / Geoconsult – Interaktive Tour, 3D
 - [x] **Bio Wipptal – Zeitraffer** (2015) – Bio Wipptal – Zeitraffer
 - [x] **MMG Mafraq–Ghweifat Motorway – PPP Proposal** (2011) – STRABAG – 3D-Animation
-- [ ] **ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg** (2011) – ÖSGI – Eventfilm, Mehrkamera
+- [x] **ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg** (2011) – ÖSGI – Eventfilm, Mehrkamera
 - [ ] **AthesiaIC 10 Award Ceremony** (2016) – Athesia – Eventfilm
   - [ ] Kurztext (Ort, Anlass) fehlt.
 - [x] **For Forest – Zeitraffer Tag/Nacht** (2019) – For Forest – Zeitraffer
 - [ ] **Zeitraffer & freie Arbeiten** (2012–13) – studiobaff (frei) – Zeitraffer, Film
   - [ ] Überhaupt zeigen? Als Sammelprojekt oder weglassen?
-- [ ] **Brücke Ebenfurth – Gaussian Splat** (2026) – ÖBB-Infrastruktur – Gaussian Splat, Drohne
+- [x] **Brücke Ebenfurth – Gaussian Splat** (2026) – ÖBB-Infrastruktur – Gaussian Splat, Drohne
 - [ ] **IVB – Panoramatour** (?) – IVB Innsbrucker Verkehrsbetriebe / Geoconsult – Panoramatour (360°)
   - [ ] Jahr, Titel/Thema, Link zur Tour fehlen.
 - [ ] **Netz Niederösterreich – Fotomontagen** (?) – Netz Niederösterreich – Fotomontage

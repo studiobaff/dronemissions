@@ -5,7 +5,7 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 
 **Kunde-Schreibweise (Florian):** Endkunde / Auftraggeber bzw. Partner, z. B. „ÖBB-Infrastruktur / Geoconsult“, „ÖBB-Infrastruktur / ostertag ARCHITECTS“. Geoconsult Wien ZT ist meist Partner (Zusammenarbeit) für ASFINAG, ÖBB-Infrastruktur und APG.
 
-## A. Neue Projekte (17, davon 10 bestätigt)
+## A. Neue Projekte (17, davon 12 bestätigt)
 
 | # | Slug | Projekt | Jahr | Kunde | Leistung | Kategorien | Hauptvideo / Embed | weitere Videos | Status / offen |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,11 +19,11 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 | 8 | `gueterzentrum-wien-sued` | Güterzentrum Wien Süd – Ausbaustufe 1 | 2015 | ÖBB-Infrastruktur / Geoconsult | Interaktive Tour, 3D | infrastruktur, 3d | https://vimeo.com/124553885 | – | ✅ bestätigt |
 | 9 | `bio-wipptal` | Bio Wipptal – Zeitraffer | 2015 | Bio Wipptal | Zeitraffer | photo | https://vimeo.com/136232162 | – | ✅ bestätigt |
 | 10 | `mmg-mafraq-ghweifat-motorway` | MMG Mafraq–Ghweifat Motorway – PPP Proposal | 2011 | STRABAG | 3D-Animation | infrastruktur, 3d | https://vimeo.com/21695184 | – | ✅ bestätigt |
-| 11 | `oesgi-feier-hofburg` | ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg | 2011 | ÖSGI | Eventfilm, Mehrkamera | event | https://vimeo.com/61815521 | 61874164, 61815517, 61815516, 61815515, 61815514, 61812205, 61807527, 44506352 | alles beantwortet – Häkchen fehlt |
+| 11 | `oesgi-feier-hofburg` | ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg | 2011 | ÖSGI | Eventfilm, Mehrkamera | event | https://vimeo.com/61815521 | 61874164, 61815517, 61815516, 61815515, 61815514, 61812205, 61807527, 44506352 | ✅ bestätigt |
 | 12 | `athesia-ic-10-award` | AthesiaIC 10 Award Ceremony | 2016 | Athesia | Eventfilm | event | https://vimeo.com/159062797 | – | Kurztext (Ort, Anlass) fehlt. |
 | 13 | `forforest-zeitraffer` | For Forest – Zeitraffer Tag/Nacht | 2019 | For Forest | Zeitraffer | photo | https://vimeo.com/367978215 | – | ✅ bestätigt |
 | 14 | `freie-zeitraffer` | Zeitraffer & freie Arbeiten | 2012–13 | studiobaff (frei) | Zeitraffer, Film | photo | https://vimeo.com/63176577 | 45096417, 48385379 | Überhaupt zeigen? Als Sammelprojekt oder weglassen? |
-| 15 | `ebenfurth-gaussian-splat` | Brücke Ebenfurth – Gaussian Splat | 2026 | ÖBB-Infrastruktur | Gaussian Splat, Drohne | spatial, infrastruktur | https://superspl.at/s?id=c4c7bc62 | – | alles beantwortet – Häkchen fehlt |
+| 15 | `ebenfurth-gaussian-splat` | Brücke Ebenfurth – Gaussian Splat | 2026 | ÖBB-Infrastruktur | Gaussian Splat, Drohne | spatial, infrastruktur | https://superspl.at/s?id=c4c7bc62 | – | ✅ bestätigt |
 | 16 | `ivb-panoramatour` | IVB – Panoramatour | **?** | IVB Innsbrucker Verkehrsbetriebe / Geoconsult | Panoramatour (360°) | spatial, infrastruktur | – | – | Jahr, Titel/Thema, Link zur Tour fehlen. |
 | 17 | `netz-noe-fotomontagen` | Netz Niederösterreich – Fotomontagen | **?** | Netz Niederösterreich | Fotomontage | infrastruktur, 3d, photo | – | – | Jahr, Thema (Leitung/Umspannwerk?), Bilder fehlen. |
 
