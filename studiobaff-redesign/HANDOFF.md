@@ -220,3 +220,6 @@
   Kopf/Fußzeile (Salient-Optionen) hatte schon die Mobilnummer.
 - Neue Zips: Theme 1.1.5 (Telefon-Default, Teaser), Plugin 1.2.2 (Bereichszeile, Telefon).
 - Offen: Startseiten-Plugin deaktivieren → neue Home 3356 erscheint; danach WP-Optimize-Cache leeren.
+- Startseiten-Plugin deaktiviert (17.12.) → neue Home 3356 live, geprüft 1440/390, keine Fehler.
+- Live entdeckt: In Salient ist „Boxed Layout“ aktiv (#boxed 90 % Breite, grauer Rand). Theme 1.1.6 neutralisiert das per CSS
+  (randlos, weiß) und lässt die Bereichszeile nicht mehr umbrechen (.sb-info max-width:none). Alternativ in Salient → Layout „Boxed“ ausschalten.
