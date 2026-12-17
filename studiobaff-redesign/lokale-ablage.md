@@ -409,13 +409,13 @@ Auswertung: Änderungsjahr der Projektdateien (Bilder, Videos, 3D, PDF) und EXIF
 | `haltestelle-lauterach` | 2012, 2016 (v. a. Panotour/Geoconsult) | uneinheitlich | 2013 | passt nicht eindeutig; 2016 wohl Panotour Lauterach-West |
 | `bahnhof-lustenau` | 2015–16 | – | 2015–16 | passt |
 | `bahnhof-lienz` | 2018–19 | 2019 | 2019 | passt |
-| `apg-zentralraum-ooe` | **2019** (alle 181) | 2019 | **2021** | **Abweichung**: Dateien 2019, Vimeo-Upload 2021 → Florian |
+| `apg-zentralraum-ooe` | **2019** (alle 181) | 2019 | **2021** | bleibt 2021 (Regel: Veröffentlichungsjahr) |
 | `oebb-flughafenspange` | 2023 | 2023 | 2023 | passt |
 | `asfinag-s1-tunnel-donau-lobau` | 2015–16, Hauptmasse 2021 | – | 2016–21 | passt |
 | `gueterzentrum-wien-sued` | 2015–16; 2025 (neuer Ordner TWIN/GZWS) | – | 2015 | passt; 2025 = Folgeauftrag? |
 | `anschlussstelle-stockerau-mitte` | 2022 (+2023) | 2021–22 | 2022 | passt |
 | `athesia-ic-10-award` | 2016 | – | 2016 | passt |
-| `mmg-mafraq-ghweifat-motorway` | **2009** (1.415 von 1.702) | 2009 | **2011** | **Abweichung**: Arbeit 2009, DVD-Druck 2011 → Florian |
+| `mmg-mafraq-ghweifat-motorway` | **2009** (1.415 von 1.702) | 2009 | **2011** | bleibt 2011 (Regel: Veröffentlichungsjahr) |
 | `ebenfurth-gaussian-splat` | 2025–26 | 2025–26 | 2026 | passt (2025–26?) |
 | Pottendorfer Linie (neu?) | 2020–2023 (lokal), SmugMug bis 2026 | 2020 | – | 2020–26 |
 | Verbindungsbahn (neu?) | 2017, 2020; Vimeo 2025–26 | – | – | 2017–26 |
