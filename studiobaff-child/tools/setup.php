@@ -12,7 +12,7 @@
  *  4. Neue Projekte Art-O-Mat Plus und Gaussian Splat Ebenfurth als ENTWURF anlegen
  *  4b. Projekte aus tools/projekte-neu.json als ENTWURF anlegen – nur Einträge mit "bestaetigt": true
  *      (mit „alle“ zusätzlich auch unbestätigte); Vorschaubild aus Vimeo, bestehende Felder bleiben
- *  4c. Kundennamen aller Projekte vereinheitlichen (ÖBB-Infrastruktur, ostertag ARCHITECTS, Geoconsult …) –
+ *  4c. Kundennamen aller Projekte vereinheitlichen (ÖBB Infra, ostertag ARCHITECTS, Geoconsult …) –
  *      alte Schreibweisen im Feld „Kunde“ werden überschrieben, im Seiteninhalt nur gemeldet
  *  5. Seite „Home – Neu 2026“ (ID 3356, sonst neu) als ENTWURF mit den Bausteinen befüllen
  *  5b. Seite „Kunden“ (/kunden/) mit der vollständigen Kundenliste als ENTWURF; Startseite verlinkt „Alle Kunden →“
@@ -47,7 +47,7 @@ foreach ( $cats as $slug => $name ) {
 }
 
 /* 2./3. Projekte. Bilder: [Dateiname, Bildunterschrift, Credit] */
-$OI = 'ÖBB-Infrastruktur / ostertag ARCHITECTS';
+$OI = 'ÖBB Infra / ostertag ARCHITECTS';
 $FO = 'Fotografie: studiobaff';
 $VI = '3D-Visualisierung: studiobaff';
 $projects = [
@@ -233,7 +233,7 @@ foreach ( $json as $j ) {
 
 /* 4c. Kundennamen vereinheitlichen (kurze Anzeigenamen, alte Schreibweisen werden überschrieben) */
 $rename = [
-	'/ÖBB[ -]?Infra(struktur)?(\s+AG)?\b/u'          => 'ÖBB-Infrastruktur',
+	'/ÖBB[ -]?Infra(struktur)?(\s+AG)?\b/u'          => 'ÖBB Infra',
 	'/Ostertag\s*architects?(\s+ZT\s+GmbH)?/iu'      => 'ostertag ARCHITECTS',
 	'/Geoconsult(\s+Wien)?\s+ZT(\s+Ges\.?\s*m\.?\s*b\.?\s*H\.?|\s+GesmbH|\s+GmbH)?/iu' => 'Geoconsult',
 	'/\bIBV\b/u'                                      => 'IVB Innsbrucker Verkehrsbetriebe',
@@ -297,7 +297,7 @@ HTML ],
 
 [sb_index titel="Projektverzeichnis"]
 
-[sb_clients titel="Für" link="/kunden/"]ÖBB-Infrastruktur, ASFINAG, APG Austrian Power Grid, Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Geoconsult, ostertag ARCHITECTS, STRABAG, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günther Eder Grafisches Büro, ATV+[/sb_clients]
+[sb_clients titel="Für" link="/kunden/"]ÖBB Infra, ASFINAG, APG Austrian Power Grid, Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Geoconsult, ostertag ARCHITECTS, STRABAG, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günther Eder Grafisches Büro, ATV+[/sb_clients]
 HTML ],
 	'profil' => [ 'Profil – Neu 2026', 0, <<<HTML
 [sb_pagetitle]Profil[/sb_pagetitle]
@@ -347,7 +347,7 @@ foreach ( $pages as $key => [ $title, $fixed, $content ] ) {
 
 /* 5b. Seite „Kunden“ mit allen Kunden als Entwurf (Quelle: Liste der alten Startseite + neue Kunden) */
 $kunden = <<<TXT
-[sb_clients titel="Kunden" alle="1"]AIT, APG Austrian Power Grid, Apotheke im Auhofcenter, Arch. Albert Wimmer, Arch. ETH/SIA Jost Kutter, Arch. Frank & Partner, Arch. Regine Freimüller, Armani Cosmetics, Artemide, ARWAG, ASFINAG, austrianfashion.net, Außenwirtschaft Österreich, AWO, aws Design, Baduscho, Bauart Architecture, Baumschlager Eberle, Bayer Austria, Bio Wipptal, Blachère Illumination, Blaich & Delugan Architekten, BMW Wien, Bon Ton, Büro X, Christian Harant Design, Cinecraft, Continental Reifen, COR Interlübke, Creativwirtschaft Austria, Delta Projektconsult, Detzlhofer, DMC01, Dorfilm, Duschek & Duschek, EBG, EOOS, EOS, Erich Jakob, Erste Bank, ETL Bestattungen, Eva Blut Accessories, FCP, Flughafen Wien, Frener & Reifer, GC Vision, Geoconsult, gregerpauschitz, Günther Eder Grafisches Büro, Holodeck Architects, Hussl, IAKW-AG, ILF Engineers, Ina Peichl, Ingeborg Kumpfmüller, ITSN, IVB Innsbrucker Verkehrsbetriebe, Jabornegg & Pálffy Architekten, Jung von Matt/Donau, Lilli Hollein Design, List Tour Consult, Lucy.D, L’Oréal Paris/Italy, Migra, Mobilis Collection, Mocca Communication Services, Moser Architekten, Museum der Moderne Salzburg, Mutual Loop, Netz Niederösterreich, Neues Leben, Neusiedler Papierwerke, Nippon Express, Ö3, ÖBB-Infrastruktur, ÖBV, ORF ON, ORF TV, ÖSGI Soka Gakkai International Österreich, ostertag ARCHITECTS, PARC, Platou, Plattform für Tourismus und Architektur, Polka Produktdesign, Prisma Holding, Prodomo, Prof. Boris Podrecca, Prof. Paolo Piva, Raiffeisen evolution, Rebecca International, Riepl Kaufmann Bammer Architecture, Roman Bönsch, Roshbina Real Estate, Sabina Hörtner, Scandia Austria Holding, Schäfer Design, Schauspielhaus Wien, Schiedel, Schnittbogen, Schreiner & Kastler, Shopping City Süd, Smart Living, Söhne & Partner Architekten, Sonia Gangl, Stefan Mussil, STRABAG, Tempore, Theater Foxfire, Themata Kommunikation, Tritthart Architekten, Trodat, TU Wien, TVT, Unique, Universität für angewandte Kunst Wien, Urban Zesch, Urbanspeed, Villeroy & Boch, Weltapotheke Wien, Wiener Klappe, Wiener Konzerthaus, Wiener Tafel, Wirtschaftskammer Wien Creative Space[/sb_clients]
+[sb_clients titel="Kunden" alle="1"]AIT, APG Austrian Power Grid, Apotheke im Auhofcenter, Arch. Albert Wimmer, Arch. ETH/SIA Jost Kutter, Arch. Frank & Partner, Arch. Regine Freimüller, Armani Cosmetics, Artemide, ARWAG, ASFINAG, austrianfashion.net, Außenwirtschaft Österreich, AWO, aws Design, Baduscho, Bauart Architecture, Baumschlager Eberle, Bayer Austria, Bio Wipptal, Blachère Illumination, Blaich & Delugan Architekten, BMW Wien, Bon Ton, Büro X, Christian Harant Design, Cinecraft, Continental Reifen, COR Interlübke, Creativwirtschaft Austria, Delta Projektconsult, Detzlhofer, DMC01, Dorfilm, Duschek & Duschek, EBG, EOOS, EOS, Erich Jakob, Erste Bank, ETL Bestattungen, Eva Blut Accessories, FCP, Flughafen Wien, Frener & Reifer, GC Vision, Geoconsult, gregerpauschitz, Günther Eder Grafisches Büro, Holodeck Architects, Hussl, IAKW-AG, ILF Engineers, Ina Peichl, Ingeborg Kumpfmüller, ITSN, IVB Innsbrucker Verkehrsbetriebe, Jabornegg & Pálffy Architekten, Jung von Matt/Donau, Lilli Hollein Design, List Tour Consult, Lucy.D, L’Oréal Paris/Italy, Migra, Mobilis Collection, Mocca Communication Services, Moser Architekten, Museum der Moderne Salzburg, Mutual Loop, Netz Niederösterreich, Neues Leben, Neusiedler Papierwerke, Nippon Express, Ö3, ÖBB Infra, ÖBV, ORF ON, ORF TV, ÖSGI Soka Gakkai International Österreich, ostertag ARCHITECTS, PARC, Platou, Plattform für Tourismus und Architektur, Polka Produktdesign, Prisma Holding, Prodomo, Prof. Boris Podrecca, Prof. Paolo Piva, Raiffeisen evolution, Rebecca International, Riepl Kaufmann Bammer Architecture, Roman Bönsch, Roshbina Real Estate, Sabina Hörtner, Scandia Austria Holding, Schäfer Design, Schauspielhaus Wien, Schiedel, Schnittbogen, Schreiner & Kastler, Shopping City Süd, Smart Living, Söhne & Partner Architekten, Sonia Gangl, Stefan Mussil, STRABAG, Tempore, Theater Foxfire, Themata Kommunikation, Tritthart Architekten, Trodat, TU Wien, TVT, Unique, Universität für angewandte Kunst Wien, Urban Zesch, Urbanspeed, Villeroy & Boch, Weltapotheke Wien, Wiener Klappe, Wiener Konzerthaus, Wiener Tafel, Wirtschaftskammer Wien Creative Space[/sb_clients]
 
 [sb_contact titel="Sie wollen Ihr Projekt <em>sichtbar</em> machen?" button="Kontakt aufnehmen →" link="/contact/"]Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.[/sb_contact]
 TXT;

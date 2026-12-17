@@ -10,7 +10,7 @@ defined( 'ABSPATH' ) || exit;
  * [sb_services titel="Was wir tun"]Titel | Text | Bild-ID (eine Zeile pro Leistung)[/sb_services]
  * [sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="/projekte/"]
  * [sb_index titel="Projektverzeichnis"]
- * [sb_clients titel="Für" link="/kunden/"]ÖBB-Infrastruktur, ostertag ARCHITECTS, …[/sb_clients]   (Auswahl, mit Link „Alle Kunden →“)
+ * [sb_clients titel="Für" link="/kunden/"]ÖBB Infra, ostertag ARCHITECTS, …[/sb_clients]   (Auswahl, mit Link „Alle Kunden →“)
  * [sb_clients titel="Kunden" alle="1"]…alle Namen…[/sb_clients]   (vollständige Liste, alphabetisch, kleiner)
  * [sb_profile titel="Profil" zahl="25+" label="Jahre Projekterfahrung"]Absätze …[/sb_profile]
  * [sb_contact titel="Sie wollen Ihr Projekt <em>sichtbar</em> machen?" button="Kontakt aufnehmen →" link="/contact/" ton="akzent" adresse="ja"]Text[/sb_contact]
