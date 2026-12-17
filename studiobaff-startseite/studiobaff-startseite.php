@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
- * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.1.0
+ * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Showreel (stumme Schleife, Standbild bei reduzierter Bewegung) und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
+ * Version: 1.2.0
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -20,7 +20,7 @@ add_action( 'template_redirect', function () {
 	}
 	$u    = plugin_dir_url( __FILE__ ) . 'assets/';
 	$home = home_url( '/' );
-	$v    = '1.1.0';
+	$v    = '1.2.0';
 	status_header( 200 );
 	nocache_headers();
 	header( 'Content-Type: text/html; charset=utf-8' );
@@ -61,7 +61,9 @@ h1 em{font-style:italic}
 .lead p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.4;max-width:34ch}
 .lead p+p{justify-self:end;text-align:right;font-size:15px;color:#6b6b6b}
 figure{flex:1;min-height:34vh;margin:0;position:relative;overflow:hidden;background:#222}
-figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+figure img,figure video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pp{position:absolute;left:clamp(16px,4vw,48px);bottom:14px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font:14px/1 "Inter Tight",sans-serif;cursor:pointer}
+.pp:hover{background:rgba(0,0,0,.7)}.pp[hidden]{display:none}
 .cr{position:absolute;right:8px;bottom:12px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;letter-spacing:.02em;color:#fff;opacity:.85;text-shadow:0 0 6px rgba(0,0,0,.6);white-space:nowrap}
 footer{background:#111;color:#9a9a96;font-size:14px}
 footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-block:24px 28px}
@@ -81,12 +83,31 @@ footer a:hover{color:#fff}
    <p>Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien</p>
   </div>
  </div>
- <figure><img src="<?php echo esc_url( $u . 'hero.jpg?v=' . $v ); ?>" width="1800" height="1202" alt="Bahnhof Hennersdorf bei Nacht, Lichtspuren auf der Straße" fetchpriority="high"><span class="cr">Fotografie: studiobaff</span></figure>
+ <figure>
+  <video id="reel" muted loop playsinline preload="none" poster="<?php echo esc_url( $u . 'reel-poster.jpg?v=' . $v ); ?>" aria-label="Showreel: Ausschnitte aus Projekten 2021–2026" data-src="<?php echo esc_url( $u . 'reel-1080.mp4?v=' . $v ); ?>" data-src-mobil="<?php echo esc_url( $u . 'reel-720.mp4?v=' . $v ); ?>"></video>
+  <noscript><img src="<?php echo esc_url( $u . 'reel-poster.jpg?v=' . $v ); ?>" width="1920" height="1080" alt=""></noscript>
+  <button class="pp" type="button" hidden aria-label="Video anhalten">❚❚</button>
+  <span class="cr">Film: studiobaff</span>
+ </figure>
 </main>
 <footer><div class="w">
  <span><span>studiobaff.com OG · Gentzgasse 6/17 · 1180 Wien</span><a href="mailto:<?php echo esc_attr( antispambot( 'office@studiobaff.com' ) ); ?>"><?php echo esc_html( antispambot( 'office@studiobaff.com' ) ); ?></a><a href="tel:+4319521930">+43 1 952 1930</a></span>
  <span><a href="<?php echo esc_url( home_url( '/impressum/' ) ); ?>">Impressum</a><a href="<?php echo esc_url( home_url( '/datenschutzerklaerung/' ) ); ?>">Datenschutz</a></span>
 </div></footer>
+<script>
+{
+ const v = document.getElementById('reel'), b = document.querySelector('.pp');
+ const still = matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
+ if (v && !still) {
+  v.src = matchMedia('(max-width: 900px)').matches ? v.dataset.srcMobil : v.dataset.src;
+  v.play().then(() => { b.hidden = false; }).catch(() => {});
+  b.addEventListener('click', () => {
+   if (v.paused) { v.play(); b.textContent = '❚❚'; b.ariaLabel = 'Video anhalten'; }
+   else { v.pause(); b.textContent = '▶'; b.ariaLabel = 'Video abspielen'; }
+  });
+ }
+}
+</script>
 </body>
 </html>
 	<?php

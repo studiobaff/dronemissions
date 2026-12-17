@@ -69,4 +69,20 @@
 			if (a) location.href = a.href;
 		});
 	}
+
+	// Showreel im Hero: Quelle erst jetzt setzen; bei reduzierter Bewegung/Datensparmodus nur Standbild.
+	const still = matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
+	document.querySelectorAll('.sb-reel').forEach(f => {
+		const v = f.querySelector('video'), b = f.querySelector('.sb-pp');
+		if (!v || still) return;
+		const en = document.documentElement.lang.startsWith('en');
+		v.src = matchMedia('(max-width: 900px)').matches ? v.dataset.srcMobil : v.dataset.src;
+		v.play().then(() => { b.hidden = false; }).catch(() => {});
+		b.addEventListener('click', () => {
+			const p = v.paused;
+			p ? v.play() : v.pause();
+			b.textContent = p ? '❚❚' : '▶';
+			b.ariaLabel = p ? (en ? 'Pause video' : 'Video anhalten') : (en ? 'Play video' : 'Video abspielen');
+		});
+	});
 })();

@@ -107,3 +107,23 @@
 - Prototyp: 28 Projekte, EN-Texte ergänzt.
 - Statement neu (Florian, 17.12.): „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We create images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php) Auch im Plugin studiobaff-startseite 1.1.0 (h1, title, og:title).
 - Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts: ÖBB-Infrastruktur (bestätigt). Prototyp: 29 Projekte.
+
+## 17.12.2026 – Showreel 2026 (in Arbeit, Branch `claude/adoring-meitner-rqybum`)
+- Florian: „Verbindungsbahn“ = **VBB** (Vimeo-Ordner VBB_2025, Bürgerinfo-Filme 2025/26, privat/unlisted), nicht Wientalquerung 2018.
+  Auswahl „Reel 2026“, 30 s, Video bevorzugt (Galerie evtl. zusätzlich), zusätzlich eine Fassung mit Musik (Musik liefert Florian).
+- Vimeo-Konto hat 280 Videos (viele unlisted): u. a. VBB_2025, Ersatzbrücke Ebenfurth Okt 2026, Ebenfurth Feb 2026, Wunderlgasse W15 (Dez 2026).
+- Arbeitsordner: `studiobaff-redesign/reel/` (Schnittliste `schnitt.json`, Skript `reel.sh`).
+- **v1 fertig**: 30,4 s, 13 Einstellungen à 2,8 s, Überblendung 0,5 s, stumm, ohne Text, kein Rohmaterial.
+  Reihenfolge: Ersatzbrücke Ebenfurth 2026 → VBB → Ebenfurth Nacht → VBB → Brückenverschub 2026 → Zeitraffer Feb 2026 →
+  Wunderlgasse (OPTIONAL, Freigabe offen) → Flughafenspange 2023 → Ebreichsdorf FPV 2023 → Lauterach Luft 2023 →
+  Stockerau 2022 (Balken weggeschnitten) → APG 2021 (Footage Collection, ohne Untertitel) → Ebenfurth Abendlicht.
+  Fenster so gelegt, dass keine Einblendungen/harten Schnitte drin sind (scdet geprüft).
+- Dateien: `studiobaff-startseite/assets/reel-1080.mp4` (7,2 MB, 2-pass 1,9 Mbit/s, faststart), `reel-720.mp4` (5,4 MB), `reel-poster.jpg`.
+  Neu bauen: `reel/reel.sh <arbeitsordner> [ohne=6]` (z. B. ohne Wunderlgasse), danach Web-Kodierung wie in `reel/README.md`.
+- Einbettung: Plugin studiobaff-startseite **1.2.0** (Video statt hero.jpg, Quelle per JS: ≤900 px → 720p; bei
+  prefers-reduced-motion/Save-Data nur Poster; Pause-Knopf). Child-Theme **1.2.0**: `[sb_hero video="ID/URL" video_mobil="…" poster="…"]`.
+  ZIPs neu gebaut. Lokal getestet (Playwright 1440/390): Video spielt, keine JS-Fehler, kein Querscrollen.
+- Vorschau-Artifact „studiobaff – Showreel 2026 (Vorschau)“: https://claude.ai/artifact/BYvmxaezmdcfWHZSb7CGGX (privat),
+  Seite `reel/vorschau.html` (+ Galerie-Alternative als Wischleiste, Bilder in `reel/galerie/`).
+- Offen: Abnahme durch Florian; Wunderlgasse ja/nein; Musikfassung (Track von Florian, lizenziert – nicht Artlist aus den Filmen);
+  Bildschirmaufnahmen Art-O-Mat/Splat für das Reel; Galerie als Shortcode nur, falls gewünscht.

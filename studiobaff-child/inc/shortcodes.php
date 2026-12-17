@@ -6,6 +6,8 @@ defined( 'ABSPATH' ) || exit;
  * und in WPBakery (eigene Elemente unter „studiobaff“).
  *
  * [sb_hero bild="123" lead="…" info="…"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero]
+ *   Showreel statt Bild: video="ID oder URL (MP4, 1080p)" video_mobil="ID oder URL (720p)" poster="Bild-ID oder URL"
+ *   (stumme Schleife; bei „Bewegung reduzieren“/Datensparmodus nur Standbild; „bild“ bleibt Rückfall ohne Poster)
  * [sb_statement]Wir schaffen Bilder für <span>Neues, Spezielles …</span> – und machen es verständlich.[/sb_statement]
  * [sb_services titel="Was wir tun"]Titel | Text | Bild-ID (eine Zeile pro Leistung)[/sb_services]
  * [sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="/projekte/"]
@@ -45,13 +47,35 @@ function sb_head( string $titel, string $rechts = '', string $link = '' ): strin
 }
 
 add_shortcode( 'sb_hero', function ( $a, $c = '' ) {
-	$a   = shortcode_atts( [ 'bild' => '', 'lead' => '', 'info' => '' ], $a );
-	$fig = $a['bild'] ? sb_figure( (int) $a['bild'], 'sb-fig sb-bleed sb-heroimg', 'sb-wide', false ) : '';
+	$a   = shortcode_atts( [ 'bild' => '', 'lead' => '', 'info' => '', 'video' => '', 'video_mobil' => '', 'poster' => '', 'credit' => 'Film: studiobaff' ], $a );
+	$fig = $a['video'] ? sb_hero_video( $a ) : ( $a['bild'] ? sb_figure( (int) $a['bild'], 'sb-fig sb-bleed sb-heroimg', 'sb-wide', false ) : '' );
 	return sprintf(
 		'<div class="sb sb-hero"><div class="sb-w"><h1>%s</h1><div class="sb-lead"><p>%s</p><p class="sb-info">%s</p></div></div>%s</div>',
 		sb_inline( $c ), esc_html( $a['lead'] ), wp_kses( $a['info'], SB_INLINE ), $fig
 	);
 } );
+
+/** Medien-ID oder URL → URL. */
+function sb_media_url( string $v, bool $bild = false ): string {
+	if ( ctype_digit( $v ) ) {
+		$u = $bild ? wp_get_attachment_image_url( (int) $v, 'sb-wide' ) : wp_get_attachment_url( (int) $v );
+		return $u ? (string) $u : '';
+	}
+	return esc_url_raw( $v );
+}
+
+/** Showreel im Hero: stumm, Schleife, Quelle setzt studiobaff.js (Desktop/Handy, reduzierte Bewegung). */
+function sb_hero_video( array $a ): string {
+	$src    = sb_media_url( $a['video'] );
+	$mobil  = $a['video_mobil'] ? sb_media_url( $a['video_mobil'] ) : $src;
+	$poster = $a['poster'] ? sb_media_url( $a['poster'], true ) : ( $a['bild'] ? (string) wp_get_attachment_image_url( (int) $a['bild'], 'sb-wide' ) : '' );
+	return sprintf(
+		'<figure class="sb-fig sb-bleed sb-heroimg sb-reel"><div class="sb-pi"><video muted loop playsinline preload="none" poster="%s" data-src="%s" data-src-mobil="%s" aria-label="%s"></video><button class="sb-pp" type="button" hidden aria-label="%s">❚❚</button>%s</div></figure>',
+		esc_url( $poster ), esc_url( $src ), esc_url( $mobil ),
+		esc_attr__( 'Showreel: Ausschnitte aus aktuellen Projekten', 'studiobaff' ), esc_attr__( 'Video anhalten', 'studiobaff' ),
+		$a['credit'] !== '' ? '<span class="sb-cr">' . esc_html( $a['credit'] ) . '</span>' : ''
+	);
+}
 
 add_shortcode( 'sb_statement', function ( $a, $c = '' ) {
 	return '<div class="sb sb-dark sb-state"><div class="sb-w"><p>' . sb_inline( $c ) . '</p></div></div>';

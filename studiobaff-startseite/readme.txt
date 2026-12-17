@@ -1,7 +1,13 @@
 === studiobaff – Startseite (erstes Kapitel) ===
 
 Zeigt auf www.studiobaff.com/ nur das erste Kapitel des neuen Auftritts:
-Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Bild, Fußzeile – ohne Menü.
+Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Showreel, Fußzeile – ohne Menü.
+
+Showreel (ab 1.2.0): stumme Endlosschleife, 30 s, assets/reel-1080.mp4 (Desktop, ~7 MB)
+und assets/reel-720.mp4 (Handy, ~5 MB), Standbild assets/reel-poster.jpg.
+Lädt erst nach dem Seitenaufbau. Bei „Bewegung reduzieren“ (Betriebssystem) oder Datensparmodus
+bleibt das Standbild stehen. Knopf unten links hält das Video an.
+Neu schneiden: studiobaff-redesign/reel/reel.sh + schnitt.json (Repo).
 
 - Alle anderen Seiten (Projekte, Impressum, Datenschutz …) bleiben, wie sie sind.
 - Kein Theme-Wechsel nötig, Salient bleibt aktiv.

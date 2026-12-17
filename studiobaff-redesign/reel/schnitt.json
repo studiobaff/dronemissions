@@ -1,0 +1,15 @@
+[
+ {"id": "1246852203", "t": 80.6, "projekt": "Ersatzbrücke Ebenfurth", "jahr": "2026", "note": "Zug unter Brücke", "dauer": 2.8},
+ {"id": "1228762996", "t": 74.5, "projekt": "Verbindungsbahn (VBB)", "jahr": "2026", "note": "3D, Viadukt", "dauer": 2.8},
+ {"id": "1246852203", "t": 108.6, "projekt": "Ersatzbrücke Ebenfurth", "jahr": "2026", "note": "Nacht-Einhub", "dauer": 2.8},
+ {"id": "1228762996", "t": 198.4, "projekt": "Verbindungsbahn (VBB)", "jahr": "2026", "note": "3D, Speising", "dauer": 2.8},
+ {"id": "1202876884", "t": 32.5, "projekt": "Ebenfurth Brückenverschub", "jahr": "2026", "note": "Luft, Güterzug", "dauer": 2.8},
+ {"id": "1168848995", "t": 113.0, "projekt": "Ebenfurth Zeitraffer", "jahr": "2026", "note": "Gleisbau", "dauer": 2.8},
+ {"id": "1255127421", "t": 23.0, "projekt": "Wunderlgasse", "jahr": "2026", "note": "OPTIONAL – Freigabe Florian", "dauer": 2.8},
+ {"id": "820857387", "t": 20.5, "projekt": "Flughafenspange", "jahr": "2023", "note": "3D-Schnitt", "dauer": 2.8},
+ {"id": "836466744", "t": 41.5, "projekt": "Bahnhof Ebreichsdorf (FPV)", "jahr": "2023", "note": "FPV Dach", "dauer": 2.8},
+ {"id": "813141102", "t": 1.0, "projekt": "Haltestelle Lauterach", "jahr": "2023", "note": "Luft", "dauer": 2.8},
+ {"id": "736902942", "t": 4.0, "projekt": "Anschlussstelle Stockerau Mitte", "jahr": "2022", "note": "Luft, Balken wegschneiden", "dauer": 2.8, "crop": "1799:1012:60:34"},
+ {"id": "598905445", "t": 76.5, "projekt": "APG Zentralraum OÖ", "jahr": "2021", "note": "Luft, See + Bahn", "dauer": 2.8},
+ {"id": "1246852203", "t": 33.5, "projekt": "Ersatzbrücke Ebenfurth", "jahr": "2026", "note": "Abendlicht, Schluss", "dauer": 2.8}
+]

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>studiobaff – Showreel 2026 (Vorschau)</title>
+<meta name="claude:search" content="Vorschau der Startseite von studiobaff mit einem 30 Sekunden langen, stummen Showreel als Endlosschleife im Kopfbereich. Darunter die Schnittliste mit Projekt und Jahr je Einstellung und als Alternative eine Bildergalerie zum seitlichen Blättern. Schwarz-weiß, große Serifenschrift.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#111;--grey:#6b6b6b;--line:#e4e4e2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid #111;outline-offset:3px}
+.w{width:100%;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.first{display:flex;flex-direction:column;min-height:100svh}
+header .w{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:22px;letter-spacing:-.02em;text-decoration:none}
+.tag{font-size:13px;color:var(--grey)}
+main{flex:1;display:flex;flex-direction:column}
+h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(40px,min(5.8vw,8.6vh),112px);line-height:1.04;letter-spacing:-.01em;margin:0;padding:clamp(16px,4vh,48px) 0 clamp(16px,2.5vh,32px);max-width:19ch}
+h1 em{font-style:italic}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;padding-bottom:clamp(24px,4vw,48px)}
+.lead p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.4;max-width:34ch}
+.lead p+p{justify-self:end;text-align:right;font-size:15px;color:var(--grey)}
+figure{flex:1;min-height:34vh;margin:0;position:relative;overflow:hidden;background:#222}
+figure video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cr{position:absolute;right:8px;bottom:12px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;color:#fff;opacity:.85;text-shadow:0 0 6px rgba(0,0,0,.6)}
+.pp{position:absolute;left:clamp(16px,4vw,48px);bottom:14px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font-size:14px;cursor:pointer}
+.pp:hover{background:rgba(0,0,0,.7)}
+section{padding:clamp(48px,8vw,104px) 0;border-top:1px solid var(--line)}
+section.dark{background:#111;color:#f2f2f0;border:0}
+h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(32px,4.4vw,52px);line-height:1.05;margin:0 0 12px}
+.sub{color:var(--grey);margin:0 0 32px;max-width:62ch}
+.dark .sub{color:#a3a3a0}
+.shots{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px 16px}
+.shots li{display:grid;gap:6px;font-size:15px}
+.shots img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#ddd}
+.shots b{font-weight:500}
+.shots small{color:var(--grey);font-size:13px}
+.flag{display:inline-block;background:#111;color:#fff;font-size:12px;padding:2px 8px;border-radius:99px;margin-left:6px}
+.bar{display:flex;height:14px;margin:0 0 32px;gap:2px}
+.bar span{background:#111}.bar span.o{background:#b9b9b6}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 min(78vw,720px);min-height:0;aspect-ratio:16/10;scroll-snap-align:start;background:#222}
+.strip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.strip figcaption{position:absolute;left:12px;bottom:10px;color:#fff;font-size:13px;text-shadow:0 0 6px rgba(0,0,0,.7)}
+.nav{display:flex;gap:8px;margin-top:16px}
+.nav button{width:44px;height:44px;border-radius:50%;border:1px solid #555;background:none;color:inherit;font-size:18px;cursor:pointer}
+.nav button:hover{background:#fff;color:#111}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.qs div{border:1px solid var(--line);padding:20px}
+.qs h3{margin:0 0 6px;font-size:17px;font-weight:600}
+.qs p{margin:0;color:#444;font-size:15px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 32px;margin:0 0 32px;font-size:15px}
+.facts b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:40px;line-height:1}
+@media(max-width:900px){.lead{grid-template-columns:minmax(0,1fr)}.lead p+p{justify-self:start;text-align:left}figure{min-height:56vh;flex:none}}
+@media(prefers-reduced-motion:no-preference){h1{animation:in 1.2s cubic-bezier(.2,.7,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(24px)}}}
+</style>
+</head>
+<body>
+<div class="first">
+<header><div class="w"><a class="logo" href="#">studiobaff</a><span class="tag">Vorschau Startseite · Showreel v1</span></div></header>
+<main>
+ <div class="w">
+  <h1>Wir schaffen Bilder für <em>Neues, Spezielles und schwer Fassbares</em> – und machen es verständlich.</h1>
+  <div class="lead">
+   <p>Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.</p>
+   <p>Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien</p>
+  </div>
+ </div>
+ <figure>
+  <video id="reel" muted loop playsinline preload="none" poster="reel-poster.jpg" data-src="reel-1080.mp4" data-src-mobil="reel-720.mp4" aria-label="Showreel: Ausschnitte aus Projekten 2021–2026"></video>
+  <button class="pp" type="button" hidden aria-label="Video anhalten">❚❚</button>
+  <span class="cr">Film: studiobaff</span>
+ </figure>
+</main>
+</div>
+
+<section>
+ <div class="w">
+  <h2>Was im Reel ist</h2>
+  <p class="sub">30 Sekunden, 13 Einstellungen zu je 2,8 s mit weichen Überblendungen, stumm, ohne Text im Bild. Neueste Projekte zuerst, zum Schluss wieder Ebenfurth, damit die Schleife rund wirkt. Kein Rohmaterial.</p>
+  <div class="facts">
+   <span><b>30 s</b>Länge</span><span><b>7,2 MB</b>1080p, Desktop</span><span><b>5,4 MB</b>720p, Handy</span><span><b>13</b>Einstellungen</span>
+  </div>
+  <div class="bar" id="bar" aria-hidden="true"></div>
+  <ol class="shots" id="shots"></ol>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="w">
+  <h2>Alternative: Galerie</h2>
+  <p class="sub">Leichter als das Video (je Bild 130–300 KB, lädt erst beim Blättern). Seitlich wischen oder mit den Pfeilen.</p>
+  <div class="strip" id="strip" tabindex="0" aria-label="Bildergalerie"></div>
+  <div class="nav"><button type="button" id="prev" aria-label="Zurück">←</button><button type="button" id="next" aria-label="Weiter">→</button></div>
+ </div>
+</section>
+
+<section>
+ <div class="w">
+  <h2>Offen für die Abnahme</h2>
+  <p class="sub">Bitte kurz beantworten, dann schneide ich die endgültige Fassung.</p>
+  <div class="qs">
+   <div><h3>Wunderlgasse drin lassen?</h3><p>Einstellung 7 stammt aus dem Vimeo-Ordner „Wunderlgasse“ (Dez. 2026). Das Projekt steht noch nicht in den Projektdaten. Ohne Freigabe nehme ich es raus.</p></div>
+   <div><h3>Musikfassung</h3><p>Die stumme Fassung ist für die Startseite. Für die Fassung mit Ton brauche ich einen lizenzierten Track (MP3/WAV). Die Artlist-Musik aus den Filmen verwende ich nicht.</p></div>
+   <div><h3>Art-O-Mat und Gaussian Splat</h3><p>Dafür gibt es keinen Film. Mit einer kurzen Bildschirmaufnahme (MP4, je 5–10 s) kommen beide ins Reel.</p></div>
+   <div><h3>Reihenfolge und Länge</h3><p>Einstellungen tauschen, kürzen oder ersetzen? Nummer nennen genügt.</p></div>
+  </div>
+ </div>
+</section>
+
+<script>
+{
+ const shots = [
+  ['Ersatzbrücke Ebenfurth', '2026', 'Montage, Zug unter der neuen Brücke', 'r00.jpg'],
+  ['Verbindungsbahn (VBB)', '2026', '3D-Animation, Bürgerinfo', 'r01.jpg'],
+  ['Ersatzbrücke Ebenfurth', '2026', 'Einhub in der Nacht', 'r02.jpg'],
+  ['Verbindungsbahn (VBB)', '2026', '3D-Animation, Speising', 'r03.jpg'],
+  ['Ebenfurth Brückenverschub', '2026', 'Luftaufnahme, Güterzug', 'r04.jpg'],
+  ['Ebenfurth Zeitraffer', '2026', 'Gleisbau, Februar', 'r05.jpg'],
+  ['Wunderlgasse', '2026', 'Drohne', 's06.jpg', 1],
+  ['ÖBB Flughafenspange', '2023', '3D-Schnitt Grundwasser', 's07.jpg'],
+  ['Bahnhof Ebreichsdorf', '2023', 'FPV-Flug', 's08.jpg'],
+  ['Haltestelle Lauterach – Luftaufnahmen', '2023', 'Drohne', 's09.jpg'],
+  ['Anschlussstelle Stockerau Mitte', '2022', 'Drohne', 's10.jpg'],
+  ['APG Zentralraum Oberösterreich', '2021', 'Drohne', 's11.jpg'],
+  ['Ersatzbrücke Ebenfurth', '2026', 'Abendlicht, Schluss der Schleife', 's12.jpg']
+ ];
+ const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+ const t = i => (i * 2.3).toFixed(1).replace('.', ',');
+ document.getElementById('shots').innerHTML = shots.map((s, i) =>
+  `<li><img src="galerie/${s[3]}" alt="" loading="lazy"><span><b>${i + 1}. ${esc(s[0])}</b>${s[4] ? '<span class="flag">Freigabe offen</span>' : ''}</span><small>${esc(s[1])} · ${esc(s[2])} · ab ${t(i)} s</small></li>`).join('');
+ document.getElementById('bar').innerHTML = shots.map(s => `<span class="${s[4] ? 'o' : ''}" style="flex:1"></span>`).join('');
+
+ const gal = [
+  ['r00.jpg', 'Ersatzbrücke Ebenfurth · 2026'], ['r01.jpg', 'Verbindungsbahn · 2026'], ['r04.jpg', 'Ebenfurth Brückenverschub · 2026'],
+  ['../img/artomat.jpg', 'Art-O-Mat Plus · 2026'], ['r02.jpg', 'Ersatzbrücke Ebenfurth · 2026'], ['../img/v-spange.jpg', 'ÖBB Flughafenspange · 2023'],
+  ['../img/ebr-air.jpg', 'Bahnhof Ebreichsdorf · 2023'], ['../img/lauterach.jpg', 'Haltestelle Lauterach · 2023'],
+  ['../img/v-stockerau.jpg', 'Anschlussstelle Stockerau Mitte · 2022'], ['../img/v-apg.jpg', 'APG Zentralraum OÖ · 2021']
+ ];
+ const strip = document.getElementById('strip');
+ strip.innerHTML = gal.map(g => `<figure><img src="galerie/${g[0].replace('../img/', '')}" alt="${esc(g[1])}" loading="lazy"><figcaption>${esc(g[1])}</figcaption></figure>`).join('');
+ const step = d => strip.scrollBy({ left: d * strip.firstElementChild.offsetWidth, behavior: 'smooth' });
+ document.getElementById('prev').addEventListener('click', () => step(-1));
+ document.getElementById('next').addEventListener('click', () => step(1));
+ strip.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+
+ const v = document.getElementById('reel'), b = document.querySelector('.pp');
+ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if (!still) {
+  v.src = matchMedia('(max-width: 900px)').matches ? v.dataset.srcMobil : v.dataset.src;
+  v.play().then(() => { b.hidden = false; }).catch(() => { b.hidden = false; b.textContent = '▶'; });
+ }
+ b.addEventListener('click', () => {
+  if (!v.src) v.src = v.dataset.src;
+  const p = v.paused; p ? v.play() : v.pause();
+  b.textContent = p ? '❚❚' : '▶'; b.ariaLabel = p ? 'Video anhalten' : 'Video abspielen';
+ });
+}
+</script>
+</body>
+</html>
