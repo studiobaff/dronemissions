@@ -92,7 +92,9 @@
 - Neu: Plugin `studiobaff-startseite/` (+ ZIP). Ersetzt nur die Startseite durch das erste Kapitel ohne Menü, ohne Theme-Wechsel, ohne Tracking-Skripte. Deaktivieren = alte Startseite zurück. Lokal getestet (1440/390, keine Fehler). Vorschau-Artifact „studiobaff – Startseite (erstes Kapitel)“.
 - Online: noch nicht. Kein Zugang zur Live-Seite; Installation muss Florian machen (Plugin hochladen und aktivieren, vorher Backup).
 
-## 17.12.2026 vormittags – Vorschaubilder aus den Filmen (läuft)
+## 17.12.2026 vormittags – Vorschaubilder aus den Filmen (erledigt)
 - ÖSGI: nur Standbild, kein Video (Vorschau + projekte-neu.json erledigt).
 - Vimeo-Token liegt als Network secret für api.vimeo.com in der Umgebung (nicht im Repo). Damit Download-Links der eigenen Videos lesbar.
 - Vorgehen: pro Film 12 Bilder per ffmpeg (Seek in der 1080p-Datei, kein Komplettdownload) → Kontaktbogen → Florian wählt → `img/v-*.jpg` ersetzen, Thumbnail-URLs in projekte-neu.json.
+- Erledigt: Kontaktbögen je Film (A–L) in `studiobaff-redesign/auswahl/`, gewählt: Spange J, Lienz B, Lustenau J, Lobau E, APG t=32s (ohne Untertitel), Stockerau A (Balken entfernt), GZWS H, Mafraq C, Hennersdorf K, ÖSGI D (nur 360p vorhanden, Original-Quelle bei Vimeo nicht abrufbar). Wipptal, For Forest, Ebreichsdorf, Wampersdorf unverändert.
+- Theme: `tools/vorschaubilder/<slug>.jpg` – setup.php nimmt diese zuerst als Beitragsbild.

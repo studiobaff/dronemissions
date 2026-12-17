@@ -203,7 +203,18 @@ foreach ( $json as $j ) {
 		}
 	}
 	wp_set_object_terms( $id, $j['kategorien'], 'project-type', true );
-	// Vorschaubild aus Vimeo (Feld „thumbnail“, sonst oEmbed), nur wenn noch keins gesetzt ist.
+	// Vorschaubild: zuerst ein ausgewähltes Filmbild aus tools/vorschaubilder/<slug>.jpg,
+	// sonst Vimeo-Vorschau (Feld „thumbnail“, sonst oEmbed). Nur wenn noch keins gesetzt ist.
+	$local = __DIR__ . '/vorschaubilder/' . $j['slug'] . '.jpg';
+	if ( is_readable( $local ) && ! has_post_thumbnail( $id ) ) {
+		$tmp = wp_tempnam( $j['slug'] . '.jpg' );
+		copy( $local, $tmp );
+		$att = media_handle_sideload( [ 'name' => $j['slug'] . '.jpg', 'tmp_name' => $tmp ], $id, $j['titel'] );
+		if ( ! is_wp_error( $att ) ) {
+			set_post_thumbnail( $id, $att );
+			update_post_meta( $att, '_sb_credit', 'Film: studiobaff' );
+		}
+	}
 	if ( ( $j['video'] !== '' || ! empty( $j['thumbnail'] ) ) && ! has_post_thumbnail( $id ) ) {
 		$thumb = $j['thumbnail'] ?? '';
 		if ( $thumb === '' ) {
