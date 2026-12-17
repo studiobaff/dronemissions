@@ -10,7 +10,7 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 | # | Slug | Projekt | Jahr | Kunde | Leistung | Kategorien | Hauptvideo / Embed | weitere Videos | Status / offen |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB-Infrastruktur | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | alles beantwortet – Häkchen fehlt |
-| 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/63314440 | 813141102 | Video 2023 (BHf Lauterach 2023 03): gehört dazu, eigenes Projekt oder weglassen? |
+| 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013–23 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation, Drohne | infrastruktur, 3d | https://vimeo.com/63314440 | 813141102 | ✅ bestätigt (17.12.2026, + Luftaufnahmen 2023: 813141102) |
 | 3 | `bahnhof-lienz` | Der neue Bahnhof Lienz | 2019 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation, Film | infrastruktur, 3d | https://vimeo.com/334322140 | – | alles beantwortet – Häkchen fehlt |
 | 4 | `bahnhof-lustenau` | Der neue Bahnhof Lustenau | 2015–16 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/173999218 | 122740550 | alles beantwortet – Häkchen fehlt |
 | 5 | `asfinag-s1-tunnel-donau-lobau` | S1 Tunnel Donau-Lobau | 2016–21 | ASFINAG / Geoconsult | 3D-Animation, Erklärfilm, Kartenanimation | infrastruktur, 3d | https://vimeo.com/160916857 | 627477471, 626618431, 625159795 | alles beantwortet – Häkchen fehlt |
@@ -22,7 +22,7 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 | 11 | `oesgi-feier-hofburg` | ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg | 2011 | ÖSGI | Eventfilm, Mehrkamera | event | https://vimeo.com/61815521 | 61874164, 61815517, 61815516, 61815515, 61815514, 61812205, 61807527, 44506352 | alles beantwortet – Häkchen fehlt |
 | 12 | `athesia-ic-10-award` | AthesiaIC 10 Award Ceremony | 2016 | Athesia | Eventfilm | event | https://vimeo.com/159062797 | – | Kurztext (Ort, Anlass) fehlt. |
 | 13 | `forforest-zeitraffer` | For Forest – Zeitraffer Tag/Nacht | 2019 | For Forest | Zeitraffer | photo | https://vimeo.com/367978215 | – | alles beantwortet – Häkchen fehlt |
-| 14 | `freie-zeitraffer` | Zeitraffer & freie Arbeiten | 2012–13 | studiobaff (frei) | Zeitraffer, Film | photo | https://vimeo.com/63176577 | 45096417, 48385379 | Überhaupt zeigen? Als Sammelprojekt oder weglassen? |
+| 14 | `freie-zeitraffer` | Zeitraffer & freie Arbeiten | 2012–13 | studiobaff (frei) | Zeitraffer, Film | photo | https://vimeo.com/63176577 | 45096417, 48385379 | ❌ weglassen (Florian, 17.12.2026) |
 | 15 | `ebenfurth-gaussian-splat` | Brücke Ebenfurth – Gaussian Splat | 2026 | ÖBB-Infrastruktur | Gaussian Splat, Drohne | spatial, infrastruktur | https://superspl.at/s?id=c4c7bc62 | – | alles beantwortet – Häkchen fehlt |
 | 16 | `ivb-panoramatour` | IVB – Panoramatour | **?** | IVB Innsbrucker Verkehrsbetriebe / Geoconsult | Panoramatour (360°) | spatial, infrastruktur | – | – | Jahr, Titel/Thema, Link zur Tour fehlen. |
 | 17 | `netz-noe-fotomontagen` | Netz Niederösterreich – Fotomontagen | **?** | Netz Niederösterreich | Fotomontage | infrastruktur, 3d, photo | – | – | Jahr, Thema (Leitung/Umspannwerk?), Bilder fehlen. |

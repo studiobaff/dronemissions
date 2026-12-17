@@ -98,3 +98,11 @@
 - Vorgehen: pro Film 12 Bilder per ffmpeg (Seek in der 1080p-Datei, kein Komplettdownload) → Kontaktbogen → Florian wählt → `img/v-*.jpg` ersetzen, Thumbnail-URLs in projekte-neu.json.
 - Erledigt: Kontaktbögen je Film (A–L) in `studiobaff-redesign/auswahl/`, gewählt: Spange J, Lienz B, Lustenau J, Lobau E, APG t=32s (ohne Untertitel), Stockerau A (Balken entfernt), GZWS H, Mafraq C, Hennersdorf K, ÖSGI D (nur 360p vorhanden, Original-Quelle bei Vimeo nicht abrufbar). Wipptal, For Forest, Ebreichsdorf, Wampersdorf unverändert.
 - Theme: `tools/vorschaubilder/<slug>.jpg` – setup.php nimmt diese zuerst als Beitragsbild.
+
+## 17.12.2026 – Lauterach dazu, freie Zeitraffer weg (erledigt)
+
+- `haltestelle-lauterach`: bestätigt, Jahr 2013–23, Leistung „3D-Animation, Drohne“. Film 2013 (vimeo 63314440) + Luftaufnahmen 2023 (vimeo 813141102, in `videos_weitere`).
+- Bilder: `img/lauterach.jpg` (Standbild aus Film 2023) und `img/v-lauterach.jpg` (Rendering aus Film 2013); Vorschaubild für WP: `tools/vorschaubilder/haltestelle-lauterach.jpg`. Kontaktbögen: `auswahl/lauterach.jpg`, `auswahl/lauterach23.jpg`.
+- `freie-zeitraffer`: bleibt unbestätigt, offen = „Nicht zeigen“ → setup.php legt es nicht an.
+- Prototyp: 28 Projekte, EN-Texte ergänzt.
+- Offen: Statement-Formulierung (Vorschlag Florian: „Wir finden Bilder für Neues, Spezielles …“) – Rückmeldung abwarten.
