@@ -189,3 +189,15 @@
 - Neues inaktives Theme „ipsum“ 1.0 auf dem Server (nicht von uns).
 - Schriften lokal (alte Salient-Seiten): Plugin „Local Google Fonts“ (wordpress.org, slug local-google-fonts, 0.25.0) – ersetzt die per wp_enqueue_style geladenen Google-Fonts durch lokale Kopien; Option „Auto Load“ (`local_google_fonts[auto_load]`) lädt neue Schriften automatisch. Installation per REST durch Claude wurde von der Sicherheitsprüfung blockiert → Florian installiert selbst, Claude prüft danach live (keine fonts.googleapis-Links mehr, Source Sans Pro geladen).
 - Local Google Fonts aktiv (Auto Load): /projekte/ lädt Source Sans Pro und Open Sans aus wp-content/uploads/fonts/, keine Anfragen an Google mehr, Schrift auch ohne Cookie-Einwilligung korrekt (geprüft 17.12.).
+
+## 17.12.2026 abends – Vorschau-Feedback, Menü, Umschalt-Plan
+
+- Florian in der Theme-Vorschau: „sichtbar.“ in falscher Schrift → Salient setzt `body em, body i` auf Source Sans Pro 300 italic (dynamic styles). Theme 1.1.4: `html body :is(.sb,.sb-slide,.sb-hero,.sb-pg,.sb-ctpage,.sb-teaser) :is(em,i){font-family:inherit;font-weight:inherit}` – lokal mit simulierter Salient-Regel geprüft.
+- Menü „Hauptmenü – Neu 2026“ (ID 151) per REST angelegt, NICHT zugewiesen: Leistungen /leistungen/, Projekte /projekte/, Profil /profil/, Kontakt /contact/ (Items 3415–3418, eigene Links auf die späteren Adressen).
+- Umschalt-Plan (erst auf Florians Go, alles per REST außer Theme-Aktivierung):
+  1. Florian aktiviert studiobaff-child (Design → Themes).
+  2. Alte Seiten 2825 leistungen, 2748 projekte, 2922 profil, 2092 contact → Slug `-alt`, Status Entwurf.
+  3. Neue Seiten 3397/3398/3399/3400 → Titel ohne „– Neu 2026“, Slugs leistungen/projekte/profil/contact, veröffentlichen; 3356 als Startseite (`page_on_front`), Kunden 3401 veröffentlichen.
+  4. Menü 151 der Position top_nav zuweisen.
+  5. Startseiten-Plugin deaktivieren lassen (Florian) bzw. Werte leeren.
+  6. Projekte mit Florians neueren Angaben nachziehen (Meta per REST, sobald Theme aktiv).

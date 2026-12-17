@@ -18,6 +18,8 @@ body.sb-page .main-content>.row{padding:0!important}
 .sb img{display:block;width:100%;height:100%;object-fit:cover;max-width:none;margin:0}
 .sb h1,.sb h2,.sb h3,.sb .sb-serif{font-family:var(--sb-serif);font-weight:400;line-height:1.02;letter-spacing:-.01em;margin:0;color:inherit;text-transform:none}
 .sb em{font-style:italic}
+/* Salient setzt „body em, body i“ auf die Kursiv-Schrift aus den Theme-Optionen – im neuen Auftritt erbt Kursiv die Schrift des Elternelements */
+html body :is(.sb,.sb-slide,.sb-hero,.sb-pg,.sb-ctpage,.sb-teaser) :is(em,i){font-family:inherit;font-weight:inherit;font-style:italic}
 .sb p{margin:0;padding:0}
 .sb :focus-visible{outline:2px solid var(--sb-acc);outline-offset:3px}
 .sb-w{max-width:1440px;margin-inline:auto;padding-inline:var(--sb-pad)}
