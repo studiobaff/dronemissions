@@ -138,3 +138,8 @@
 - Ergebnisse zu den offenen Punkten: Netz NÖ = 2 Galerien 2025; Lauterach-Fotos 2023 (Ordner LUSTENAU-HARD-LAUTERACH); Hall = 22 Bilder, Jahr offen; IVB nur „Bhf Rum“, kein Tour-Link.
 - Viele neue Kandidaten (Pottendorfer Linie Baudoku 2020–26, ASFINAG S 10 Nord B, VBB 2025, Bon Ton, Yachting …) → Florian entscheidet.
 - Offen: Bildauswahl (Abschnitt 2) braucht wieder den angemeldeten Browser; `projekte-neu.json` noch nicht geändert.
+
+## 17.12.2026 abends – Lokale Ablage gefunden (SAPO + NAS)
+- `lokale-ablage.md` (Übersicht je Projekt) und `lokale-ablage.csv` (530 Treffer): Projektordner auf D:, E:, F:, G:, H:, I:, J:, P:, W:, X:, Y:, Z:, nur gelesen.
+- Hauptablagen: Z:\projekte_f (NAS, Original), D:\projekte_f (Kopie 2021), Y:\001 Geoconsult (Geoconsult-Projekte mit Nummer), Z:\projekte_f\Ostertag bzw. OstertagArchitects (Bahnhöfe), I:\pottendorferlinie, J:\Pottendorfer_Linie, P:\ (Pottendorfer Baudoku), G:\ÖBB\Ebenfurth.
+- Damit lassen sich fehlende Jahre (EXIF/Dateidaten) und Bilder für projekte-neu.json lokal nachschlagen.
