@@ -143,3 +143,4 @@
 - `lokale-ablage.md` (Übersicht je Projekt) und `lokale-ablage.csv` (530 Treffer): Projektordner auf D:, E:, F:, G:, H:, I:, J:, P:, W:, X:, Y:, Z:, nur gelesen.
 - Hauptablagen: Z:\projekte_f (NAS, Original), D:\projekte_f (Kopie 2021), Y:\001 Geoconsult (Geoconsult-Projekte mit Nummer), Z:\projekte_f\Ostertag bzw. OstertagArchitects (Bahnhöfe), I:\pottendorferlinie, J:\Pottendorfer_Linie, P:\ (Pottendorfer Baudoku), G:\ÖBB\Ebenfurth.
 - Damit lassen sich fehlende Jahre (EXIF/Dateidaten) und Bilder für projekte-neu.json lokal nachschlagen.
+- Jahre aus lokalen Dateien/EXIF ausgelesen (Tabelle in `lokale-ablage.md`): IVB = 2016 und Netz NÖ = 2025 in projekte-neu.json eingetragen (bleiben unbestätigt). Hall = 2019 (für setup.php). Abweichungen für Florian: APG Dateien 2019 vs. JSON 2021, Mafraq Dateien 2009 vs. JSON 2011.

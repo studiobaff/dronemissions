@@ -396,3 +396,30 @@ Hinweise:
 | G:\projekte_f\Kierling\Wunderlgasse | 2026-11-16 |
 | Y:\Panoramaprojekte\Kierling\Wunderlgasse | 2026-11-16 |
 
+
+## Jahre aus den lokalen Dateien (17.12.2026)
+
+Auswertung: Änderungsjahr der Projektdateien (Bilder, Videos, 3D, PDF) und EXIF-Aufnahmejahr von bis zu 200 Fotos je Projekt. Einzelne alte Dateien (2002–2012) sind meist Texturen/Bibliotheksmaterial und zählen nicht.
+
+| Projekt | Hauptjahr(e) laut Dateien | EXIF | Stand in projekte-neu.json | Bewertung |
+|---|---|---|---|---|
+| `oebb-bahnhof-hall` | **2019** (165 von 264), etwas 2015/2018 | 2019 | nur in setup.php | Jahr 2019 vorschlagen |
+| `ivb-panoramatour` | **2016** (1.058 von 1.072) | 2016 | war leer → **2016 eingetragen** | Ort Rum bestätigt (Ordner „Satellite Rum“, „Rumerhof“) |
+| `netz-noe-fotomontagen` | **2025** (Netz-Nö-Ordner nur 2025) | 2025 | war leer → **2025 eingetragen** | EVN Biedermannsdorf 2020 = älteres eigenes Projekt? |
+| `haltestelle-lauterach` | 2012, 2016 (v. a. Panotour/Geoconsult) | uneinheitlich | 2013 | passt nicht eindeutig; 2016 wohl Panotour Lauterach-West |
+| `bahnhof-lustenau` | 2015–16 | – | 2015–16 | passt |
+| `bahnhof-lienz` | 2018–19 | 2019 | 2019 | passt |
+| `apg-zentralraum-ooe` | **2019** (alle 181) | 2019 | **2021** | **Abweichung**: Dateien 2019, Vimeo-Upload 2021 → Florian |
+| `oebb-flughafenspange` | 2023 | 2023 | 2023 | passt |
+| `asfinag-s1-tunnel-donau-lobau` | 2015–16, Hauptmasse 2021 | – | 2016–21 | passt |
+| `gueterzentrum-wien-sued` | 2015–16; 2025 (neuer Ordner TWIN/GZWS) | – | 2015 | passt; 2025 = Folgeauftrag? |
+| `anschlussstelle-stockerau-mitte` | 2022 (+2023) | 2021–22 | 2022 | passt |
+| `athesia-ic-10-award` | 2016 | – | 2016 | passt |
+| `mmg-mafraq-ghweifat-motorway` | **2009** (1.415 von 1.702) | 2009 | **2011** | **Abweichung**: Arbeit 2009, DVD-Druck 2011 → Florian |
+| `ebenfurth-gaussian-splat` | 2025–26 | 2025–26 | 2026 | passt (2025–26?) |
+| Pottendorfer Linie (neu?) | 2020–2023 (lokal), SmugMug bis 2026 | 2020 | – | 2020–26 |
+| Verbindungsbahn (neu?) | 2017, 2020; Vimeo 2025–26 | – | – | 2017–26 |
+| ASFINAG S 10 Nord B (neu?) | 2023, 2025, 2026 | 2025 | – | 2023–26 |
+| Kapfenberg (neu?) | 2018 (auch 2013) | 2013, 2018 | – | 2018 |
+| Liezen (neu?) | 2015 (2013–15) | 2013 | – | 2013–15 |
+| Wientalquerung (neu?) | 2017, 2020 | – | – | 2017–20 |
