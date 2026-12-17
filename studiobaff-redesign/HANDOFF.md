@@ -125,3 +125,7 @@
   Florian meldet sich im integrierten Browser oder in Chrome selbst bei SmugMug an; Claude liest nur.
 - 17.12.2026, 3. Cloud-Versuch: wieder blockiert (SAPO/`dronemissions` weiter „not_available“, keine Browser-Tools).
   Nichts erfasst, in SmugMug nichts geändert. Aufgabe als Vorschlagskarte für eine lokale Sitzung auf SAPO angelegt.
+- 17.12.2026, 4. Cloud-Versuch: wieder blockiert (SAPO/`dronemissions` „not_available“, keine Browser-Tools in der
+  Cloud-Sitzung). Nichts erfasst, in SmugMug nichts geändert. Diese Aufgabe nur noch **lokal auf SAPO** starten
+  (in der Vorschlagskarte „auf diesem Rechner“ wählen, nicht „Cloud“). Alternative ohne Browser: Florian schickt
+  Screenshots/Export der Organize-Ansicht oder Share-Links, dann kann auch eine Cloud-Sitzung zuordnen.
