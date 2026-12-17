@@ -137,3 +137,4 @@
 - Live-Test: Anmeldung per Anwendungspasswort scheitert – auch absichtlich falsche Basic-Auth-Daten ergeben `rest_not_logged_in` statt `invalid_username` → der Server (nginx/PHP) gibt den Header „Authorization“ nicht an WordPress weiter.
 - 1.1.1: Ersatz-Header `X-Sb-Auth: benutzer:anwendungspasswort` (auch „Basic <base64>“), nur für REST-Anfragen, geprüft mit `wp_authenticate_application_password`. Lokal getestet: richtig → Zugriff, falsch/ohne → 401.
 - Danach Zugangsdaten neu im sicheren Formular hinterlegen: Host www.studiobaff.com, Header `X-Sb-Auth`, ohne Präfix, Wert `benutzer:anwendungspasswort`.
+- 17.12.: Zugang über X-Sb-Auth funktioniert live (GET /wp/v2/settings liefert sb_startseite_*). Alle vier Werte leer = eingebaute Fassung 1.1.1.
