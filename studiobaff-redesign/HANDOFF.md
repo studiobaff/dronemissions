@@ -180,3 +180,4 @@
 - Zweiter Schreiblauf (Theme 1.1.3, Plugin 1.2.1): 50 s, ohne Fehler. Neu: Athesia, Zeitraffer – Terenten, Neusiedler See, Peking. Alle Kundennamen auf „ÖBB Infra …“ umgestellt (live auch bei veröffentlichten Projekten). Kunden-Seite 3401 aktualisiert. Protokoll: `schreiblauf2-live-2026-12-17.txt`.
 - Kategorie-Zeilen „X → X“ sind wirkungslos (HTML-Entity-Vergleich), unkritisch.
 - Noch nicht nachgezogen (setup.php lässt Felder bestehender Projekte stehen): Stockerau Leistung/Text, Lauterach Leistung, IVB/Netz NÖ (unbestätigt).
+- Alte Entwürfe 3357 (Leistungen – Neu 2026) und 3358 (Profil – Neu 2026, beide vom 22.07.2026, WPBakery) auf Florians Wunsch in den Papierkorb verschoben (30 Tage wiederherstellbar).
