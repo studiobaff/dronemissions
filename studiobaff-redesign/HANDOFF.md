@@ -106,3 +106,4 @@
 - `freie-zeitraffer`: bleibt unbestätigt, offen = „Nicht zeigen“ → setup.php legt es nicht an.
 - Prototyp: 28 Projekte, EN-Texte ergänzt.
 - Offen: Statement-Formulierung (Vorschlag Florian: „Wir finden Bilder für Neues, Spezielles …“) – Rückmeldung abwarten.
+- Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts wurde von 2013 übernommen – prüfen. Prototyp: 29 Projekte.
