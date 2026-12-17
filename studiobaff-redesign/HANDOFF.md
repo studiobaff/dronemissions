@@ -177,3 +177,6 @@
 - Projektdaten aus der anderen Sitzung übernommen (Florians spätere Antworten: freie Zeitraffer jetzt bestätigt „benannt nach dem Ort“, Athesia bestätigt, IVB Rum, Netz NÖ Strommasten, Stockerau „Lokalaugenschein, Drohnenaufnahmen“), danach überall „ÖBB Infra“.
 - Plugin 1.2.1 = 1.2.0 (REST-Setup) + 1.1.2 (Logo Inter Tight Light). Child Theme 1.1.3 = 1.1.2 + ÖBB Infra.
 - Hinweis: Projekte, die im Schreiblauf schon angelegt wurden, behalten ihre Felder (setup.php überschreibt nur den Kundennamen). Geänderte Texte/Leistungen (z. B. Stockerau) müssen dort nachgezogen werden.
+- Zweiter Schreiblauf (Theme 1.1.3, Plugin 1.2.1): 50 s, ohne Fehler. Neu: Athesia, Zeitraffer – Terenten, Neusiedler See, Peking. Alle Kundennamen auf „ÖBB Infra …“ umgestellt (live auch bei veröffentlichten Projekten). Kunden-Seite 3401 aktualisiert. Protokoll: `schreiblauf2-live-2026-12-17.txt`.
+- Kategorie-Zeilen „X → X“ sind wirkungslos (HTML-Entity-Vergleich), unkritisch.
+- Noch nicht nachgezogen (setup.php lässt Felder bestehender Projekte stehen): Stockerau Leistung/Text, Lauterach Leistung, IVB/Netz NÖ (unbestätigt).
