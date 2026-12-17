@@ -110,3 +110,10 @@
 - Startseiten-Plugin: Überschrift wieder „Wir machen Komplexes sichtbar.“ (Florian: erster Satz war besser). Der neue Satz „Wir schaffen Bilder …“ bleibt nur als zweites Kapitel (Statement) im Prototyp/Theme. Plugin-Version 1.0.1.
 - Lead-Text: „räumliche Erfassung“ → „Spatial Capture“ auch auf Deutsch (Prototyp, setup.php, Plugin 1.0.2).
 - „Handel“ aus der Zeile „Infrastruktur · Architektur · Kultur“ entfernt (DE/EN, Prototyp, setup.php, Plugin).
+
+## 17.12.2026 mittags – Startseiten-Plugin ist live
+
+- Florian hat `studiobaff-startseite` 1.0.2 auf www.studiobaff.com installiert und aktiviert.
+- Geprüft (Desktop 1440 + Handy 390): neue Startseite wird ausgeliefert, kein Menü, Schriften laden, keine Fehler, keine 4xx, kein seitliches Scrollen.
+- Impressum `/impressum/` → 200. Datenschutz `/datenschutzerklaerung/` → 301 auf `/about-2/datenschutzerklaerung/` (funktioniert, Link könnte direkt gesetzt werden).
+- Rückweg: Plugin deaktivieren.
