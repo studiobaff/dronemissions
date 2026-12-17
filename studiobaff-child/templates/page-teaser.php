@@ -51,7 +51,7 @@ body.sb-teaser{margin:0;background:#111;color:#fff;font:15px/1.5 "Inter Tight",s
 <header><div class="w"><a class="logo" href="<?php echo esc_url( home_url( '/' ) ); ?>"><svg class="home" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>studiobaff</a></div></header>
 <main><div class="w"><h1><?php echo $headline; // phpcs:ignore WordPress.Security.EscapeOutput -- wp_kses ?></h1></div></main>
 <footer><div class="w">
-	<span><span>studiobaff.com OG · Gentzgasse 6/17 · 1180 Wien</span><a href="mailto:office@studiobaff.com">office@studiobaff.com</a><a href="tel:+4319521930">+43 1 952 1930</a></span>
+	<span><span>studiobaff.com OG · Gentzgasse 6/17 · 1180 Wien</span><a href="mailto:office@studiobaff.com">office@studiobaff.com</a><a href="tel:+4369917600606">+43 699 1760 0606</a></span>
 	<span><a href="<?php echo esc_url( home_url( '/impressum/' ) ); ?>">Impressum</a><a href="<?php echo esc_url( home_url( '/datenschutzerklaerung/' ) ); ?>">Datenschutz</a></span>
 </div></footer>
 <?php wp_footer(); ?>

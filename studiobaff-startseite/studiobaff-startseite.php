@@ -2,7 +2,7 @@
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
  * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Inhalt und Gestaltung lassen sich über die REST-API (Einstellungen sb_startseite_*) aktualisieren. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.2.1
+ * Version: 1.2.2
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SB_STARTSEITE_VERSION = '1.2.1';
+const SB_STARTSEITE_VERSION = '1.2.2';
 
 /** Eingebaute Gestaltung. Gilt, solange die Einstellung sb_startseite_css leer ist. */
 function sb_startseite_default_css() {
@@ -54,13 +54,13 @@ function sb_startseite_default_body() {
   <h1>Wir machen Komplexes <em>sichtbar.</em></h1>
   <div class="lead">
    <p>Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.</p>
-   <p>Infrastruktur · Architektur · Kultur<br>Seit über 25 Jahren, Wien</p>
+   <p>Infrastruktur · Architektur · Kultur · Design · Web<br>Seit über 25 Jahren, Wien</p>
   </div>
  </div>
  <figure><img src="{{assets}}hero.jpg?v={{v}}" width="1800" height="1202" alt="Bahnhof Hennersdorf bei Nacht, Lichtspuren auf der Straße" fetchpriority="high"><span class="cr">Fotografie: studiobaff</span></figure>
 </main>
 <footer><div class="w">
- <span><span>studiobaff.com OG · Gentzgasse 6/17 · 1180 Wien</span><a href="mailto:{{email}}">{{email}}</a><a href="tel:+4319521930">+43 1 952 1930</a></span>
+ <span><span>studiobaff.com OG · Gentzgasse 6/17 · 1180 Wien</span><a href="mailto:{{email}}">{{email}}</a><a href="tel:+4369917600606">+43 699 1760 0606</a></span>
  <span><a href="{{home}}impressum/">Impressum</a><a href="{{home}}datenschutzerklaerung/">Datenschutz</a></span>
 </div></footer>
 HTML;

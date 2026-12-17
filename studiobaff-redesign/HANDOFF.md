@@ -209,3 +209,14 @@
 - Startseite wird weiterhin vom Plugin ausgeliefert, bis Florian es deaktiviert.
 - Rückweg: Salient aktivieren, Seiten-Slugs/Status zurück (siehe oben), page_on_front 2129, Menü 87 → top_nav.
 - Offen: neue Projekte veröffentlichen (Florian fragen), Logo-Text zeigt Website-Titel „studiobaff.com“.
+
+## 17.12.2026 – nach der Umschaltung
+
+- 17 neue Projekte veröffentlicht (live 36 Projekte, /projekte/ zeigt alle 36).
+- Live-Titel zurückgesetzt: „Bio Wipptal Kräutergärten“ und „ÖSGI Jubiläum, Hofburg“ (JSON angepasst).
+- Bereichszeile jetzt „Infrastruktur · Architektur · Kultur · Design · Web“ (Home 3356 live, Plugin, setup.php, Prototyp DE/EN).
+- Telefon: Mobilnummer +43 699 1760 0606 (tel:+4369917600606) statt +43 1 952 1930.
+  Live geändert: Kontakt 3400 (Attribut telefon im sb_contact), Impressum 3182 (Tel; Fax unverändert).
+  Kopf/Fußzeile (Salient-Optionen) hatte schon die Mobilnummer.
+- Neue Zips: Theme 1.1.5 (Telefon-Default, Teaser), Plugin 1.2.2 (Bereichszeile, Telefon).
+- Offen: Startseiten-Plugin deaktivieren → neue Home 3356 erscheint; danach WP-Optimize-Cache leeren.

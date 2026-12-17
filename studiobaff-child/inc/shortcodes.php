@@ -172,7 +172,7 @@ add_shortcode( 'sb_contact', function ( $a, $c = '' ) {
 		'ton'     => 'schwarz',
 		'adresse' => '',
 		'anschrift' => 'studiobaff.com OG<br>Gentzgasse 6/17<br>1180 Wien',
-		'telefon' => '+43 1 952 1930',
+		'telefon' => '+43 699 1760 0606',
 		'email'   => 'office@studiobaff.com',
 	], $a );
 	$blau = in_array( $a['ton'], [ 'akzent', 'blau' ], true );
