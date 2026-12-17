@@ -115,7 +115,7 @@
 - Arbeitsordner: `studiobaff-redesign/reel/` (Schnittliste `schnitt.json`, Skript `reel.sh`).
 - **v1 fertig**: 30,4 s, 13 Einstellungen à 2,8 s, Überblendung 0,5 s, stumm, ohne Text, kein Rohmaterial.
   Reihenfolge: Ersatzbrücke Ebenfurth 2026 → VBB → Ebenfurth Nacht → VBB → Brückenverschub 2026 → Zeitraffer Feb 2026 →
-  Wunderlgasse (OPTIONAL, Freigabe offen) → Flughafenspange 2023 → Ebreichsdorf FPV 2023 → Lauterach Luft 2023 →
+  Wunderlgasse (von Florian freigegeben 17.12.) → Flughafenspange 2023 → Ebreichsdorf FPV 2023 → Lauterach Luft 2023 →
   Stockerau 2022 (Balken weggeschnitten) → APG 2021 (Footage Collection, ohne Untertitel) → Ebenfurth Abendlicht.
   Fenster so gelegt, dass keine Einblendungen/harten Schnitte drin sind (scdet geprüft).
 - Dateien: `studiobaff-startseite/assets/reel-1080.mp4` (7,2 MB, 2-pass 1,9 Mbit/s, faststart), `reel-720.mp4` (5,4 MB), `reel-poster.jpg`.
@@ -125,5 +125,5 @@
   ZIPs neu gebaut. Lokal getestet (Playwright 1440/390): Video spielt, keine JS-Fehler, kein Querscrollen.
 - Vorschau-Artifact „studiobaff – Showreel 2026 (Vorschau)“: https://claude.ai/artifact/BYvmxaezmdcfWHZSb7CGGX (privat),
   Seite `reel/vorschau.html` (+ Galerie-Alternative als Wischleiste, Bilder in `reel/galerie/`).
-- Offen: Abnahme durch Florian; Wunderlgasse ja/nein; Musikfassung (Track von Florian, lizenziert – nicht Artlist aus den Filmen);
+- Offen: Abnahme durch Florian; Musikfassung (Track von Florian, lizenziert – nicht Artlist aus den Filmen);
   Bildschirmaufnahmen Art-O-Mat/Splat für das Reel; Galerie als Shortcode nur, falls gewünscht.
