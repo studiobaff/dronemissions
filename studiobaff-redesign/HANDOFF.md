@@ -123,3 +123,5 @@
   unter Home/~/Library, Claude-App veraltet, oder Befehle aus Cloud-Sitzungen nicht erlaubt). Keine Browser-Tools verfügbar.
 - Weiter: Aufgabe in einer **lokalen** Sitzung in der Claude-Desktop-App auf SAPO starten (Branch `claude/fervent-hamilton-tntbfc`),
   Florian meldet sich im integrierten Browser oder in Chrome selbst bei SmugMug an; Claude liest nur.
+- 17.12.2026, 3. Cloud-Versuch: wieder blockiert (SAPO/`dronemissions` weiter „not_available“, keine Browser-Tools).
+  Nichts erfasst, in SmugMug nichts geändert. Aufgabe als Vorschlagskarte für eine lokale Sitzung auf SAPO angelegt.
