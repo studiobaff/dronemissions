@@ -130,3 +130,4 @@
 - Stockerau: Film 736902942 ist eine reine 4K-Drohnenaufnahme (29 s) → Leistung „Drohne, Luftaufnahmen“ als Vorschlag eingetragen (JSON + Prototyp). Bestätigung offen.
 - Athesia: Serie „AthesiaIC“ 0–10 (11 Filme, 15.03.2016). Intro-Titel: „Final Pitch Presentation – Athesia Digital Innovation Camp“, Logo „what a VENTURE“ im Bild. Titel/Text als Vorschlag, bleibt unbestätigt; Ort fehlt.
 - IVB und Netz NÖ: auf Vimeo nichts gefunden (Suche IVB, Innsbruck, Netz, EVN, Umspannwerk, Geoconsult, panorama). Braucht Angaben von Florian.
+- Logo: font-weight 300 (Helvetica Neue Light auf Mac/iOS) + antialiased, überall (Prototyp, Teaser, Plugin 1.0.3, Child Theme). Wo keine Light-Variante existiert (Windows/Arial), bleibt Regular.

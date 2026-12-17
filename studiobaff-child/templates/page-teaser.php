@@ -35,7 +35,7 @@ body.sb-teaser{margin:0;background:#111;color:#fff;font:15px/1.5 "Inter Tight",s
 .sb-teaser a{color:inherit;text-decoration:none}.sb-teaser a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .sb-teaser .w{width:100%;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
 .sb-teaser header .w{display:flex;align-items:center;height:72px}
-.sb-teaser .logo{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;font-size:22px;letter-spacing:-.02em}
+.sb-teaser .logo{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-size:22px;letter-spacing:-.02em}
 .sb-teaser main{display:flex;align-items:center}
 .sb-teaser h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(60px,13vw,220px);line-height:.98;letter-spacing:-.015em;margin:0;max-width:11ch;color:inherit}
 .sb-teaser h1 em{font-style:italic}
