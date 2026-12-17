@@ -2,7 +2,7 @@
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
  * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -20,7 +20,7 @@ add_action( 'template_redirect', function () {
 	}
 	$u    = plugin_dir_url( __FILE__ ) . 'assets/';
 	$home = home_url( '/' );
-	$v    = '1.0.1';
+	$v    = '1.0.2';
 	status_header( 200 );
 	nocache_headers();
 	header( 'Content-Type: text/html; charset=utf-8' );
@@ -31,9 +31,9 @@ add_action( 'template_redirect', function () {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>studiobaff – Wir machen Komplexes sichtbar.</title>
-<meta name="description" content="Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen. studiobaff, Wien.">
+<meta name="description" content="Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen. studiobaff, Wien.">
 <meta property="og:title" content="studiobaff – Wir machen Komplexes sichtbar.">
-<meta property="og:description" content="Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.">
+<meta property="og:description" content="Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.">
 <meta property="og:image" content="<?php echo esc_url( $u . 'hero.jpg' ); ?>">
 <meta property="og:url" content="<?php echo esc_url( $home ); ?>">
 <link rel="canonical" href="<?php echo esc_url( $home ); ?>">
@@ -77,7 +77,7 @@ footer a:hover{color:#fff}
  <div class="w">
   <h1>Wir machen Komplexes <em>sichtbar.</em></h1>
   <div class="lead">
-   <p>Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.</p>
+   <p>Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.</p>
    <p>Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien</p>
   </div>
  </div>

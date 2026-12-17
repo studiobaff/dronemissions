@@ -273,7 +273,7 @@ $cta      = 'Sie wollen Ihr Projekt <em>sichtbar</em> machen?';
 
 $pages = [
 	'home' => [ 'Home – Neu 2026', 3356, <<<HTML
-[sb_slide name="Start"][sb_hero bild="{$hero}" lead="Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen." info="Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero][/sb_slide]
+[sb_slide name="Start"][sb_hero bild="{$hero}" lead="Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen." info="Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero][/sb_slide]
 
 [sb_slide name="Haltung" ton="schwarz"][sb_statement]Wir schaffen Bilder für <span>Neues, Spezielles und schwer Fassbares</span> – und machen es verständlich.[/sb_statement][/sb_slide]
 
