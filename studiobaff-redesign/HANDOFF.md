@@ -136,3 +136,17 @@
 - `claude/amazing-gauss-dawesj` (inkl. Logo Light, Plugin 1.0.3) hier hineingemergt. In `projekte-neu.json` gelten Florians direkte Antworten vor den Vimeo-Vorschlägen; Athesia = Titel „Athesia Digital Innovation Camp“ (aus Intro-Film) + Florians Beschreibung „Impulsworkshop“ + 11 Filme, bestätigt; Stockerau = Lokalaugenschein/Drohne als Vorleistung für „Park-and-Ride der Zukunft“, Kategorien infrastruktur+photo; freie Zeitraffer bestätigt (mit Ort).
 - **Für die andere Sitzung:** bitte diesen Branch (`claude/beautiful-euler-nfjrq2`) vor der nächsten Änderung an `projekte-neu.json` hineinmergen – sonst gehen Florians Antworten von 17.12. mittags verloren.
 - Logo unter Windows: Helvetica Light fehlt dort (Arial Regular). Getesteter Vorschlag, nicht übernommen: Fallback `"Inter Tight"` mit Gewicht 300 vor Arial (Google-Font-Link um 300 erweitern; Plugin-Schriftdatei deckt nur 400–600 ab).
+- Haus-Symbol (Linien-Icon, 22 px) vor dem Logo: Prototyp, Teaser, Plugin, Child Theme (Salient-Header per CSS-Maske `#header-outer #logo::before`). Florian wollte es ausdrücklich.
+- Fußzeile kleiner: 12 px, Padding 12/14 px (Plugin 1.0.4, Teaser, Prototyp).
+
+## 17.12.2026 – Startseiten-Plugin 1.1.0: Update über REST
+
+- Live lief nach Florians Upload noch 1.0.2 (auch ungecacht) → Upload hat die Version nicht ersetzt.
+- 1.1.0: CSS und Body als eingebaute Fassung + Einstellungen `sb_startseite_title|desc|css|body` (show_in_rest, nur manage_options). Leer = eingebaut. Platzhalter {{home}} {{assets}} {{v}} {{email}}. Meta `generator` zeigt die Version.
+- Lokal getestet: Standard-Ausgabe = 1.0.4 (Haus-Symbol, Light-Logo, kleine Fußzeile); REST-Update mit Anwendungspasswort ändert Titel/CSS/Body; Zurücksetzen auf leer funktioniert; ohne Login 401.
+- Nächster Schritt: Florian installiert 1.1.0 (Version ersetzen!), legt Anwendungspasswort an, hinterlegt es per sicherem Formular für Host www.studiobaff.com (Basic Auth). Danach spielt Claude Änderungen selbst ein.
+- SSH/SFTP (studiobaff.com:22, FTP 21) ist aus dieser Umgebung nicht erreichbar (connection refused); Zugangsdaten dafür lassen sich hier auch nicht sicher hinterlegen.
+- Live-Test: Anmeldung per Anwendungspasswort scheitert – auch absichtlich falsche Basic-Auth-Daten ergeben `rest_not_logged_in` statt `invalid_username` → der Server (nginx/PHP) gibt den Header „Authorization“ nicht an WordPress weiter.
+- 1.1.1: Ersatz-Header `X-Sb-Auth: benutzer:anwendungspasswort` (auch „Basic <base64>“), nur für REST-Anfragen, geprüft mit `wp_authenticate_application_password`. Lokal getestet: richtig → Zugriff, falsch/ohne → 401.
+- Danach Zugangsdaten neu im sicheren Formular hinterlegen: Host www.studiobaff.com, Header `X-Sb-Auth`, ohne Präfix, Wert `benutzer:anwendungspasswort`.
+- 17.12.: Zugang über X-Sb-Auth funktioniert live (GET /wp/v2/settings liefert sb_startseite_*). Alle vier Werte leer = eingebaute Fassung 1.1.1.
