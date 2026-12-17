@@ -1,7 +1,7 @@
 === studiobaff – Startseite (erstes Kapitel) ===
 
 Zeigt auf www.studiobaff.com/ nur das erste Kapitel des neuen Auftritts:
-Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Bild, Fußzeile – ohne Menü.
+Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild, Fußzeile – ohne Menü.
 
 - Alle anderen Seiten (Projekte, Impressum, Datenschutz …) bleiben, wie sie sind.
 - Kein Theme-Wechsel nötig, Salient bleibt aktiv.

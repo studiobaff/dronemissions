@@ -105,7 +105,7 @@
 - Bilder: `img/lauterach.jpg` (Standbild aus Film 2023) und `img/v-lauterach.jpg` (Rendering aus Film 2013); Vorschaubild für WP: `tools/vorschaubilder/haltestelle-lauterach.jpg`. Kontaktbögen: `auswahl/lauterach.jpg`, `auswahl/lauterach23.jpg`.
 - `freie-zeitraffer`: bleibt unbestätigt, offen = „Nicht zeigen“ → setup.php legt es nicht an.
 - Prototyp: 28 Projekte, EN-Texte ergänzt.
-- Statement neu (Florian, 17.12.): „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We create images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php) Auch im Plugin studiobaff-startseite 1.1.0 (h1, title, og:title).
+- Statement neu (Florian, 17.12.): „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We create images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php)
 - Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts: ÖBB-Infrastruktur (bestätigt). Prototyp: 29 Projekte.
 
 ## 17.12.2026 mittags – Vimeo-Gesamtbestand, Antworten Florian (Branch claude/beautiful-euler-nfjrq2)
@@ -114,3 +114,19 @@
   Neue Projektkandidaten: Verbindungsbahn Bürgerinfo 2025–26 (26 Videos), Ebenfurth Ersatzbrücke 2026 (20, zum Splat-Projekt), Abbruch Brücke Werkskanal 2026, Park-and-Ride der Zukunft 2022–23 (Stockerau), APG 380-kV-Ersatzneubau 2017, Semmering-Basistunnel 2015, Donaubrücke Mauthausen 2022, ÖBB B60 Unterführung 2021, MAMUZ 2019, Mestiachala 360° 2018; unklar: W15 (Dez 2026), HFG „NS – Warum“, GA WVZ, Zeitraffer OA/NZ. Private Videos (Schule/Familie/Konzerte, SGI intern) markiert.
 - Antworten Florian eingetragen: Stockerau = Lokalaugenschein/Drohne als Vorleistung für Park-and-Ride der Zukunft; Lauterach + Fotodoku auf SmugMug (3D vs. Realität); AthesiaIC = Impulsworkshop (bestätigt); freie Zeitraffer zeigen, mit Ortsangabe (bestätigt); IVB = Panoramatour zur Linie nach Rum (Ort prüfen); Netz NÖ = Fotomontagen Strommasten für Anrainer, UVP-Vorbereitung. 16 von 18 bestätigt.
 - SmugMug: nur über lokale Sitzung mit Florians angemeldetem Browser (Vorschlag „SmugMug-Archiv durchgehen“); Showreel als eigene Sitzung vorgeschlagen.
+- Startseiten-Plugin: Überschrift wieder „Wir machen Komplexes sichtbar.“ (Florian: erster Satz war besser). Der neue Satz „Wir schaffen Bilder …“ bleibt nur als zweites Kapitel (Statement) im Prototyp/Theme. Plugin-Version 1.0.1.
+- Lead-Text: „räumliche Erfassung“ → „Spatial Capture“ auch auf Deutsch (Prototyp, setup.php, Plugin 1.0.2).
+- „Handel“ aus der Zeile „Infrastruktur · Architektur · Kultur“ entfernt (DE/EN, Prototyp, setup.php, Plugin).
+
+## 17.12.2026 mittags – Startseiten-Plugin ist live
+
+- Florian hat `studiobaff-startseite` 1.0.2 auf www.studiobaff.com installiert und aktiviert.
+- Geprüft (Desktop 1440 + Handy 390): neue Startseite wird ausgeliefert, kein Menü, Schriften laden, keine Fehler, keine 4xx, kein seitliches Scrollen.
+- Impressum `/impressum/` → 200. Datenschutz `/datenschutzerklaerung/` → 301 auf `/about-2/datenschutzerklaerung/` (funktioniert, Link könnte direkt gesetzt werden).
+- Rückweg: Plugin deaktivieren.
+
+## 17.12.2026 nachmittags – offene Projekte recherchiert (Vimeo)
+
+- Stockerau: Film 736902942 ist eine reine 4K-Drohnenaufnahme (29 s) → Leistung „Drohne, Luftaufnahmen“ als Vorschlag eingetragen (JSON + Prototyp). Bestätigung offen.
+- Athesia: Serie „AthesiaIC“ 0–10 (11 Filme, 15.03.2016). Intro-Titel: „Final Pitch Presentation – Athesia Digital Innovation Camp“, Logo „what a VENTURE“ im Bild. Titel/Text als Vorschlag, bleibt unbestätigt; Ort fehlt.
+- IVB und Netz NÖ: auf Vimeo nichts gefunden (Suche IVB, Innsbruck, Netz, EVN, Umspannwerk, Geoconsult, panorama). Braucht Angaben von Florian.

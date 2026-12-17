@@ -17,8 +17,8 @@ Stand 17.12.2026 nach Prüfformular. Details: `projekte-sammlung.md`.
 - [x] **Bio Wipptal – Zeitraffer** (2015) – Bio Wipptal – Zeitraffer
 - [x] **MMG Mafraq–Ghweifat Motorway – PPP Proposal** (2011) – STRABAG – 3D-Animation
 - [x] **ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg** (2011) – ÖSGI – Eventfilm, Mehrkamera
-- [x] **AthesiaIC – Impulsworkshop** (2016) – Athesia – Eventfilm
-  - [ ] Nicht öffentliche Team-Videos (AthesiaIC-0 bis -9, Vimeo 2016) mit aufnehmen?
+- [x] **Athesia Digital Innovation Camp** (2016) – Athesia – Eventfilm
+  - [ ] Ort fehlt noch.
 - [x] **For Forest – Zeitraffer Tag/Nacht** (2019) – For Forest – Zeitraffer
 - [x] **Zeitraffer – Terenten, Neusiedler See, Peking** (2012–13) – frei – Zeitraffer, Film
 - [x] **Brücke Ebenfurth – Gaussian Splat** (2026) – ÖBB-Infrastruktur – Gaussian Splat, Drohne
