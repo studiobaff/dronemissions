@@ -107,7 +107,7 @@ section.w{padding-bottom:clamp(64px,9vw,128px)}
 .ct p{font-size:clamp(18px,1.6vw,22px);max-width:44ch;margin:28px 0 36px;opacity:.8}
 .btn{display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:var(--acct);text-decoration:none;padding:16px 26px;border-radius:99px;font-size:17px;min-height:44px}
 .btn:hover{filter:brightness(1.1)}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-block:28px;font-size:14px;color:var(--mute)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding-block:14px;font-size:12px;color:var(--mute)}
 footer a{text-decoration:none;margin-left:20px}
 
 /* hover preview (desktop) */
@@ -192,10 +192,11 @@ nav a[aria-current=page]{color:var(--acc)}
 }
 @media(max-width:600px){nav a:not(.k){display:none}nav{gap:12px}.pic{height:56vh}footer a{margin:0 16px 0 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.logo{display:inline-flex;align-items:center;gap:12px}.logo .home{flex:none;display:block}
 </style>
 </head>
 <body>
-<header><div class="w"><a class="logo" href="#start">studiobaff</a>
+<header><div class="w"><a class="logo" href="#start"><svg class="home" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>studiobaff</a>
 <nav><a href="#leistungen" data-v="leistungen" data-t>Leistungen</a><a class="k" href="#projekte" data-v="projekte" data-t>Projekte</a><a href="#profil" data-v="profil" data-t>Profil</a><a class="k" href="#kontakt" data-v="kontakt" data-t>Kontakt</a><button id="lg" class="lg" aria-label="Sprache wechseln">EN</button></nav></div></header>
 
 <main>

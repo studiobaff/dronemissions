@@ -2,7 +2,7 @@
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
  * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -20,7 +20,7 @@ add_action( 'template_redirect', function () {
 	}
 	$u    = plugin_dir_url( __FILE__ ) . 'assets/';
 	$home = home_url( '/' );
-	$v    = '1.0.3';
+	$v    = '1.0.4';
 	status_header( 200 );
 	nocache_headers();
 	header( 'Content-Type: text/html; charset=utf-8' );
@@ -63,16 +63,17 @@ h1 em{font-style:italic}
 figure{flex:1;min-height:34vh;margin:0;position:relative;overflow:hidden;background:#222}
 figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .cr{position:absolute;right:8px;bottom:12px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;letter-spacing:.02em;color:#fff;opacity:.85;text-shadow:0 0 6px rgba(0,0,0,.6);white-space:nowrap}
-footer{background:#111;color:#9a9a96;font-size:14px}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-block:24px 28px}
-footer span{display:flex;flex-wrap:wrap;gap:8px 24px}
+footer{background:#111;color:#9a9a96;font-size:12px;letter-spacing:.01em}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:12px 14px}
+footer span{display:flex;flex-wrap:wrap;gap:4px 18px}
 footer a:hover{color:#fff}
 @media(max-width:900px){.lead{grid-template-columns:minmax(0,1fr)}.lead p+p{justify-self:start;text-align:left}figure{min-height:56vh;flex:none}}
 @media(prefers-reduced-motion:no-preference){h1{animation:in 1.2s cubic-bezier(.2,.7,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(24px)}}}
+.logo{display:inline-flex;align-items:center;gap:12px}.logo .home{flex:none;display:block}
 </style>
 </head>
 <body>
-<header><div class="w"><a class="logo" href="<?php echo esc_url( $home ); ?>">studiobaff</a></div></header>
+<header><div class="w"><a class="logo" href="<?php echo esc_url( $home ); ?>"><svg class="home" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>studiobaff</a></div></header>
 <main>
  <div class="w">
   <h1>Wir machen Komplexes <em>sichtbar.</em></h1>
