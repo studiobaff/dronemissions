@@ -105,5 +105,6 @@
 - Bilder: `img/lauterach.jpg` (Standbild aus Film 2023) und `img/v-lauterach.jpg` (Rendering aus Film 2013); Vorschaubild für WP: `tools/vorschaubilder/haltestelle-lauterach.jpg`. Kontaktbögen: `auswahl/lauterach.jpg`, `auswahl/lauterach23.jpg`.
 - `freie-zeitraffer`: bleibt unbestätigt, offen = „Nicht zeigen“ → setup.php legt es nicht an.
 - Prototyp: 28 Projekte, EN-Texte ergänzt.
-- Statement neu (Florian, 17.12.): „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We create images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php) Auch im Plugin studiobaff-startseite 1.1.0 (h1, title, og:title).
+- Statement neu (Florian, 17.12.): „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We create images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php)
 - Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts: ÖBB-Infrastruktur (bestätigt). Prototyp: 29 Projekte.
+- Startseiten-Plugin: Überschrift wieder „Wir machen Komplexes sichtbar.“ (Florian: erster Satz war besser). Der neue Satz „Wir schaffen Bilder …“ bleibt nur als zweites Kapitel (Statement) im Prototyp/Theme. Plugin-Version 1.0.1.
