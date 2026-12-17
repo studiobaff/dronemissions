@@ -6,7 +6,7 @@ defined( 'ABSPATH' ) || exit;
  * und in WPBakery (eigene Elemente unter „studiobaff“).
  *
  * [sb_hero bild="123" lead="…" info="…"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero]
- * [sb_statement]Wir finden Bilder für das, was <span>speziell …</span> – und machen es verständlich.[/sb_statement]
+ * [sb_statement]Wir finden Bilder für das, was <span>neu, speziell …</span> – und machen es verständlich.[/sb_statement]
  * [sb_services titel="Was wir tun"]Titel | Text | Bild-ID (eine Zeile pro Leistung)[/sb_services]
  * [sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="/projekte/"]
  * [sb_index titel="Projektverzeichnis"]
