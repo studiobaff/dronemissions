@@ -83,7 +83,7 @@
 - Prüfformular mit Häkchen/Dropdowns: `projekte-pruefen.html`, als Artifact https://claude.ai/artifact/9sPfkaXLs9C2W5kdsG6qNH (privat); Antworten per „kopieren“ in den Chat. Checkliste: `projekte-checkliste.md`. Firmennamen geprüft (Sammlung Abschnitt F, IBV → IVB).
 - `kunden-alte-seite.md`: 121 Kunden aus „Unsere Kunden“ der alten Startseite (Bio Wipptal = Kunde, ÖSGI = Soka Gakkai, Geoconsult Wien bestätigt).
 - Kunden: Startseite zeigt Auswahl mit Link „Alle Kunden →“ (/kunden/); neue Seite „Kunden“ (setup.php Schritt 5b, Entwurf) mit 123 Namen alphabetisch, kleinere Schrift (`[sb_clients alle="1"]`). Schreibweisen-Vorschlag alt → neu in `kunden-alte-seite.md`, unsichere Namen dort markiert.
-- Prüfformular-Antworten 17.12. übernommen: 17 Projekte (4 bestätigt); Nationalpark-Karte → S1 Lobau, Pottendorfer Zeitraffer → Ebreichsdorf (setup.php `weitere`), Gossensass nicht zeigen; neu: IVB-Panoramatour, Netz-NÖ-Fotomontagen; Bahnhof Hall in setup.php.
+- Prüfformular-Antworten 17.12. übernommen: 17 Projekte (12 bestätigt); Nationalpark-Karte → S1 Lobau, Pottendorfer Zeitraffer → Ebreichsdorf (setup.php `weitere`), Gossensass nicht zeigen; neu: IVB-Panoramatour, Netz-NÖ-Fotomontagen; Bahnhof Hall in setup.php.
 - Noch offen: Panoramatouren, weitere SuperSplat-Szenen, Projekte 2024–2026 ohne Online-Medien.
 
 ## 17.12.2026 – Projekte übernommen, Startseite „erstes Kapitel“
@@ -107,6 +107,13 @@
 - Prototyp: 28 Projekte, EN-Texte ergänzt.
 - Statement neu (Florian, 17.12.): „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We create images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php)
 - Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts: ÖBB-Infrastruktur (bestätigt). Prototyp: 29 Projekte.
+
+## 17.12.2026 mittags – Vimeo-Gesamtbestand, Antworten Florian (Branch claude/beautiful-euler-nfjrq2)
+- Branch `claude/amazing-gauss-dawesj` hier hineingemergt (dort ist der Hauptstand). Art-O-Mat-Screenshot neu (alle Bilder geladen, ohne schwarze Lücke, ohne heikles Archivmotiv), auch im Artifact „studiobaff – Entwurf 2026“ ersetzt.
+- Vimeo-API (Token als Network secret) liefert **280 Videos** (51 öffentlich, 136 nicht gelistet, 64 nur ich …): `vimeo-bestand-alle.md` mit automatischer Zuordnung. Florian: „nicht gelistet“ darf gezeigt werden.
+  Neue Projektkandidaten: Verbindungsbahn Bürgerinfo 2025–26 (26 Videos), Ebenfurth Ersatzbrücke 2026 (20, zum Splat-Projekt), Abbruch Brücke Werkskanal 2026, Park-and-Ride der Zukunft 2022–23 (Stockerau), APG 380-kV-Ersatzneubau 2017, Semmering-Basistunnel 2015, Donaubrücke Mauthausen 2022, ÖBB B60 Unterführung 2021, MAMUZ 2019, Mestiachala 360° 2018; unklar: W15 (Dez 2026), HFG „NS – Warum“, GA WVZ, Zeitraffer OA/NZ. Private Videos (Schule/Familie/Konzerte, SGI intern) markiert.
+- Antworten Florian eingetragen: Stockerau = Lokalaugenschein/Drohne als Vorleistung für Park-and-Ride der Zukunft; Lauterach + Fotodoku auf SmugMug (3D vs. Realität); AthesiaIC = Impulsworkshop (bestätigt); freie Zeitraffer zeigen, mit Ortsangabe (bestätigt); IVB = Panoramatour zur Linie nach Rum (Ort prüfen); Netz NÖ = Fotomontagen Strommasten für Anrainer, UVP-Vorbereitung. 16 von 18 bestätigt.
+- SmugMug: nur über lokale Sitzung mit Florians angemeldetem Browser (Vorschlag „SmugMug-Archiv durchgehen“); Showreel als eigene Sitzung vorgeschlagen.
 - Startseiten-Plugin: Überschrift wieder „Wir machen Komplexes sichtbar.“ (Florian: erster Satz war besser). Der neue Satz „Wir schaffen Bilder …“ bleibt nur als zweites Kapitel (Statement) im Prototyp/Theme. Plugin-Version 1.0.1.
 - Lead-Text: „räumliche Erfassung“ → „Spatial Capture“ auch auf Deutsch (Prototyp, setup.php, Plugin 1.0.2).
 - „Handel“ aus der Zeile „Infrastruktur · Architektur · Kultur“ entfernt (DE/EN, Prototyp, setup.php, Plugin).
@@ -124,6 +131,11 @@
 - Athesia: Serie „AthesiaIC“ 0–10 (11 Filme, 15.03.2016). Intro-Titel: „Final Pitch Presentation – Athesia Digital Innovation Camp“, Logo „what a VENTURE“ im Bild. Titel/Text als Vorschlag, bleibt unbestätigt; Ort fehlt.
 - IVB und Netz NÖ: auf Vimeo nichts gefunden (Suche IVB, Innsbruck, Netz, EVN, Umspannwerk, Geoconsult, panorama). Braucht Angaben von Florian.
 - Logo: font-weight 300 (Helvetica Neue Light auf Mac/iOS) + antialiased, überall (Prototyp, Teaser, Plugin 1.0.3, Child Theme). Wo keine Light-Variante existiert (Windows/Arial), bleibt Regular.
+
+## 17.12.2026 – Abgleich der beiden Sitzungen (Branch claude/beautiful-euler-nfjrq2)
+- `claude/amazing-gauss-dawesj` (inkl. Logo Light, Plugin 1.0.3) hier hineingemergt. In `projekte-neu.json` gelten Florians direkte Antworten vor den Vimeo-Vorschlägen; Athesia = Titel „Athesia Digital Innovation Camp“ (aus Intro-Film) + Florians Beschreibung „Impulsworkshop“ + 11 Filme, bestätigt; Stockerau = Lokalaugenschein/Drohne als Vorleistung für „Park-and-Ride der Zukunft“, Kategorien infrastruktur+photo; freie Zeitraffer bestätigt (mit Ort).
+- **Für die andere Sitzung:** bitte diesen Branch (`claude/beautiful-euler-nfjrq2`) vor der nächsten Änderung an `projekte-neu.json` hineinmergen – sonst gehen Florians Antworten von 17.12. mittags verloren.
+- Logo unter Windows: Helvetica Light fehlt dort (Arial Regular). Getesteter Vorschlag, nicht übernommen: Fallback `"Inter Tight"` mit Gewicht 300 vor Arial (Google-Font-Link um 300 erweitern; Plugin-Schriftdatei deckt nur 400–600 ab).
 - Haus-Symbol (Linien-Icon, 22 px) vor dem Logo: Prototyp, Teaser, Plugin, Child Theme (Salient-Header per CSS-Maske `#header-outer #logo::before`). Florian wollte es ausdrücklich.
 - Fußzeile kleiner: 12 px, Padding 12/14 px (Plugin 1.0.4, Teaser, Prototyp).
 
@@ -152,3 +164,16 @@
 - Achtung: Es gab schon ältere Entwürfe „Leistungen – Neu 2026“ (3357) und „Profil – Neu 2026“ (3358) ohne `_sb_setup`-Markierung → jetzt doppelt. Nicht gelöscht; Florian entscheiden lassen.
 - Danach Florian: „ÖBB Infra nicht länger“ → Kundenname überall „ÖBB Infra“ statt „ÖBB-Infrastruktur“ (setup.php inkl. Umbenennungsregel 4c, JSON, Shortcode-Doku, Prototyp, Sammlung, Checkliste). Live braucht das: Theme-Zip neu hochladen (ersetzen) + Schreiblauf nochmal.
 - Offen aus dem Lauf: alter Kundenname im Text von 7 Projekten (IDs 3324, 3255, 3341, 3299, 3306, 3142, 2771); Hussl-Bild „ST6N_Familie_HIRES_snow0032“ fehlt.
+## 2026-12-17 – Logo auch unter Windows dünn (Branch claude/beautiful-euler-nfjrq2)
+- Logo-Schrift jetzt `"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif`, Stärke 300. Ohne Helvetica (Windows, Android) greift Inter Tight Light.
+- Die vorhandene `InterTight.woff2` ist die variable Google-Datei (byte-gleich), deckt also 300–600 ab; nur die `@font-face`-Angaben wurden auf `300 600` erweitert (fonts.css, Plugin).
+- Geändert: index.html, teaser.html, studiobaff-child (fonts.css, studiobaff.css `--sb-logo`, page-teaser.php), Plugin studiobaff-startseite.php.
+- Versionen: Plugin 1.1.2, Child-Theme 1.1.2; beide ZIPs neu gebaut. **Live erst nach Plugin-Update** (ZIP hochladen; oder sb_startseite_css per REST, falls eigenes CSS gesetzt ist – dann dort `.logo`-Schrift und `@font-face` ebenso anpassen).
+- Entwurf-Artifact (3WDGaiB6NfKhz7XnNDnBRk) ebenfalls aktualisiert.
+- Andere Sitzung (claude/amazing-gauss-dawesj): bitte diesen Branch mergen, bevor Logo/Plugin weiter geändert werden.
+
+## 17.12.2026 – Merge mit claude/beautiful-euler-nfjrq2
+
+- Projektdaten aus der anderen Sitzung übernommen (Florians spätere Antworten: freie Zeitraffer jetzt bestätigt „benannt nach dem Ort“, Athesia bestätigt, IVB Rum, Netz NÖ Strommasten, Stockerau „Lokalaugenschein, Drohnenaufnahmen“), danach überall „ÖBB Infra“.
+- Plugin 1.2.1 = 1.2.0 (REST-Setup) + 1.1.2 (Logo Inter Tight Light). Child Theme 1.1.3 = 1.1.2 + ÖBB Infra.
+- Hinweis: Projekte, die im Schreiblauf schon angelegt wurden, behalten ihre Felder (setup.php überschreibt nur den Kundennamen). Geänderte Texte/Leistungen (z. B. Stockerau) müssen dort nachgezogen werden.

@@ -1,5 +1,5 @@
 /* studiobaff – Gestaltung. Alle Regeln sind auf .sb bzw. .sb-page begrenzt, damit Salient-Seiten unberührt bleiben. */
-:root{--sb-bg:#fff;--sb-ink:#111;--sb-mute:#6b6b6b;--sb-line:#dcdcdc;--sb-acc:#111;--sb-acc-ink:#fff;--sb-hl:var(--sb-mute);--sb-soft:#f2f1ee;--sb-serif:"Instrument Serif",Georgia,serif;--sb-sans:"Inter Tight",system-ui,-apple-system,sans-serif;--sb-logo:"Helvetica Neue",Helvetica,Arial,sans-serif;--sb-pad:clamp(16px,4vw,48px)}
+:root{--sb-bg:#fff;--sb-ink:#111;--sb-mute:#6b6b6b;--sb-line:#dcdcdc;--sb-acc:#111;--sb-acc-ink:#fff;--sb-hl:var(--sb-mute);--sb-soft:#f2f1ee;--sb-serif:"Instrument Serif",Georgia,serif;--sb-sans:"Inter Tight",system-ui,-apple-system,sans-serif;--sb-logo:"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif;--sb-pad:clamp(16px,4vw,48px)}
 
 /* Logo als Text in Helvetica (Light, wo vorhanden) (falls in Salient ein Text-Logo verwendet wird) */
 #header-outer #logo:not(:has(img)){font-family:var(--sb-logo)!important;font-weight:300!important;-webkit-font-smoothing:antialiased;letter-spacing:-.02em}

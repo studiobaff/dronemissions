@@ -2,7 +2,7 @@
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
  * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Inhalt und Gestaltung lassen sich über die REST-API (Einstellungen sb_startseite_*) aktualisieren. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.2.0
+ * Version: 1.2.1
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SB_STARTSEITE_VERSION = '1.2.0';
+const SB_STARTSEITE_VERSION = '1.2.1';
 
 /** Eingebaute Gestaltung. Gilt, solange die Einstellung sb_startseite_css leer ist. */
 function sb_startseite_default_css() {
@@ -22,7 +22,7 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 :focus-visible{outline:2px solid #111;outline-offset:3px}
 .w{width:100%;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
 header .w{display:flex;align-items:center;height:72px}
-.logo{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-size:22px;letter-spacing:-.02em}
+.logo{font-family:"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-size:22px;letter-spacing:-.02em}
 main{flex:1;display:flex;flex-direction:column}
 h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(54px,min(8.5vw,13vh),160px);line-height:1.02;letter-spacing:-.01em;margin:0;padding:clamp(16px,4vh,48px) 0 clamp(16px,2.5vh,32px);max-width:12ch}
 h1 em{font-style:italic}
@@ -230,7 +230,7 @@ add_action( 'template_redirect', function () {
 <style>
 @font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(<?php echo esc_url( $u . 'InstrumentSerif-400.woff2' ); ?>) format('woff2')}
 @font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(<?php echo esc_url( $u . 'InstrumentSerif-400i.woff2' ); ?>) format('woff2')}
-@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400 600;font-display:swap;src:url(<?php echo esc_url( $u . 'InterTight.woff2' ); ?>) format('woff2')}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:300 600;font-display:swap;src:url(<?php echo esc_url( $u . 'InterTight.woff2' ); ?>) format('woff2')}
 <?php echo $css; // phpcs:ignore WordPress.Security.EscapeOutput -- von Administratoren gepflegtes CSS, beim Speichern bereinigt ?>
 
 </style>
