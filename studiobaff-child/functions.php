@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SB_VERSION', '1.0.0' );
+define( 'SB_VERSION', '1.1.1' );
 define( 'SB_DIR', get_stylesheet_directory() );
 define( 'SB_URI', get_stylesheet_directory_uri() );
 
@@ -24,6 +24,12 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'salient-parent', get_template_directory_uri() . '/style.css', [], null );
 	wp_enqueue_style( 'sb-fonts', SB_URI . '/assets/css/fonts.css', [], SB_VERSION );
 	wp_enqueue_style( 'sb', SB_URI . '/assets/css/studiobaff.css', [ 'sb-fonts' ], SB_VERSION );
+	$acc = sanitize_hex_color( get_theme_mod( 'sb_accent', '#111111' ) ) ?: '#111111';
+	$rgb = sscanf( strlen( $acc ) === 4 ? preg_replace( '/#(.)(.)(.)/', '#$1$1$2$2$3$3', $acc ) : $acc, '#%02x%02x%02x' );
+	$ink = ( 0.299 * $rgb[0] + 0.587 * $rgb[1] + 0.114 * $rgb[2] ) > 160 ? '#111' : '#fff'; // Text auf der Akzentfarbe
+	$sat = max( $rgb ) - min( $rgb );
+	$hl  = $sat < 40 ? 'var(--sb-mute)' : $acc; // Schwarz/Grau/Sand: Hover in Grau, Buntfarbe: Hover in der Farbe
+	wp_add_inline_style( 'sb', ":root{--sb-acc:$acc;--sb-acc-ink:$ink;--sb-hl:$hl}" );
 	wp_enqueue_script( 'sb', SB_URI . '/assets/js/studiobaff.js', [], SB_VERSION, [ 'in_footer' => true, 'strategy' => 'defer' ] );
 }, 100 );
 
@@ -61,4 +67,14 @@ add_action( 'after_setup_theme', function () {
 	add_image_size( 'sb-thumb', 600, 400, true );
 	add_image_size( 'sb-wide', 2400, 0, false );
 	load_child_theme_textdomain( 'studiobaff', SB_DIR . '/languages' );
+} );
+
+/* Akzentfarbe im Customizer: Design → Customizer → Farben → „studiobaff Akzentfarbe“ */
+add_action( 'customize_register', function ( $c ) {
+	$c->add_setting( 'sb_accent', [ 'default' => '#111111', 'sanitize_callback' => 'sanitize_hex_color' ] );
+	$c->add_control( new WP_Customize_Color_Control( $c, 'sb_accent', [
+		'label'       => 'studiobaff Akzentfarbe',
+		'description' => 'Kontakt-Kapitel, Text-Kacheln, Links beim Überfahren. Standard #111111 Schwarz. Alternativen: #ff4f1a Signalorange, #1f3d30 Tannengrün, #e7e1d6 Sand.',
+		'section'     => 'colors',
+	] ) );
 } );

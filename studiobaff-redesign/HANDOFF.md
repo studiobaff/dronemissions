@@ -50,6 +50,22 @@
 - `tools/setup.php` (WP-CLI, Probelauf ohne Argument, speichern mit `schreiben`): Felder, Galerien, Credits,
   neue Projekte als Entwurf, Startseite 3356 als Entwurf.
 
+## 16.12.2026 abends
+- Entwurf: Startseite in 5 Kapiteln als bildschirmfüllende Slides (Einrasten, Punkte-Navigation rechts),
+  Unterseiten #leistungen, #projekte, #profil, #kontakt statt einer langen Seite.
+- Teaser (schwarz, nur Logo/Headline/Footer): `teaser.html`, Artifact https://claude.ai/artifact/1ZYD6TnZ5yZjpmcyu5afqW,
+  im Child-Theme als Vorlage `templates/page-teaser.php`.
+- Offen: Kapitel-/Unterseitenstruktur ins Child-Theme übertragen (aktuell dort noch eine lange Startseite).
+
+## 16.12.2026 spätabends – Kapitel im Child-Theme (v1.1.0)
+
+- Neu: `[sb_slide]` (WPBakery-Container „Kapitel (Slide)“), `[sb_teaser]`, `[sb_pagetitle]`, `[sb_contact ton="akzent" adresse="ja"]`.
+- Kapitelpunkte + Einrasten per JS (`assets/js/studiobaff.js`), `scroll-padding-top` = Salient-Headerhöhe.
+- `tools/setup.php` legt Startseite (5 Kapitel) und vier Unterseiten-Entwürfe an (Merkmal `_sb_setup`), bestehende Seiten bleiben unberührt.
+- Akzentfarbe im Customizer (`sb_accent`), Textfarbe darauf automatisch.
+- Lokal getestet: 1440 und 390 px, keine JS-/PHP-Fehler, kein seitliches Scrollen.
+- **Farbe entschieden: Schwarz/Weiß** (16.12.). Standard-Akzent #111111, Hover in Grau (`--sb-hl`), Vorschau und Theme 1.1.1 umgestellt. Varianten-Bild `farbvarianten.png` bleibt zum Vergleich.
+
 ## Projektsammlung (16.12.2026 abends)
 - `projekte-sammlung.md` – Prüftabelle: 18 neue Projekte aus Vimeo (gruppiert, Doppel/Rohmaterial markiert),
   Ergänzungen zu bestehenden Projekten, offene Fragen pro Projekt.
@@ -69,3 +85,25 @@
 - Kunden: Startseite zeigt Auswahl mit Link „Alle Kunden →“ (/kunden/); neue Seite „Kunden“ (setup.php Schritt 5b, Entwurf) mit 123 Namen alphabetisch, kleinere Schrift (`[sb_clients alle="1"]`). Schreibweisen-Vorschlag alt → neu in `kunden-alte-seite.md`, unsichere Namen dort markiert.
 - Prüfformular-Antworten 17.12. übernommen: 17 Projekte (12 bestätigt); Nationalpark-Karte → S1 Lobau, Pottendorfer Zeitraffer → Ebreichsdorf (setup.php `weitere`), Gossensass nicht zeigen; neu: IVB-Panoramatour, Netz-NÖ-Fotomontagen; Bahnhof Hall in setup.php.
 - Noch offen: Panoramatouren, weitere SuperSplat-Szenen, Projekte 2024–2026 ohne Online-Medien.
+
+## 17.12.2026 – Projekte übernommen, Startseite „erstes Kapitel“
+- Branch `claude/beautiful-euler-nfjrq2` (Projektsammlung) in diesen Branch gemergt. In `projekte-neu.json` die 8 Projekte mit „alles beantwortet – Häkchen fehlt“ auf `bestaetigt: true` gesetzt (jetzt 12 bestätigt). Offen bleiben: Lauterach (Video 2023?), Athesia (Kurztext), freie Zeitraffer (zeigen?), IVB, Netz NÖ; Stockerau ohne Leistung.
+- Vorschau: 27 Projekte (11 neue mit Vimeo-Film und Vorschaubild `img/v-*.jpg`), Filter „Event & Livestream“, Sortierung nach Endjahr, Kundennamen vereinheitlicht. Englische Texte der neuen Projekte fehlen noch.
+- Neu: Plugin `studiobaff-startseite/` (+ ZIP). Ersetzt nur die Startseite durch das erste Kapitel ohne Menü, ohne Theme-Wechsel, ohne Tracking-Skripte. Deaktivieren = alte Startseite zurück. Lokal getestet (1440/390, keine Fehler). Vorschau-Artifact „studiobaff – Startseite (erstes Kapitel)“.
+- Online: noch nicht. Kein Zugang zur Live-Seite; Installation muss Florian machen (Plugin hochladen und aktivieren, vorher Backup).
+
+## 17.12.2026 vormittags – Vorschaubilder aus den Filmen (erledigt)
+- ÖSGI: nur Standbild, kein Video (Vorschau + projekte-neu.json erledigt).
+- Vimeo-Token liegt als Network secret für api.vimeo.com in der Umgebung (nicht im Repo). Damit Download-Links der eigenen Videos lesbar.
+- Vorgehen: pro Film 12 Bilder per ffmpeg (Seek in der 1080p-Datei, kein Komplettdownload) → Kontaktbogen → Florian wählt → `img/v-*.jpg` ersetzen, Thumbnail-URLs in projekte-neu.json.
+- Erledigt: Kontaktbögen je Film (A–L) in `studiobaff-redesign/auswahl/`, gewählt: Spange J, Lienz B, Lustenau J, Lobau E, APG t=32s (ohne Untertitel), Stockerau A (Balken entfernt), GZWS H, Mafraq C, Hennersdorf K, ÖSGI D (nur 360p vorhanden, Original-Quelle bei Vimeo nicht abrufbar). Wipptal, For Forest, Ebreichsdorf, Wampersdorf unverändert.
+- Theme: `tools/vorschaubilder/<slug>.jpg` – setup.php nimmt diese zuerst als Beitragsbild.
+
+## 17.12.2026 – Lauterach dazu, freie Zeitraffer weg (erledigt)
+
+- `haltestelle-lauterach`: bestätigt, Jahr 2013–23, Leistung „3D-Animation, Drohne“. Film 2013 (vimeo 63314440) + Luftaufnahmen 2023 (vimeo 813141102, in `videos_weitere`).
+- Bilder: `img/lauterach.jpg` (Standbild aus Film 2023) und `img/v-lauterach.jpg` (Rendering aus Film 2013); Vorschaubild für WP: `tools/vorschaubilder/haltestelle-lauterach.jpg`. Kontaktbögen: `auswahl/lauterach.jpg`, `auswahl/lauterach23.jpg`.
+- `freie-zeitraffer`: bleibt unbestätigt, offen = „Nicht zeigen“ → setup.php legt es nicht an.
+- Prototyp: 28 Projekte, EN-Texte ergänzt.
+- Statement neu (Florian, 17.12.): „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We create images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php) Auch im Plugin studiobaff-startseite 1.1.0 (h1, title, og:title).
+- Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts: ÖBB-Infrastruktur (bestätigt). Prototyp: 29 Projekte.

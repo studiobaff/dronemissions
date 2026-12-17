@@ -29,7 +29,6 @@ while ( have_posts() ) :
 		'Kunde'    => $p['kunde'],
 		'Leistung' => $p['leistung'],
 		'Bereich'  => sb_terms_text( $p['terms'] ),
-		'Bilder'   => $p['galerie'] ? (string) count( $p['galerie'] ) : '',
 	];
 	$stats = array_filter( $stats, fn( $v ) => $v !== '' );
 	?>

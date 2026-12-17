@@ -5,25 +5,26 @@ Quelle: 51 öffentliche Vimeo-Videos (vimeo.com/studiobaff, inkl. Beschreibungen
 
 **Kunde-Schreibweise (Florian):** Endkunde / Auftraggeber bzw. Partner, z. B. „ÖBB-Infrastruktur / Geoconsult“, „ÖBB-Infrastruktur / ostertag ARCHITECTS“. Geoconsult Wien ZT ist meist Partner (Zusammenarbeit) für ASFINAG, ÖBB-Infrastruktur und APG.
 
-## A. Neue Projekte (17, davon 12 bestätigt)
+## A. Neue Projekte (17, davon 4 bestätigt)
 
 | # | Slug | Projekt | Jahr | Kunde | Leistung | Kategorien | Hauptvideo / Embed | weitere Videos | Status / offen |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB-Infrastruktur | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | ✅ bestätigt |
-| 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/63314440 | 813141102 | Video 2023 (BHf Lauterach 2023 03): gehört dazu, eigenes Projekt oder weglassen? |
-| 3 | `bahnhof-lienz` | Der neue Bahnhof Lienz | 2019 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation, Film | infrastruktur, 3d | https://vimeo.com/334322140 | – | ✅ bestätigt |
-| 4 | `bahnhof-lustenau` | Der neue Bahnhof Lustenau | 2015–16 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/173999218 | 122740550 | ✅ bestätigt |
-| 5 | `asfinag-s1-tunnel-donau-lobau` | S1 Tunnel Donau-Lobau | 2016–21 | ASFINAG / Geoconsult | 3D-Animation, Erklärfilm, Kartenanimation | infrastruktur, 3d | https://vimeo.com/160916857 | 627477471, 626618431, 625159795 | ✅ bestätigt |
-| 6 | `apg-zentralraum-ooe` | APG Zentralraum Oberösterreich | 2021 | APG Austrian Power Grid / Geoconsult | Konzept, Film, Videoschnitt, animierte Karte, Zeitraffer, Drohne | infrastruktur, photo, 3d | https://vimeo.com/652586727 | 598905445, 586717325, 585838698 | ✅ bestätigt |
+| 1 | `oebb-flughafenspange` | ÖBB Flughafenspange | 2023 | ÖBB-Infrastruktur | 3D-Animation | infrastruktur, 3d | https://vimeo.com/820857387 | 820857421, 820857443, 820855487 | alles beantwortet – Häkchen fehlt |
+| 2 | `haltestelle-lauterach` | Haltestelle Lauterach | 2013 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/63314440 | – | ✅ bestätigt (17.12.2026) |
+| 2 | `haltestelle-lauterach-luft` | Haltestelle Lauterach – Luftaufnahmen | 2023 | ÖBB-Infrastruktur | Drohne, Fotografie | infrastruktur, photo | https://vimeo.com/813141102 | – | ✅ bestätigt (getrennt von 3D, 17.12.2026) |
+| 3 | `bahnhof-lienz` | Der neue Bahnhof Lienz | 2019 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation, Film | infrastruktur, 3d | https://vimeo.com/334322140 | – | alles beantwortet – Häkchen fehlt |
+| 4 | `bahnhof-lustenau` | Der neue Bahnhof Lustenau | 2015–16 | ÖBB-Infrastruktur / ostertag ARCHITECTS | 3D-Animation | infrastruktur, 3d | https://vimeo.com/173999218 | 122740550 | alles beantwortet – Häkchen fehlt |
+| 5 | `asfinag-s1-tunnel-donau-lobau` | S1 Tunnel Donau-Lobau | 2016–21 | ASFINAG / Geoconsult | 3D-Animation, Erklärfilm, Kartenanimation | infrastruktur, 3d | https://vimeo.com/160916857 | 627477471, 626618431, 625159795 | alles beantwortet – Häkchen fehlt |
+| 6 | `apg-zentralraum-ooe` | APG Zentralraum Oberösterreich | 2021 | APG Austrian Power Grid / Geoconsult | Konzept, Film, Videoschnitt, animierte Karte, Zeitraffer, Drohne | infrastruktur, photo, 3d | https://vimeo.com/652586727 | 598905445, 586717325, 585838698 | alles beantwortet – Häkchen fehlt |
 | 7 | `anschlussstelle-stockerau-mitte` | Anschlussstelle Stockerau Mitte und Park-and-Ride | 2022 | ASFINAG und ÖBB-Infrastruktur | **?** | infrastruktur | https://vimeo.com/736902942 | – | ✅ bestätigt – Leistung fehlt noch. |
 | 8 | `gueterzentrum-wien-sued` | Güterzentrum Wien Süd – Ausbaustufe 1 | 2015 | ÖBB-Infrastruktur / Geoconsult | Interaktive Tour, 3D | infrastruktur, 3d | https://vimeo.com/124553885 | – | ✅ bestätigt |
 | 9 | `bio-wipptal` | Bio Wipptal – Zeitraffer | 2015 | Bio Wipptal | Zeitraffer | photo | https://vimeo.com/136232162 | – | ✅ bestätigt |
 | 10 | `mmg-mafraq-ghweifat-motorway` | MMG Mafraq–Ghweifat Motorway – PPP Proposal | 2011 | STRABAG | 3D-Animation | infrastruktur, 3d | https://vimeo.com/21695184 | – | ✅ bestätigt |
-| 11 | `oesgi-feier-hofburg` | ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg | 2011 | ÖSGI | Eventfilm, Mehrkamera | event | https://vimeo.com/61815521 | 61874164, 61815517, 61815516, 61815515, 61815514, 61812205, 61807527, 44506352 | ✅ bestätigt |
+| 11 | `oesgi-feier-hofburg` | ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg | 2011 | ÖSGI | Eventfilm, Mehrkamera | event | https://vimeo.com/61815521 | 61874164, 61815517, 61815516, 61815515, 61815514, 61812205, 61807527, 44506352 | alles beantwortet – Häkchen fehlt |
 | 12 | `athesia-ic-10-award` | AthesiaIC 10 Award Ceremony | 2016 | Athesia | Eventfilm | event | https://vimeo.com/159062797 | – | Kurztext (Ort, Anlass) fehlt. |
-| 13 | `forforest-zeitraffer` | For Forest – Zeitraffer Tag/Nacht | 2019 | For Forest | Zeitraffer | photo | https://vimeo.com/367978215 | – | ✅ bestätigt |
-| 14 | `freie-zeitraffer` | Zeitraffer & freie Arbeiten | 2012–13 | studiobaff (frei) | Zeitraffer, Film | photo | https://vimeo.com/63176577 | 45096417, 48385379 | Überhaupt zeigen? Als Sammelprojekt oder weglassen? |
-| 15 | `ebenfurth-gaussian-splat` | Brücke Ebenfurth – Gaussian Splat | 2026 | ÖBB-Infrastruktur | Gaussian Splat, Drohne | spatial, infrastruktur | https://superspl.at/s?id=c4c7bc62 | – | ✅ bestätigt |
+| 13 | `forforest-zeitraffer` | For Forest – Zeitraffer Tag/Nacht | 2019 | For Forest | Zeitraffer | photo | https://vimeo.com/367978215 | – | alles beantwortet – Häkchen fehlt |
+| 14 | `freie-zeitraffer` | Zeitraffer & freie Arbeiten | 2012–13 | studiobaff (frei) | Zeitraffer, Film | photo | https://vimeo.com/63176577 | 45096417, 48385379 | ❌ weglassen (Florian, 17.12.2026) |
+| 15 | `ebenfurth-gaussian-splat` | Brücke Ebenfurth – Gaussian Splat | 2026 | ÖBB-Infrastruktur | Gaussian Splat, Drohne | spatial, infrastruktur | https://superspl.at/s?id=c4c7bc62 | – | alles beantwortet – Häkchen fehlt |
 | 16 | `ivb-panoramatour` | IVB – Panoramatour | **?** | IVB Innsbrucker Verkehrsbetriebe / Geoconsult | Panoramatour (360°) | spatial, infrastruktur | – | – | Jahr, Titel/Thema, Link zur Tour fehlen. |
 | 17 | `netz-noe-fotomontagen` | Netz Niederösterreich – Fotomontagen | **?** | Netz Niederösterreich | Fotomontage | infrastruktur, 3d, photo | – | – | Jahr, Thema (Leitung/Umspannwerk?), Bilder fehlen. |
 

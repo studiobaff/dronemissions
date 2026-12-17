@@ -4,8 +4,8 @@ Stand 17.12.2026 nach Prüfformular. Details: `projekte-sammlung.md`.
 
 ## Projekte
 - [x] **ÖBB Flughafenspange** (2023) – ÖBB-Infrastruktur – 3D-Animation
-- [ ] **Haltestelle Lauterach** (2013) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
-  - [ ] Video 2023 (BHf Lauterach 2023 03): gehört dazu, eigenes Projekt oder weglassen?
+- [x] **Haltestelle Lauterach** (2013) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
+- [x] **Haltestelle Lauterach – Luftaufnahmen** (2023) – ÖBB-Infrastruktur – Drohne, Fotografie
 - [x] **Der neue Bahnhof Lienz** (2019) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation, Film
 - [x] **Der neue Bahnhof Lustenau** (2015–16) – ÖBB-Infrastruktur / ostertag ARCHITECTS – 3D-Animation
 - [x] **S1 Tunnel Donau-Lobau** (2016–21) – ASFINAG / Geoconsult – 3D-Animation, Erklärfilm, Kartenanimation
@@ -20,7 +20,7 @@ Stand 17.12.2026 nach Prüfformular. Details: `projekte-sammlung.md`.
   - [ ] Kurztext (Ort, Anlass) fehlt.
 - [x] **For Forest – Zeitraffer Tag/Nacht** (2019) – For Forest – Zeitraffer
 - [ ] **Zeitraffer & freie Arbeiten** (2012–13) – studiobaff (frei) – Zeitraffer, Film
-  - [ ] Überhaupt zeigen? Als Sammelprojekt oder weglassen?
+  - [ ] Nicht zeigen (Florian, 17.12.2026)
 - [x] **Brücke Ebenfurth – Gaussian Splat** (2026) – ÖBB-Infrastruktur – Gaussian Splat, Drohne
 - [ ] **IVB – Panoramatour** (?) – IVB Innsbrucker Verkehrsbetriebe / Geoconsult – Panoramatour (360°)
   - [ ] Jahr, Titel/Thema, Link zur Tour fehlen.

@@ -32,10 +32,36 @@
 			idx.addEventListener('mouseleave', () => { pv.style.opacity = 0; });
 		}
 	}
+	const h = document.getElementById('header-outer');
+	if (h && getComputedStyle(h).position === 'fixed') document.documentElement.style.setProperty('--sb-header', h.offsetHeight + 'px');
+
+	/* Kapitel: Punkte rechts, sanftes Einrasten */
+	const sl = [...document.querySelectorAll('.sb-slide[data-ch]')];
+	if (sl.length > 1) {
+		document.documentElement.classList.add('sb-snap');
+		const nav = document.createElement('nav');
+		nav.className = 'sb-dots';
+		nav.setAttribute('aria-label', document.documentElement.lang.startsWith('en') ? 'Chapters' : 'Kapitel');
+		nav.innerHTML = sl.map((x, i) => `<a href="#" data-i="${i}" aria-label="${x.dataset.ch.replace(/"/g, '&quot;')}"><span></span><i></i></a>`).join('');
+		nav.querySelectorAll('span').forEach((s, i) => { s.textContent = sl[i].dataset.ch; });
+		document.body.append(nav);
+		nav.addEventListener('click', e => {
+			const a = e.target.closest('a');
+			if (!a) return;
+			e.preventDefault();
+			sl[+a.dataset.i].scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+		});
+		const io = new IntersectionObserver(es => {
+			for (const x of es) if (x.isIntersecting) {
+				const i = sl.indexOf(x.target);
+				for (const a of nav.children) a.setAttribute('aria-current', +a.dataset.i === i);
+			}
+		}, { threshold: .5 });
+		sl.forEach(x => io.observe(x));
+	}
+
 	const bar = document.querySelector('.sb-pbar');
 	if (bar) {
-		const h = document.getElementById('header-outer');
-		if (h && getComputedStyle(h).position === 'fixed') document.documentElement.style.setProperty('--sb-header', h.offsetHeight + 'px');
 		document.addEventListener('keydown', e => {
 			if (e.target.closest('input,textarea,select,[contenteditable]')) return;
 			const go = { ArrowLeft: 'prev', ArrowRight: 'next', Escape: 'index' }[e.key];
