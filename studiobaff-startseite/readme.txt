@@ -12,3 +12,14 @@ Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild, Fußzeile – ohne
 
 Installation: Plugins → Installieren → Plugin hochladen → studiobaff-startseite.zip → Aktivieren.
 Falls ein Cache-Plugin oder Server-Cache aktiv ist: danach Cache leeren.
+
+Ab Version 1.1.0 – Aktualisieren ohne Zip:
+Inhalt und Gestaltung lassen sich über die WordPress-Schnittstelle ändern
+(POST /wp-json/wp/v2/settings, nur mit Administratorrechten, z. B. per Anwendungspasswort):
+- sb_startseite_title  Seitentitel
+- sb_startseite_desc   Kurzbeschreibung
+- sb_startseite_css    CSS
+- sb_startseite_body   HTML zwischen <body> und </body>
+  Platzhalter: {{home}}, {{assets}}, {{v}}, {{email}}
+Leerer Wert = eingebaute Fassung. Zurücksetzen: alle vier Werte leer speichern.
+Das Anwendungspasswort kann jederzeit unter Benutzer → Profil → Anwendungspasswörter widerrufen werden.

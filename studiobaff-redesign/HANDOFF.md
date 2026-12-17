@@ -126,3 +126,11 @@
 - Logo: font-weight 300 (Helvetica Neue Light auf Mac/iOS) + antialiased, überall (Prototyp, Teaser, Plugin 1.0.3, Child Theme). Wo keine Light-Variante existiert (Windows/Arial), bleibt Regular.
 - Haus-Symbol (Linien-Icon, 22 px) vor dem Logo: Prototyp, Teaser, Plugin, Child Theme (Salient-Header per CSS-Maske `#header-outer #logo::before`). Florian wollte es ausdrücklich.
 - Fußzeile kleiner: 12 px, Padding 12/14 px (Plugin 1.0.4, Teaser, Prototyp).
+
+## 17.12.2026 – Startseiten-Plugin 1.1.0: Update über REST
+
+- Live lief nach Florians Upload noch 1.0.2 (auch ungecacht) → Upload hat die Version nicht ersetzt.
+- 1.1.0: CSS und Body als eingebaute Fassung + Einstellungen `sb_startseite_title|desc|css|body` (show_in_rest, nur manage_options). Leer = eingebaut. Platzhalter {{home}} {{assets}} {{v}} {{email}}. Meta `generator` zeigt die Version.
+- Lokal getestet: Standard-Ausgabe = 1.0.4 (Haus-Symbol, Light-Logo, kleine Fußzeile); REST-Update mit Anwendungspasswort ändert Titel/CSS/Body; Zurücksetzen auf leer funktioniert; ohne Login 401.
+- Nächster Schritt: Florian installiert 1.1.0 (Version ersetzen!), legt Anwendungspasswort an, hinterlegt es per sicherem Formular für Host www.studiobaff.com (Basic Auth). Danach spielt Claude Änderungen selbst ein.
+- SSH/SFTP (studiobaff.com:22, FTP 21) ist aus dieser Umgebung nicht erreichbar (connection refused); Zugangsdaten dafür lassen sich hier auch nicht sicher hinterlegen.

@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
- * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.0.4
+ * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Inhalt und Gestaltung lassen sich über die REST-API (Einstellungen sb_startseite_*) aktualisieren. Deaktivieren stellt die alte Startseite sofort wieder her.
+ * Version: 1.1.0
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -10,42 +10,11 @@
 
 defined( 'ABSPATH' ) || exit;
 
-add_action( 'template_redirect', function () {
-	if ( ! is_front_page() || is_admin() || is_feed() || wp_doing_ajax() ) {
-		return;
-	}
-	// Angemeldete Redakteure können die alte Startseite mit ?alt ansehen.
-	if ( isset( $_GET['alt'] ) && current_user_can( 'edit_pages' ) ) { // phpcs:ignore WordPress.Security.NonceVerification
-		return;
-	}
-	$u    = plugin_dir_url( __FILE__ ) . 'assets/';
-	$home = home_url( '/' );
-	$v    = '1.0.4';
-	status_header( 200 );
-	nocache_headers();
-	header( 'Content-Type: text/html; charset=utf-8' );
-	?>
-<!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>studiobaff – Wir machen Komplexes sichtbar.</title>
-<meta name="description" content="Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen. studiobaff, Wien.">
-<meta property="og:title" content="studiobaff – Wir machen Komplexes sichtbar.">
-<meta property="og:description" content="Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.">
-<meta property="og:image" content="<?php echo esc_url( $u . 'hero.jpg' ); ?>">
-<meta property="og:url" content="<?php echo esc_url( $home ); ?>">
-<link rel="canonical" href="<?php echo esc_url( $home ); ?>">
-<?php if ( function_exists( 'get_site_icon_url' ) && get_site_icon_url() ) : ?>
-<link rel="icon" href="<?php echo esc_url( get_site_icon_url( 32 ) ); ?>" sizes="32x32">
-<link rel="apple-touch-icon" href="<?php echo esc_url( get_site_icon_url( 180 ) ); ?>">
-<?php endif; ?>
-<link rel="preload" href="<?php echo esc_url( $u . 'InstrumentSerif-400.woff2' ); ?>" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(<?php echo esc_url( $u . 'InstrumentSerif-400.woff2' ); ?>) format('woff2')}
-@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(<?php echo esc_url( $u . 'InstrumentSerif-400i.woff2' ); ?>) format('woff2')}
-@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400 600;font-display:swap;src:url(<?php echo esc_url( $u . 'InterTight.woff2' ); ?>) format('woff2')}
+const SB_STARTSEITE_VERSION = '1.1.0';
+
+/** Eingebaute Gestaltung. Gilt, solange die Einstellung sb_startseite_css leer ist. */
+function sb_startseite_default_css() {
+	return <<<'CSS'
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#fff;color:#111;font:16px/1.55 "Inter Tight",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100svh;overflow-x:clip}
 a{color:inherit;text-decoration:none}
@@ -70,10 +39,16 @@ footer a:hover{color:#fff}
 @media(max-width:900px){.lead{grid-template-columns:minmax(0,1fr)}.lead p+p{justify-self:start;text-align:left}figure{min-height:56vh;flex:none}}
 @media(prefers-reduced-motion:no-preference){h1{animation:in 1.2s cubic-bezier(.2,.7,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(24px)}}}
 .logo{display:inline-flex;align-items:center;gap:12px}.logo .home{flex:none;display:block}
-</style>
-</head>
-<body>
-<header><div class="w"><a class="logo" href="<?php echo esc_url( $home ); ?>"><svg class="home" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>studiobaff</a></div></header>
+CSS;
+}
+
+/**
+ * Eingebauter Inhalt (alles zwischen <body> und </body>). Gilt, solange sb_startseite_body leer ist.
+ * Platzhalter: {{home}} Startseiten-URL, {{assets}} Plugin-Ordner assets/, {{v}} Version, {{email}} geschützte Mailadresse.
+ */
+function sb_startseite_default_body() {
+	return <<<'HTML'
+<header><div class="w"><a class="logo" href="{{home}}"><svg class="home" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>studiobaff</a></div></header>
 <main>
  <div class="w">
   <h1>Wir machen Komplexes <em>sichtbar.</em></h1>
@@ -82,12 +57,111 @@ footer a:hover{color:#fff}
    <p>Infrastruktur · Architektur · Kultur<br>Seit über 25 Jahren, Wien</p>
   </div>
  </div>
- <figure><img src="<?php echo esc_url( $u . 'hero.jpg?v=' . $v ); ?>" width="1800" height="1202" alt="Bahnhof Hennersdorf bei Nacht, Lichtspuren auf der Straße" fetchpriority="high"><span class="cr">Fotografie: studiobaff</span></figure>
+ <figure><img src="{{assets}}hero.jpg?v={{v}}" width="1800" height="1202" alt="Bahnhof Hennersdorf bei Nacht, Lichtspuren auf der Straße" fetchpriority="high"><span class="cr">Fotografie: studiobaff</span></figure>
 </main>
 <footer><div class="w">
- <span><span>studiobaff.com OG · Gentzgasse 6/17 · 1180 Wien</span><a href="mailto:<?php echo esc_attr( antispambot( 'office@studiobaff.com' ) ); ?>"><?php echo esc_html( antispambot( 'office@studiobaff.com' ) ); ?></a><a href="tel:+4319521930">+43 1 952 1930</a></span>
- <span><a href="<?php echo esc_url( home_url( '/impressum/' ) ); ?>">Impressum</a><a href="<?php echo esc_url( home_url( '/datenschutzerklaerung/' ) ); ?>">Datenschutz</a></span>
+ <span><span>studiobaff.com OG · Gentzgasse 6/17 · 1180 Wien</span><a href="mailto:{{email}}">{{email}}</a><a href="tel:+4319521930">+43 1 952 1930</a></span>
+ <span><a href="{{home}}impressum/">Impressum</a><a href="{{home}}datenschutzerklaerung/">Datenschutz</a></span>
 </div></footer>
+HTML;
+}
+
+/**
+ * Einstellungen, die Administratoren über /wp-json/wp/v2/settings ändern können.
+ * Leerer Wert = eingebaute Fassung.
+ */
+add_action( 'init', function () {
+	$fields = array(
+		'sb_startseite_title' => 'Seitentitel (Browser-Tab, Vorschau in sozialen Medien)',
+		'sb_startseite_desc'  => 'Kurzbeschreibung für Suchmaschinen',
+		'sb_startseite_css'   => 'CSS der Startseite',
+		'sb_startseite_body'  => 'HTML der Startseite (zwischen <body> und </body>)',
+	);
+	foreach ( $fields as $name => $label ) {
+		register_setting(
+			'sb_startseite',
+			$name,
+			array(
+				'type'              => 'string',
+				'description'       => $label,
+				'default'           => '',
+				'show_in_rest'      => true,
+				'sanitize_callback' => function ( $value ) use ( $name ) {
+					$value = (string) $value;
+					if ( 'sb_startseite_css' === $name ) {
+						return str_ireplace( '</style', '', wp_strip_all_tags( $value ) );
+					}
+					if ( 'sb_startseite_body' === $name ) {
+						return current_user_can( 'unfiltered_html' ) ? $value : wp_kses_post( $value );
+					}
+					return sanitize_text_field( $value );
+				},
+			)
+		);
+	}
+} );
+
+add_action( 'template_redirect', function () {
+	if ( ! is_front_page() || is_admin() || is_feed() || wp_doing_ajax() ) {
+		return;
+	}
+	// Angemeldete Redakteure können die alte Startseite mit ?alt ansehen.
+	if ( isset( $_GET['alt'] ) && current_user_can( 'edit_pages' ) ) { // phpcs:ignore WordPress.Security.NonceVerification
+		return;
+	}
+	$u     = plugin_dir_url( __FILE__ ) . 'assets/';
+	$home  = home_url( '/' );
+	$v     = SB_STARTSEITE_VERSION;
+	$title = get_option( 'sb_startseite_title', '' );
+	$title = '' !== $title ? $title : 'studiobaff – Wir machen Komplexes sichtbar.';
+	$desc  = get_option( 'sb_startseite_desc', '' );
+	$desc  = '' !== $desc ? $desc : 'Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.';
+	$css   = get_option( 'sb_startseite_css', '' );
+	$css   = '' !== trim( $css ) ? $css : sb_startseite_default_css();
+	$body  = get_option( 'sb_startseite_body', '' );
+	$body  = '' !== trim( $body ) ? $body : sb_startseite_default_body();
+	$body  = strtr(
+		$body,
+		array(
+			'{{home}}'   => esc_url( $home ),
+			'{{assets}}' => esc_url( $u ),
+			'{{v}}'      => esc_attr( $v ),
+			'{{email}}'  => antispambot( 'office@studiobaff.com' ),
+		)
+	);
+	status_header( 200 );
+	nocache_headers();
+	header( 'Content-Type: text/html; charset=utf-8' );
+	?>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="studiobaff-startseite <?php echo esc_attr( $v ); ?>">
+<title><?php echo esc_html( $title ); ?></title>
+<meta name="description" content="<?php echo esc_attr( $desc . ' studiobaff, Wien.' ); ?>">
+<meta property="og:title" content="<?php echo esc_attr( $title ); ?>">
+<meta property="og:description" content="<?php echo esc_attr( $desc ); ?>">
+<meta property="og:image" content="<?php echo esc_url( $u . 'hero.jpg' ); ?>">
+<meta property="og:url" content="<?php echo esc_url( $home ); ?>">
+<link rel="canonical" href="<?php echo esc_url( $home ); ?>">
+<?php if ( function_exists( 'get_site_icon_url' ) && get_site_icon_url() ) : ?>
+<link rel="icon" href="<?php echo esc_url( get_site_icon_url( 32 ) ); ?>" sizes="32x32">
+<link rel="apple-touch-icon" href="<?php echo esc_url( get_site_icon_url( 180 ) ); ?>">
+<?php endif; ?>
+<link rel="preload" href="<?php echo esc_url( $u . 'InstrumentSerif-400.woff2' ); ?>" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(<?php echo esc_url( $u . 'InstrumentSerif-400.woff2' ); ?>) format('woff2')}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(<?php echo esc_url( $u . 'InstrumentSerif-400i.woff2' ); ?>) format('woff2')}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400 600;font-display:swap;src:url(<?php echo esc_url( $u . 'InterTight.woff2' ); ?>) format('woff2')}
+<?php echo $css; // phpcs:ignore WordPress.Security.EscapeOutput -- von Administratoren gepflegtes CSS, beim Speichern bereinigt ?>
+
+</style>
+</head>
+<body>
+<?php echo $body; // phpcs:ignore WordPress.Security.EscapeOutput -- von Administratoren gepflegtes HTML ?>
+
 </body>
 </html>
 	<?php
