@@ -204,7 +204,7 @@ foreach ( $json as $j ) {
 	}
 	wp_set_object_terms( $id, $j['kategorien'], 'project-type', true );
 	// Vorschaubild aus Vimeo (Feld „thumbnail“, sonst oEmbed), nur wenn noch keins gesetzt ist.
-	if ( $j['video'] !== '' && ! has_post_thumbnail( $id ) ) {
+	if ( ( $j['video'] !== '' || ! empty( $j['thumbnail'] ) ) && ! has_post_thumbnail( $id ) ) {
 		$thumb = $j['thumbnail'] ?? '';
 		if ( $thumb === '' ) {
 			$o     = json_decode( (string) wp_remote_retrieve_body( wp_remote_get( 'https://vimeo.com/api/oembed.json?width=1920&url=' . rawurlencode( $j['video'] ) ) ), true );
