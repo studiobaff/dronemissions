@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
- * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.0.0
+ * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Bild und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
+ * Version: 1.1.0
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -20,7 +20,7 @@ add_action( 'template_redirect', function () {
 	}
 	$u    = plugin_dir_url( __FILE__ ) . 'assets/';
 	$home = home_url( '/' );
-	$v    = '1.0.0';
+	$v    = '1.1.0';
 	status_header( 200 );
 	nocache_headers();
 	header( 'Content-Type: text/html; charset=utf-8' );
@@ -30,9 +30,9 @@ add_action( 'template_redirect', function () {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>studiobaff – Wir machen Komplexes sichtbar.</title>
+<title>studiobaff – Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.</title>
 <meta name="description" content="Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen. studiobaff, Wien.">
-<meta property="og:title" content="studiobaff – Wir machen Komplexes sichtbar.">
+<meta property="og:title" content="studiobaff – Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.">
 <meta property="og:description" content="Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.">
 <meta property="og:image" content="<?php echo esc_url( $u . 'hero.jpg' ); ?>">
 <meta property="og:url" content="<?php echo esc_url( $home ); ?>">
@@ -55,7 +55,7 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 header .w{display:flex;align-items:center;height:72px}
 .logo{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;font-size:22px;letter-spacing:-.02em}
 main{flex:1;display:flex;flex-direction:column}
-h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(54px,min(8.5vw,13vh),160px);line-height:1.02;letter-spacing:-.01em;margin:0;padding:clamp(16px,4vh,48px) 0 clamp(16px,2.5vh,32px);max-width:12ch}
+h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(40px,min(5.8vw,8.6vh),112px);line-height:1.04;letter-spacing:-.01em;margin:0;padding:clamp(16px,4vh,48px) 0 clamp(16px,2.5vh,32px);max-width:19ch}
 h1 em{font-style:italic}
 .lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;padding-bottom:clamp(24px,4vw,48px)}
 .lead p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.4;max-width:34ch}
@@ -75,7 +75,7 @@ footer a:hover{color:#fff}
 <header><div class="w"><a class="logo" href="<?php echo esc_url( $home ); ?>">studiobaff</a></div></header>
 <main>
  <div class="w">
-  <h1>Wir machen Komplexes <em>sichtbar.</em></h1>
+  <h1>Wir schaffen Bilder für <em>Neues, Spezielles und schwer Fassbares</em> – und machen es verständlich.</h1>
   <div class="lead">
    <p>Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.</p>
    <p>Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien</p>
