@@ -34,3 +34,5 @@ Mehrere auf einmal: Vimeo-Videoverwaltung → Videos anhaken → „Datenschutz�
 **Player 2026-12-18:** Bei allen 48 verwendeten Videos Vimeo-Logo aus sowie Like, Später ansehen, Teilen und Einbetten-Knopf ausgeblendet (Pro-Konto, per Connector). Titel/Name/Bild blendet sb_video_src() per URL aus.
 
 **Player 2026-12-18 (2):** Bei allen 48 zusätzlich Ende-Bildschirm aus (`end_screen: empty`) und Farben schwarz/weiß (Leiste 000000, Fortschritt/Bedienelemente ffffff). Neue Uploads erben das nicht: Vimeo-Konto-Defaults per API decken nur Datenschutz/Domains ab, nicht das Player-Aussehen. Einfachster Weg: in Vimeo (Web) eine Einbettungs-Vorlage „studiobaff Web“ mit diesen Werten anlegen und als Standard setzen.
+
+**Konto-Standard 2026-12-18:** Neue Uploads: Einbetten = bestimmte Domains (studiobaff.com, www.studiobaff.com). Für Kunden-Einbettungen einzelne Videos freigeben.
