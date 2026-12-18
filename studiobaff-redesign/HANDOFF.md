@@ -242,3 +242,4 @@
 - Lokal getestet (Theme 0.9.9 → 1.2.0, Plugin, Ablehnung fremder Slugs, 401 ohne Anmeldung).
   ACHTUNG lokaler Test: Plugins/Themes in der Test-WP sind Symlinks ins Repo – Upgrader löscht durch den Link! Nur mit Kopien testen.
 - SSH/SFTP (Port 22) ist von der Claude-Umgebung aus weiterhin „connection refused“.
+- 18.12.: Deploy-Plugin live aktiv. Theme 1.2.0 erstmals selbst per ./deploy.sh eingespielt (37 s inkl. Cache leeren), live geprüft.
