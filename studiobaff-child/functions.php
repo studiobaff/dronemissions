@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SB_VERSION', '1.1.9' );
+define( 'SB_VERSION', '1.2.0' );
 define( 'SB_DIR', get_stylesheet_directory() );
 define( 'SB_URI', get_stylesheet_directory_uri() );
 
@@ -24,6 +24,8 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'salient-parent', get_template_directory_uri() . '/style.css', [], null );
 	wp_enqueue_style( 'sb-fonts', SB_URI . '/assets/css/fonts.css', [], SB_VERSION );
 	wp_enqueue_style( 'sb', SB_URI . '/assets/css/studiobaff.css', [ 'sb-fonts' ], SB_VERSION );
+	/* Handy-Menü (Salient Off-Canvas) schwarz-weiß */
+	wp_add_inline_style( 'sb', 'html body #slide-out-widget-area,html body #slide-out-widget-area-bg,html body #slide-out-widget-area-bg.fullscreen,html body #slide-out-widget-area .inner{background-color:#111!important}html body #slide-out-widget-area :is(.menu,.off-canvas-menu-container) li a{color:#fff!important;font-size:clamp(32px,9vw,44px)!important;line-height:1.15!important;letter-spacing:-.02em!important;opacity:1!important}html body #slide-out-widget-area :is(.menu,.off-canvas-menu-container) li a:hover{color:#9a9a9a!important}html body #slide-out-widget-area .bottom-meta-wrap a,html body #slide-out-widget-area p{color:#bbb!important}html body #slide-out-widget-area .slide_out_area_close,html body #slide-out-widget-area .slide_out_area_close span{color:#fff!important;background:none!important}html body #slide-out-widget-area .inner{padding-top:24px!important}' );
 	/* Überschriften in Franklin Gothic URW (Adobe Fonts, Webprojekt). Leere Kit-ID = zurück zu Instrument Serif. */
 	$kit = preg_replace( '/[^a-z0-9]/', '', (string) get_theme_mod( 'sb_adobe_kit', 'eqg1ieu' ) );
 	if ( $kit !== '' ) {

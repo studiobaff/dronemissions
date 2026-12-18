@@ -233,3 +233,4 @@
 - Datenschutz 3043: Abschnitt „Typekit“ → „Adobe Fonts“ (DPF statt Privacy Shield), „Google Fonts“ → „Lokal eingebundene Schriftarten“. Vorher-Stand: backup-datenschutz-3043-vor-2026-12-18.json.
 - 18.12.: Theme 1.1.8 live geprüft: Franklin normal+kursiv lädt (auch vor Cookie-Zustimmung, Borlabs blockt nicht), kein Überlauf, keine JS-Fehler. Menü noch Salient/Source Sans Pro.
 - Theme 1.1.9: Menü (Desktop + Mobil) in Franklin; Überschriften enger (letter-spacing -.03/-.035em, word-spacing -.04/-.07em), Florian: „sehr lose“.
+- Theme 1.2.0: Handy-Menü (Salient Off-Canvas) schwarz #111, weiße Franklin 32–44px, weißes X.
