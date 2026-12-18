@@ -231,3 +231,4 @@
 - Theme 1.1.8: Überschriften (--sb-serif) in Franklin Gothic URW über Adobe-Webprojekt eqg1ieu (use.typekit.net), Text bleibt Inter Tight.
   Zurück zu Instrument Serif: theme_mod sb_adobe_kit = '' setzen. Datenschutzerklärung + Borlabs um Adobe Fonts ergänzen.
 - Datenschutz 3043: Abschnitt „Typekit“ → „Adobe Fonts“ (DPF statt Privacy Shield), „Google Fonts“ → „Lokal eingebundene Schriftarten“. Vorher-Stand: backup-datenschutz-3043-vor-2026-12-18.json.
+- 18.12.: Theme 1.1.8 live geprüft: Franklin normal+kursiv lädt (auch vor Cookie-Zustimmung, Borlabs blockt nicht), kein Überlauf, keine JS-Fehler. Menü noch Salient/Source Sans Pro.
