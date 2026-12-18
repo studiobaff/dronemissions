@@ -225,3 +225,4 @@
   (randlos, weiß) und lässt die Bereichszeile nicht mehr umbrechen (.sb-info max-width:none). Alternativ in Salient → Layout „Boxed“ ausschalten.
 - 18.12.: Theme 1.1.6 live, geprüft ohne Test-CSS: randlos, weiß, Bereichszeile einzeilig, kein Überlauf (Home, Projekte, Kontakt).
 - Theme 1.1.7: nur screenshot.png (1200×900, Startseite) als Vorschaubild unter Design → Themes.
+- Logo bleibt „studiobaff.com“ (Entscheidung Florian 18.12.).
