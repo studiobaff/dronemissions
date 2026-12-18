@@ -245,3 +245,4 @@
 - 18.12.: Deploy-Plugin live aktiv. Theme 1.2.0 erstmals selbst per ./deploy.sh eingespielt (37 s inkl. Cache leeren), live geprüft.
 - 18.12.: Florian hat Franklin Gothic URW aus dem Adobe-Projekt entfernt → Theme 1.2.1 nutzt "franklin-gothic" (ATF Book 400/Italic), selbst deployt + geprüft.
 - Theme 1.2.2: Überschriften + Menü in "franklin-gothic-condensed" (ATF, Book 400 + Italic), selbst deployt, geprüft 1440/390.
+- Theme 1.2.3: kursive Wörter in Überschriften (em/i in h1–h3, z. B. „sichtbar.“) in Demi 600, Rest Book 400 – Florian: Variante B.
