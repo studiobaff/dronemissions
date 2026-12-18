@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SB_VERSION', '1.2.0' );
+define( 'SB_VERSION', '1.2.1' );
 define( 'SB_DIR', get_stylesheet_directory() );
 define( 'SB_URI', get_stylesheet_directory_uri() );
 
@@ -26,11 +26,11 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'sb', SB_URI . '/assets/css/studiobaff.css', [ 'sb-fonts' ], SB_VERSION );
 	/* Handy-Menü (Salient Off-Canvas) schwarz-weiß */
 	wp_add_inline_style( 'sb', 'html body #slide-out-widget-area,html body #slide-out-widget-area-bg,html body #slide-out-widget-area-bg.fullscreen,html body #slide-out-widget-area .inner{background-color:#111!important}html body #slide-out-widget-area :is(.menu,.off-canvas-menu-container) li a{color:#fff!important;font-size:clamp(32px,9vw,44px)!important;line-height:1.15!important;letter-spacing:-.02em!important;opacity:1!important}html body #slide-out-widget-area :is(.menu,.off-canvas-menu-container) li a:hover{color:#9a9a9a!important}html body #slide-out-widget-area .bottom-meta-wrap a,html body #slide-out-widget-area p{color:#bbb!important}html body #slide-out-widget-area .slide_out_area_close,html body #slide-out-widget-area .slide_out_area_close span{color:#fff!important;background:none!important}html body #slide-out-widget-area .inner{padding-top:24px!important}' );
-	/* Überschriften in Franklin Gothic URW (Adobe Fonts, Webprojekt). Leere Kit-ID = zurück zu Instrument Serif. */
+	/* Überschriften in Franklin Gothic (ATF) (Adobe Fonts, Webprojekt). Leere Kit-ID = zurück zu Instrument Serif. */
 	$kit = preg_replace( '/[^a-z0-9]/', '', (string) get_theme_mod( 'sb_adobe_kit', 'eqg1ieu' ) );
 	if ( $kit !== '' ) {
 		wp_enqueue_style( 'sb-adobe', 'https://use.typekit.net/' . $kit . '.css', [], null );
-		wp_add_inline_style( 'sb', ':root{--sb-serif:"franklin-gothic-urw","Inter Tight",system-ui,sans-serif}.sb h1,.sb h2,.sb h3,.sb .sb-serif{letter-spacing:-.02em}html body #header-outer :is(#top nav,.sf-menu,.secondary-header-text) a,html body #slide-out-widget-area :is(.menu,.off-canvas-menu-container,.inner) a,html body #header-outer #mobile-menu a{font-family:var(--sb-serif)!important;font-weight:400!important;letter-spacing:0!important}html body .sb :is(h1,h2,h3,.sb-serif){letter-spacing:-.03em!important;word-spacing:-.04em}html body .sb h1{letter-spacing:-.035em!important;word-spacing:-.07em;line-height:.98}' );
+		wp_add_inline_style( 'sb', ':root{--sb-serif:"franklin-gothic","Inter Tight",system-ui,sans-serif}.sb h1,.sb h2,.sb h3,.sb .sb-serif{letter-spacing:-.02em}html body #header-outer :is(#top nav,.sf-menu,.secondary-header-text) a,html body #slide-out-widget-area :is(.menu,.off-canvas-menu-container,.inner) a,html body #header-outer #mobile-menu a{font-family:var(--sb-serif)!important;font-weight:400!important;letter-spacing:0!important}html body .sb :is(h1,h2,h3,.sb-serif){letter-spacing:-.03em!important;word-spacing:-.04em}html body .sb h1{letter-spacing:-.035em!important;word-spacing:-.07em;line-height:.98}' );
 	}
 	$acc = sanitize_hex_color( get_theme_mod( 'sb_accent', '#111111' ) ) ?: '#111111';
 	$rgb = sscanf( strlen( $acc ) === 4 ? preg_replace( '/#(.)(.)(.)/', '#$1$1$2$2$3$3', $acc ) : $acc, '#%02x%02x%02x' );
