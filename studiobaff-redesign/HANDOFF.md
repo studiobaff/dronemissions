@@ -226,3 +226,7 @@
 - 18.12.: Theme 1.1.6 live, geprüft ohne Test-CSS: randlos, weiß, Bereichszeile einzeilig, kein Überlauf (Home, Projekte, Kontakt).
 - Theme 1.1.7: nur screenshot.png (1200×900, Startseite) als Vorschaubild unter Design → Themes.
 - Logo bleibt „studiobaff.com“ (Entscheidung Florian 18.12.).
+- 18.12.: Schriftvergleich als Entwurf Seite 3455 (A Instrument Serif, B Cheltenham, C Recife, D Forma DJR, E Franklin, F Chelt.+Franklin).
+  Cheltenham ist NICHT im Adobe-Fonts-Abo (nur Kauf, z. B. MyFonts). Entscheidung Florian: E · Franklin Gothic URW.
+- Theme 1.1.8: Überschriften (--sb-serif) in Franklin Gothic URW über Adobe-Webprojekt eqg1ieu (use.typekit.net), Text bleibt Inter Tight.
+  Zurück zu Instrument Serif: theme_mod sb_adobe_kit = '' setzen. Datenschutzerklärung + Borlabs um Adobe Fonts ergänzen.
