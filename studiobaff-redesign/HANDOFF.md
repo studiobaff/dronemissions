@@ -223,3 +223,5 @@
 - Startseiten-Plugin deaktiviert (17.12.) → neue Home 3356 live, geprüft 1440/390, keine Fehler.
 - Live entdeckt: In Salient ist „Boxed Layout“ aktiv (#boxed 90 % Breite, grauer Rand). Theme 1.1.6 neutralisiert das per CSS
   (randlos, weiß) und lässt die Bereichszeile nicht mehr umbrechen (.sb-info max-width:none). Alternativ in Salient → Layout „Boxed“ ausschalten.
+- 18.12.: Theme 1.1.6 live, geprüft ohne Test-CSS: randlos, weiß, Bereichszeile einzeilig, kein Überlauf (Home, Projekte, Kontakt).
+- Theme 1.1.7: nur screenshot.png (1200×900, Startseite) als Vorschaubild unter Design → Themes.
