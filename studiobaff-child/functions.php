@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SB_VERSION', '1.1.8' );
+define( 'SB_VERSION', '1.1.9' );
 define( 'SB_DIR', get_stylesheet_directory() );
 define( 'SB_URI', get_stylesheet_directory_uri() );
 
@@ -28,7 +28,7 @@ add_action( 'wp_enqueue_scripts', function () {
 	$kit = preg_replace( '/[^a-z0-9]/', '', (string) get_theme_mod( 'sb_adobe_kit', 'eqg1ieu' ) );
 	if ( $kit !== '' ) {
 		wp_enqueue_style( 'sb-adobe', 'https://use.typekit.net/' . $kit . '.css', [], null );
-		wp_add_inline_style( 'sb', ':root{--sb-serif:"franklin-gothic-urw","Inter Tight",system-ui,sans-serif}.sb h1,.sb h2,.sb h3,.sb .sb-serif{letter-spacing:-.02em}' );
+		wp_add_inline_style( 'sb', ':root{--sb-serif:"franklin-gothic-urw","Inter Tight",system-ui,sans-serif}.sb h1,.sb h2,.sb h3,.sb .sb-serif{letter-spacing:-.02em}html body #header-outer :is(#top nav,.sf-menu,.secondary-header-text) a,html body #slide-out-widget-area :is(.menu,.off-canvas-menu-container,.inner) a,html body #header-outer #mobile-menu a{font-family:var(--sb-serif)!important;font-weight:400!important;letter-spacing:0!important}html body .sb :is(h1,h2,h3,.sb-serif){letter-spacing:-.03em!important;word-spacing:-.04em}html body .sb h1{letter-spacing:-.035em!important;word-spacing:-.07em;line-height:.98}' );
 	}
 	$acc = sanitize_hex_color( get_theme_mod( 'sb_accent', '#111111' ) ) ?: '#111111';
 	$rgb = sscanf( strlen( $acc ) === 4 ? preg_replace( '/#(.)(.)(.)/', '#$1$1$2$2$3$3', $acc ) : $acc, '#%02x%02x%02x' );
