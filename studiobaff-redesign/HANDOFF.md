@@ -244,3 +244,4 @@
 - SSH/SFTP (Port 22) ist von der Claude-Umgebung aus weiterhin „connection refused“.
 - 18.12.: Deploy-Plugin live aktiv. Theme 1.2.0 erstmals selbst per ./deploy.sh eingespielt (37 s inkl. Cache leeren), live geprüft.
 - 18.12.: Florian hat Franklin Gothic URW aus dem Adobe-Projekt entfernt → Theme 1.2.1 nutzt "franklin-gothic" (ATF Book 400/Italic), selbst deployt + geprüft.
+- Theme 1.2.2: Überschriften + Menü in "franklin-gothic-condensed" (ATF, Book 400 + Italic), selbst deployt, geprüft 1440/390.
