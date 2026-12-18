@@ -1,5 +1,7 @@
 # Vimeo: Einbetten freischalten
 
+**Erledigt 2026-12-18** über den Vimeo-Connector: alle 18 Videos auf `embed = whitelist` mit den Domains `studiobaff.com` und `www.studiobaff.com`; Sichtbarkeit unverändert. Weitere im Code verlinkte Videos waren schon frei. Im Entwurf-Artifact (claude.ai) bleiben diese Videos gesperrt, das ist gewollt.
+
 Stand 2026-12-18. Diese Videos verwendet die neue Seite, in Vimeo ist dort aber **Einbetten gesperrt** (`privacy.embed = private`). Darum erscheint „Aufgrund seiner eigenen Datenschutzeinstellungen kann dieses Video nicht hier gespielt werden“.
 
 Der API-Zugang dieser Umgebung darf nur lesen (kein `edit`-Recht), daher bitte in Vimeo umstellen:
