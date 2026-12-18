@@ -30,3 +30,5 @@ Mehrere auf einmal: Vimeo-Videoverwaltung → Videos anhaken → „Datenschutz�
 | 736902942 | AST Stockerau Mitte | anybody | https://vimeo.com/manage/videos/736902942/privacy |
 | 836466072 | Ebreichsdorf_FPV_Vertikal_HD | anybody | https://vimeo.com/manage/videos/836466072/privacy |
 | 836466744 | Explore the new Ebreichsdorf trainstation | anybody | https://vimeo.com/manage/videos/836466744/privacy |
+
+**Player 2026-12-18:** Bei allen 48 verwendeten Videos Vimeo-Logo aus sowie Like, Später ansehen, Teilen und Einbetten-Knopf ausgeblendet (Pro-Konto, per Connector). Titel/Name/Bild blendet sb_video_src() per URL aus.
