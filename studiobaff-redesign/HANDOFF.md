@@ -252,3 +252,4 @@
 - Florian: gleiche Schriftfarbe, aber kursiv. Live direkt per REST geändert: Home 3356, im `[sb_statement]` `<span>` → `<em>` (Theme 1.1.9 setzt `.sb em` kursiv, Farbe erbt). Kein Theme-Upload nötig.
 - Backup vorher: `backup-home-3356-vor-kursiv-2026-12-18.json`. Geprüft live: em kursiv, weiß wie der Rest.
 - Quellen nachgezogen: setup.php (Slide Haltung) und Prototyp index.html nutzen `<em>`.
+- EN (nur Prototyp/Entwurf-Artifact, live gibt es keine englische Seite): Wörterbuch-Eintrag ebenfalls mit `<em>` → „the new, the special and the hard to grasp“ kursiv, weiß. Geprüft mit EN-Umschalter.
