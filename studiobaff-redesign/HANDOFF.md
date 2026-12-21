@@ -233,6 +233,20 @@
 - Datenschutz 3043: Abschnitt „Typekit“ → „Adobe Fonts“ (DPF statt Privacy Shield), „Google Fonts“ → „Lokal eingebundene Schriftarten“. Vorher-Stand: backup-datenschutz-3043-vor-2026-12-18.json.
 - 18.12.: Theme 1.1.8 live geprüft: Franklin normal+kursiv lädt (auch vor Cookie-Zustimmung, Borlabs blockt nicht), kein Überlauf, keine JS-Fehler. Menü noch Salient/Source Sans Pro.
 - Theme 1.1.9: Menü (Desktop + Mobil) in Franklin; Überschriften enger (letter-spacing -.03/-.035em, word-spacing -.04/-.07em), Florian: „sehr lose“.
+- Theme 1.2.0: Handy-Menü (Salient Off-Canvas) schwarz #111, weiße Franklin 32–44px, weißes X.
+
+## 18.12.2026 – Deploy ohne ZIP-Hochladen
+- Neues Plugin `studiobaff-deploy` 1.0.0: REST-Route sb-deploy/v1/install (nur Admin, nur Slugs studiobaff-child, studiobaff-startseite, studiobaff-deploy),
+  prüft ZIP-Pfade, installiert per Theme_/Plugin_Upgrader mit overwrite, aktiviert optional, leert WP-Optimize-Cache. Auch /status und /flush.
+- `./deploy.sh theme` bzw. `./deploy.sh plugin studiobaff-startseite` im Repo-Root.
+- Lokal getestet (Theme 0.9.9 → 1.2.0, Plugin, Ablehnung fremder Slugs, 401 ohne Anmeldung).
+  ACHTUNG lokaler Test: Plugins/Themes in der Test-WP sind Symlinks ins Repo – Upgrader löscht durch den Link! Nur mit Kopien testen.
+- SSH/SFTP (Port 22) ist von der Claude-Umgebung aus weiterhin „connection refused“.
+- 18.12.: Deploy-Plugin live aktiv. Theme 1.2.0 erstmals selbst per ./deploy.sh eingespielt (37 s inkl. Cache leeren), live geprüft.
+- 18.12.: Florian hat Franklin Gothic URW aus dem Adobe-Projekt entfernt → Theme 1.2.1 nutzt "franklin-gothic" (ATF Book 400/Italic), selbst deployt + geprüft.
+- Theme 1.2.2: Überschriften + Menü in "franklin-gothic-condensed" (ATF, Book 400 + Italic), selbst deployt, geprüft 1440/390.
+- Theme 1.2.3: kursive Wörter in Überschriften (em/i in h1–h3, z. B. „sichtbar.“) in Demi 600, Rest Book 400 – Florian: Variante B.
+- Theme 1.2.4–1.2.6: Betonung (em) auch im Statement/Zitat (.sb-state p, .sb-cl p) in Demi 600; dort Buchstaben enger (-.03em), Wortabstand normal.
 
 ## 2026-12-18 – Statement „Neues, Spezielles und schwer Fassbares“ kursiv statt grau (live)
 - Florian: gleiche Schriftfarbe, aber kursiv. Live direkt per REST geändert: Home 3356, im `[sb_statement]` `<span>` → `<em>` (Theme 1.1.9 setzt `.sb em` kursiv, Farbe erbt). Kein Theme-Upload nötig.
