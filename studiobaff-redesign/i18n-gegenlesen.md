@@ -9,7 +9,7 @@ Grundsätzlich: aus dem Deutschen übersetzt, Eigennamen belassen, Datenschutz/A
 | CS | /cs/ | vy | Impressum = „Tiráž“ (Alternative „Údaje o provozovateli“), UID = „DIČ“; Vorplatz „předprostor“; Anschlussstelle „dálniční sjezd“; Wiental „údolí Vídeňky“ |
 | SK | /sk/ | vy | „Impressum“ belassen, UID „IČ DPH“; Anschlussstelle „diaľničná križovatka“ (od. „zjazd“); Querschläge „priečne prepojenia“; Tübbinge „tubingy“ |
 | HU | /hu/ | formell | Tübbinge „tübbinggyűrűk“; offene Wanne „nyitott teknőszakasz“; Zeitraffer „timelapse“; Neusiedler See „Fertő tó“; P+R |
-| IT | /it/ | voi | Terenten als „Terento (Alto Adige)“ – deutscher Name gewünscht?; „Note legali“, „Partita IVA“; Tunnel: conci, congelamento del terreno |
+| IT | /it/ | voi | Terenten (Florian 28.12.: deutscher Ortsname); „Note legali“, „Partita IVA“; Tunnel: conci, congelamento del terreno |
 | FR | /fr/ | vous | UVP „études d’impact environnemental“, Bürgerbeteiligung „concertation publique“; Tunnel: tranchée couverte, tunnelier, voussoirs, rameaux; Leistung „Prestation“ |
 | NL | /nl/ | je/jouw (u möglich) | Kunde „opdrachtgever“, Impressum „Colofon“; UVP „MER-procedures“; PPP „PPS“; „Neusiedler Meer“ |
 | ES | /es/ | usted | Film durchgehend „vídeo“; Park-and-Ride „aparcamiento disuasorio“; offene Wanne „trinchera abierta“; PPP belassen (APP/CPP?) |
