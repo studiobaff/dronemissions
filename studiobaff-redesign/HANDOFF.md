@@ -254,7 +254,26 @@
 - Quellen nachgezogen: setup.php (Slide Haltung) und Prototyp index.html nutzen `<em>`.
 - EN (nur Prototyp/Entwurf-Artifact, live gibt es keine englische Seite): Wörterbuch-Eintrag ebenfalls mit `<em>` → „the new, the special and the hard to grasp“ kursiv, weiß. Geprüft mit EN-Umschalter.
 
-## 2026-12-28 – Englische Seite mit Polylang (in Arbeit, Branch claude/beautiful-euler-nfjrq2)
-- Auftrag Florian: „Englische Seite live mit Polylang anlegen“. ANDERE SITZUNG: bitte bis zum Abschluss-Eintrag hier keine Seiten 3356/3397–3401 und kein Hauptmenü 151 ändern.
-- Plan: Polylang (wordpress.org) per REST installieren → Sprachen DE (Standard, ohne /de/) + EN (/en/) → bestehende Inhalte DE zuweisen → EN-Seiten (Home, Services, Projects, Profile, Contact, Clients, Imprint) + EN-Projekte + EN-Kategorien anlegen und verknüpfen → EN-Menü + Sprachumschalter → Theme-Links sprachabhängig.
-- Einrichtung per Theme-Route (admin) `sb/v1/polylang` mit `tools/polylang.php`, Probelauf/`schreiben` wie setup.php.
+## 2026-12-28 – Mehrsprachig mit Polylang: Englisch live (Theme 1.3.0)
+- Polylang 3.9.3 per REST installiert. Polylang hatte beim Aktivieren selbst en_US als Standard angelegt (Deutsch unter /de/) –
+  repariert: **Deutsch (de_AT) = Standard ohne Präfix**, Englisch en_GB unter **/en/**. `/de/` leitet auf `/` um.
+- Live: /en/ (Home), /en/services/, /en/projects/, /en/profile/, /en/contact-us/, /en/clients/, /en/imprint/ + alle 36 Projekte
+  (/en/portfolio/<englischer-slug>/), 10 englische Projektbereiche, Menü „Main menu – EN 2026“ (ID 266), Sprachumschalter (Dropdown „DE/EN“)
+  in beiden Hauptmenüs, englische Fußzeile (Datenschutz + AGB verlinken bewusst auf die deutschen Fassungen – Rechtstexte nicht maschinell übersetzt).
+- Mechanik:
+  - `studiobaff-child/lang/<sprache>.json` = alle Texte einer Sprache (UI-Strings, Bildunterschriften/Credits, Seiten-Inhalte als Shortcodes,
+    Projekt-Titel/Leistung/Beschreibung/Claim/Kunde, Bereiche, Menü, Fußzeile). Links: `{page:3397}`, Kundenliste: `{clients:3401}` (aus der DE-Seite).
+  - `tools/polylang.php` gleicht ab, Aufruf `POST /wp-json/sb/v1/polylang` (Probelauf) bzw. `?schreiben=1` (`&sprache=xx` optional). Wiederholbar.
+  - `inc/polylang.php`: Portfolio + project-type übersetzbar, Sync nur sprachneutraler Felder (Jahr, Galerie, Video, Link, Featured, Bild …),
+    Fußzeile je Sprache, REST-Route. `sb_t()`/`sb_tx()` in helpers.php lesen lang/xx.json.
+  - Polylang-Optionen: hide_default, force_lang=1 (Verzeichnis), redirect_lang=true (sonst /en/home-en/), browser=false, media_support=false.
+- WICHTIG für Änderungen: Deutsche Seiten/Projekte ändern sich NICHT automatisch in den anderen Sprachen (außer Galerie/Jahr/Video usw.).
+  Texte in lang/xx.json nachziehen und Abgleich laufen lassen. Neue DE-Projekte (setup.php-Import) bekommen beim nächsten Abgleich Sprache de
+  + Übersetzung (ohne Eintrag in der JSON mit deutschem Text).
+- Backup vorher: `studiobaff-redesign/backup-vor-polylang-2026-12-28/` (Seiten, Projekte, Menü, Bereiche).
+- Panne beim ersten Lauf (Abbruch am Ende → zweiter Lauf legte Dubletten an): erste Garnitur (Seiten 3468–3474, Projekte 3482–3517) gelöscht,
+  verknüpfte Garnitur (Seiten 3524–3530, Projekte 3538–3571) auf saubere Slugs umbenannt. Fehler werden jetzt im REST-Ergebnis gemeldet.
+- **Nächster Schritt (Florian, 28.12.):** weitere Sprachen für Kunden in Europa/Norwegen/Japan – insgesamt 12:
+  de, en + cs, hu, it, sk, fr, ja, no (Norwegisch Bokmål nb_NO, Pfad /no/), nl, es, pt. Pro Sprache eine lang/xx.json nach Muster en.json,
+  dann `?schreiben=1&sprache=xx`. Übersetzungen vor dem Livegang von Muttersprachlern gegenlesen lassen. Japanisch: Franklin Gothic hat keine
+  japanischen Zeichen → Systemschrift als Fallback prüfen.

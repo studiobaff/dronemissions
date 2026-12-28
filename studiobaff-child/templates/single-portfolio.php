@@ -33,7 +33,7 @@ while ( have_posts() ) :
 	$stats = array_filter( $stats, fn( $v ) => $v !== '' );
 	?>
 	<main class="sb sb-project">
-		<nav class="sb-pbar" aria-label="Projektnavigation"><div class="sb-w">
+		<nav class="sb-pbar" aria-label="<?php echo esc_attr( sb_t( 'Projektnavigation' ) ); ?>"><div class="sb-w">
 			<a href="<?php echo esc_url( $index ); ?>" data-go="index"><?php echo esc_html( sb_t( '← Verzeichnis' ) ); ?></a>
 			<?php if ( $i !== false ) : ?><span class="sb-n"><?php echo (int) $i + 1; ?> / <?php echo (int) $n; ?></span><?php endif; ?>
 			<?php if ( $prv ) : ?><a href="<?php echo esc_url( get_permalink( $prv ) ); ?>" data-go="prev" rel="prev" aria-label="<?php echo esc_attr( sb_t( 'Vorheriges Projekt' ) ); ?>">←<span class="sb-t2">&nbsp;<?php echo esc_html( sb_t( 'Vorheriges' ) ); ?></span></a><?php endif; ?>

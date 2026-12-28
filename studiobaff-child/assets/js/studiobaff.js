@@ -41,7 +41,7 @@
 		document.documentElement.classList.add('sb-snap');
 		const nav = document.createElement('nav');
 		nav.className = 'sb-dots';
-		nav.setAttribute('aria-label', document.documentElement.lang.startsWith('en') ? 'Chapters' : 'Kapitel');
+		nav.setAttribute('aria-label', (window.sbI18n && window.sbI18n.chapters) || 'Kapitel');
 		nav.innerHTML = sl.map((x, i) => `<a href="#" data-i="${i}" aria-label="${x.dataset.ch.replace(/"/g, '&quot;')}"><span></span><i></i></a>`).join('');
 		nav.querySelectorAll('span').forEach((s, i) => { s.textContent = sl[i].dataset.ch; });
 		document.body.append(nav);

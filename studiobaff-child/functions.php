@@ -11,13 +11,14 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SB_VERSION', '1.2.6' );
+define( 'SB_VERSION', '1.3.0' );
 define( 'SB_DIR', get_stylesheet_directory() );
 define( 'SB_URI', get_stylesheet_directory_uri() );
 
 require SB_DIR . '/inc/helpers.php';
 require SB_DIR . '/inc/fields.php';
 require SB_DIR . '/inc/shortcodes.php';
+require SB_DIR . '/inc/polylang.php';
 
 /* Styles und Scripts: Salient bleibt geladen, unser CSS kommt danach. */
 add_action( 'wp_enqueue_scripts', function () {
@@ -39,6 +40,7 @@ add_action( 'wp_enqueue_scripts', function () {
 	$hl  = $sat < 40 ? 'var(--sb-mute)' : $acc; // Schwarz/Grau/Sand: Hover in Grau, Buntfarbe: Hover in der Farbe
 	wp_add_inline_style( 'sb', ":root{--sb-acc:$acc;--sb-acc-ink:$ink;--sb-hl:$hl}" );
 	wp_enqueue_script( 'sb', SB_URI . '/assets/js/studiobaff.js', [], SB_VERSION, [ 'in_footer' => true, 'strategy' => 'defer' ] );
+	wp_add_inline_script( 'sb', 'window.sbI18n=' . wp_json_encode( [ 'chapters' => sb_t( 'Kapitel' ) ] ) . ';', 'before' );
 }, 100 );
 
 /* Schriften früh laden (selbst gehostet, keine Google-Verbindung). */
