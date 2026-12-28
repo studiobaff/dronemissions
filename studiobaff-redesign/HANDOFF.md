@@ -143,3 +143,12 @@
   Bilder in `studiobaff-startseite/assets/galerie/` (max. 1440 px), Liste `$gal` im Plugin. Eigenständig, braucht das Child-Theme nicht.
 - Erster Bildschirm bleibt Headline + Reel (main min-height 100svh − Header), Galerie folgt beim Scrollen, danach Fußzeile.
 - Getestet (PHP-Stubs + Playwright 1440/390): Video läuft, Blättern per Klick/Taste, keine 404/JS-Fehler, kein Querscrollen. ZIP neu.
+
+## 28.12.2026 – Reel v2 in Vorbereitung (offen)
+- Wünsche Florian: APG andere Einstellungen; Wunderlgasse mehr Details (2–3 Einstellungen); „Park&Ride der Zukunft“ dazu.
+- „Park&Ride der Zukunft“ = 3D-Film im Vimeo-Ordner „stockerau“: 748758884 (Sept. 2022), 768173030 „²“ (Nov. 2022, 6:55),
+  860969942 „P&R Stockerau_2023.1“ (47 s). Gehört zu `anschlussstelle-stockerau-mitte`. Untertitel unten links → nur Stellen ohne Text (z. B. 2:40, 4:30, 6:35 in 768173030).
+- Wunderlgasse: Homepage-Fassung 1251745891 hat „WUNDERDORF“-Logo im Bild (Nacht nur dort) → nicht nehmen ohne logofreie Quelle.
+- Auswahl-Artifact „Showreel – Einstellungen wählen“: https://claude.ai/artifact/MxQy4ajxF6mrHd8GRufRjE (Kürzel P0–P3, A0–A3, W0–W5).
+- Problem 28.12.: api.vimeo.com antwortet 401, obwohl das Network secret in der Umgebung steht → Token neu speichern lassen.
+  Standbilder gehen über den Vimeo-Connector (get_video_frame), Video-Downloads dafür aber nicht.
