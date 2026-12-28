@@ -173,3 +173,5 @@
   Installation durch Florian (vorher Backup; Cache leeren – Dateien tragen ?v=1.3.1).
 - Offen: Musikfassung (lizenzierter Track von Florian), Bildschirmaufnahmen Art-O-Mat/Splat, Kranmaterial von G: (lokale Sitzung, `reel/lokal/`),
   im Chat gezeigten Vimeo-Token widerrufen.
+- **Reel v3.1** (28.12.): neu Einstellung 7 „Kranaufbau“ (Footage Collection 1246854151 @86,4 s, 2,4 s, Eisele-Kran + Ballast-Lkw von oben, ohne Text).
+  22 Einstellungen, 39,4 s, 8,3 / 7,0 MB in `reel/v2/`, Vorschau „Reel v3.1“. **Plugin 1.3.1 hat noch v3** – nach Abnahme kopieren, 1.3.2, ZIP neu.
