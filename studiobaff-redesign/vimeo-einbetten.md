@@ -36,3 +36,5 @@ Mehrere auf einmal: Vimeo-Videoverwaltung → Videos anhaken → „Datenschutz�
 **Player 2026-12-18 (2):** Bei allen 48 zusätzlich Ende-Bildschirm aus (`end_screen: empty`) und Farben schwarz/weiß (Leiste 000000, Fortschritt/Bedienelemente ffffff). Neue Uploads erben das nicht: Vimeo-Konto-Defaults per API decken nur Datenschutz/Domains ab, nicht das Player-Aussehen. Einfachster Weg: in Vimeo (Web) eine Einbettungs-Vorlage „studiobaff Web“ mit diesen Werten anlegen und als Standard setzen.
 
 **Konto-Standard 2026-12-18:** Neue Uploads: Einbetten = bestimmte Domains (studiobaff.com, www.studiobaff.com). Für Kunden-Einbettungen einzelne Videos freigeben.
+
+**Nachgeprüft 2026-12-28:** Alle 18 Videos per API: `privacy.embed = whitelist`, `privacy.view` wie in der Tabelle. Vimeo führt in der Domainliste nur `studiobaff.com` (der Eintrag `www.studiobaff.com` wird angenommen, aber nicht separat gelistet). Player-Test je Video: Referer `https://www.studiobaff.com/` und `https://studiobaff.com/` spielt, fremde Domain gesperrt. Bei den drei nicht gelisteten Videos spielt der Player mit und ohne `?h=`-Parameter.
