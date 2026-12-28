@@ -561,6 +561,8 @@ Stand 17.12.2026, lokale Sitzung auf SAPO, nur gelesen. **Vorschlag von Claude n
 Bild-Link = `https://photoservice.studiobaff.com` + Galeriepfad + `/i-<Key>` (z. B. `https://photoservice.studiobaff.com/Architecture/Infrastructure/PR-Stockeau-/P-R-Stockerau-Still-Frames/i-sXhPM7r`). „…/“ = gleicher Elternordner wie der Galeriepfad davor.
 Keine SmugMug-Bilder für: oebb-flughafenspange, gueterzentrum-wien-sued, mmg-mafraq-ghweifat-motorway, oesgi-feier-hofburg (nur Gruppenfotos), freie-zeitraffer → Bilder lokal bzw. aus den Filmen.
 
+Kontaktbögen: `auswahl/smugmug/<slug>.jpg` (400-px-Vorschauen, Rahmen = Titelbild). For Forest fehlt: SmugMug gibt diese Galerie ohne Anmeldung nicht heraus.
+
 | Projekt (slug) | Galerie (Pfad) | Titelbild | weitere | Notiz |
 |---|---|---|---|---|
 | `anschlussstelle-stockerau-mitte` | /Architecture/Infrastructure/PR-Stockeau-/P-R-Stockerau-Still-Frames | sXhPM7r (Still, Überkopf-Wegweiser) | vp96Hkv (Still Einfahrt) · /Architecture/Infrastructure/PR-Stockeau-/PR-Stockeau-Mitte: bTBJbw5 (Parkdeck), kxcQPmM (Parkplatz), dKQvzkw (Gleise), 8MW3RgJ (Bahnsteig) | Stills = Wegeleit-Visualisierung, Rest = Lokalaugenschein 2022 |
