@@ -1,0 +1,311 @@
+{
+ "locale": "sk_SK",
+ "name": "Slovenčina",
+ "flag": "sk",
+ "order": 5,
+ "short": "SK",
+ "strings": {
+  "Projekte": "projektov",
+  "Projektverzeichnis": "Prehľad projektov",
+  "Alle": "Všetko",
+  "Jahr": "Rok",
+  "Kunde": "Klient",
+  "Leistung": "Služba",
+  "Bereich": "Oblasť",
+  "Bilder": "Obrázky",
+  "← Verzeichnis": "← Prehľad",
+  "Vorheriges": "Predchádzajúci",
+  "Nächstes": "Ďalší",
+  "Nächstes Projekt": "Ďalší projekt",
+  "Live ansehen ↗": "Zobraziť online ↗",
+  "Interaktiv ansehen": "Interaktívne zobrazenie",
+  "Alle Projekte →": "Všetky projekty →",
+  "Alle Kunden →": "Všetci klienti →",
+  "Kunden": "klientov",
+  "Projekte filtern": "Filtrovať projekty",
+  "Vorheriges Projekt": "Predchádzajúci projekt",
+  "Nächstes Projekt (Taste)": "Ďalší projekt",
+  "Adresse": "Adresa",
+  "Telefon": "Telefón",
+  "Kapitel": "Kapitoly",
+  "Bereiche": "oblastí",
+  "Projektnavigation": "Navigácia v projektoch",
+  "Auswahl": "Výber",
+  "Film": "Film",
+  "Neuer Bahnsteig mit Holzdach": "Nové nástupište s dreveným zastrešením",
+  "Verkaufsraum als 360°-Panorama": "Predajný priestor ako 360° panoráma",
+  "Neues Stationsgebäude": "Nová staničná budova",
+  "Verlängerte Brücke mit zusätzlichem Gleis": "Predĺžený most s ďalšou koľajou",
+  "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft": "Železničná stanica, autobusová stanica a parkovisko P+R z výšky",
+  "Neue Brücke, in die Fotografie des Bestands montiert": "Nový most zakomponovaný do fotografie súčasného stavu",
+  "Radboxen am Zugang": "Boxy na bicykle pri vstupe",
+  "Bahnhofsgebäude mit Bahnsteigdach": "Staničná budova so zastrešením nástupišťa",
+  "Vorplatz und Zugang": "Predpriestor a vstup",
+  "Bahnsteigdach und Vorplatz": "Zastrešenie nástupišťa a predpriestor",
+  "Webshop auf Desktop und Smartphone": "E-shop na počítači a smartfóne",
+  "Standbild aus dem Projektfilm": "Záber z projektového filmu",
+  "Bahnhof Hennersdorf bei Nacht": "Stanica Hennersdorf v noci",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof Achau Studie Optimierung Bahnhöfe 2013 Variante Vorplatz abgesenkt": "Zdvojkoľajnenie Pottendorfskej trate – stanica Achau, štúdia optimalizácie staníc 2013, variant so zníženým predpriestorom",
+  "Planungsvisualisierung": "Vizualizácia návrhu",
+  "Planungsvisualisierung 2018": "Vizualizácia návrhu 2018",
+  "Vorplatz": "Predpriestor",
+  "Bahnsteig": "Nástupište",
+  "ST6N und ST6N junior": "ST6N a ST6N junior",
+  "Motiv der Plakatserie": "Motív z plagátovej série",
+  "3D-Visualisierung: studiobaff": "3D vizualizácia: studiobaff",
+  "360°: studiobaff": "360°: studiobaff",
+  "Drohne: studiobaff": "Dron: studiobaff",
+  "Fotomontage: studiobaff": "Fotomontáž: studiobaff",
+  "Fotografie: studiobaff": "Fotografia: studiobaff",
+  "Webdesign & Umsetzung: studiobaff": "Webdizajn a realizácia: studiobaff",
+  "Film: studiobaff": "Film: studiobaff",
+  "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Vizualizácia produktu: studiobaff · Výrobca: Hussl",
+  "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Agentúra: Jung von Matt",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Zdvojkoľajnenie Pottendorfskej trate – stanica Achau, štúdia optimalizácie staníc 2013, variant so zníženým predpriestorom"
+ },
+ "footer": "studiobaff.com OG | <a href=\"{imprint}\">Impressum</a> | <a href=\"{privacy}\">Ochrana osobných údajov (v nemčine)</a> | <a href=\"{contact}\">Kontakt</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Obchodné podmienky (v nemčine)</a>",
+ "menu": {
+  "name": "Main menu – SK 2026",
+  "items": [
+   [
+    "Služby",
+    3397
+   ],
+   [
+    "Projekty",
+    3398
+   ],
+   [
+    "Profil",
+    3399
+   ],
+   [
+    "Kontakt",
+    3400
+   ]
+  ]
+ },
+ "terms": {
+  "spatial": "360° & spatial",
+  "3d": "3D & animácia",
+  "architektur": "Architektúra",
+  "event": "Eventy & livestream",
+  "photo": "Fotografia & dron",
+  "design": "Grafický dizajn",
+  "health": "Zdravotníctvo",
+  "infrastruktur": "Infraštruktúra",
+  "pr": "Public relations",
+  "web": "Web & aplikácie"
+ },
+ "pages": {
+  "3356": {
+   "title": "Úvod",
+   "slug": "home-sk",
+   "content": "[sb_slide name=\"Úvod\"][sb_hero bild=\"3156\" lead=\"Fotografia, 3D, film, spatial capture a digitálne aplikácie – pre projekty, ktoré treba vysvetliť.\" info=\"Infraštruktúra · Architektúra · Kultúra · Dizajn · Web<br>Viac ako 25 rokov, Viedeň\"]Zložité veci robíme <em>viditeľnými.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Prístup\" ton=\"schwarz\"][sb_statement]Tvoríme obrazy pre <em>nové, nezvyčajné a ťažko uchopiteľné</em> – a robíme ich zrozumiteľnými.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Služby\"][sb_teaser titel=\"Čo robíme\" link=\"{page:3397}\" rechts=\"Všetky služby →\"]\nInfraštruktúra & verejný priestor\nFotografia, video & dron\nSpatial capture & 360°\n3D vizualizácia & animácia\nWebové aplikácie, weby & e-shopy\nGrafika & typografia\nKomunikácia & koncept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Práce\" ton=\"grau\"][sb_featured titel=\"Vybrané práce\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Kontakt\" ton=\"akzent\"][sb_contact titel=\"Chcete svoj projekt <em>zviditeľniť</em>?\" button=\"Kontaktujte nás →\" link=\"{page:3400}\" ton=\"akzent\"]Pomáhame zložité projekty vysvetliť, zdokumentovať, vizualizovať a sprístupniť digitálne.[/sb_contact][/sb_slide]"
+  },
+  "3397": {
+   "title": "Služby",
+   "slug": "sluzby-sk",
+   "content": "[sb_pagetitle intro=\"Sedem oblastí, jeden cieľ: urobiť projekty zrozumiteľnými – od prvého renderingu po letecký záber zo slávnostného otvorenia.\"]Služby[/sb_pagetitle]\n\n[sb_services titel=\"\"]\nInfraštruktúra & verejný priestor | Stanice, trasy, mosty, cesty, vedenia. Vizuálne sprevádzame procesy EIA (posudzovanie vplyvov na životné prostredie), navrhujeme výstavy projektov a participáciu verejnosti. | 3302\nFotografia, video & dron | Architektúra, stavby, produkty, letecké zábery, eventy a livestreamy. | 3298\nSpatial capture & 360° | Panorámy aj zo vzduchu, fotogrametria, Gaussian splaty, porovnania pred a po. | 3334\n3D vizualizácia & animácia | Renderingy a filmy pre projekty skôr, než sú postavené. | 3348\nWebové aplikácie, weby & e-shopy | Múzejné aplikácie, AI aplikácie, e-shopy – vyvíjame a spravujeme. | 3224\nGrafika & typografia | Plagáty, logá, vizuálne identity. Odtiaľ pochádzame. | 756\nKomunikácia & koncept | Štruktúrovanie obsahu, hľadanie príbehov, zrozumiteľné podanie zložitých tém. | 3097\n[/sb_services]"
+  },
+  "3398": {
+   "title": "Projekty",
+   "slug": "projekty-sk",
+   "content": "[sb_pagetitle]Projekty[/sb_pagetitle]\n\n[sb_index titel=\"Prehľad projektov\"]\n\n[sb_clients titel=\"Pre\" link=\"{page:3401}\"]{clients:3398}[/sb_clients]"
+  },
+  "3399": {
+   "title": "Profil",
+   "slug": "profil-sk",
+   "content": "[sb_pagetitle]Profil[/sb_pagetitle]\n\n[sb_profile titel=\"\" zahl=\"25+\" label=\"rokov skúseností s projektmi\"]\nstudiobaff je malé štúdio vo Viedni. Vychádzame z grafiky, typografie a architektonickej vizualizácie – dnes sprevádzame predovšetkým infraštruktúrne projekty, od prvého renderingu po letecký záber zo slávnostného otvorenia.\n\nK tomu fotografia, 360° priestory a digitálne aplikácie, naposledy AI aplikácia pre múzeum. Jeden tím, jedna kontaktná osoba, od konceptu po realizáciu.\n[/sb_profile]"
+  },
+  "3400": {
+   "title": "Kontakt",
+   "slug": "kontakt-sk",
+   "content": "[sb_contact titel=\"Chcete svoj projekt <em>zviditeľniť</em>?\" button=\"\" ton=\"akzent\" adresse=\"ja\" anschrift=\"studiobaff.com OG<br>Gentzgasse 6/17<br>1180 Viedeň, Rakúsko\" telefon=\"+43 699 1760 0606\"]Pomáhame zložité projekty vysvetliť, zdokumentovať, vizualizovať a sprístupniť digitálne.[/sb_contact]"
+  },
+  "3401": {
+   "title": "Klienti",
+   "slug": "klienti-sk",
+   "content": "[sb_clients titel=\"Klienti\" alle=\"1\"]{clients:3401}[/sb_clients]\n\n[sb_contact titel=\"Chcete svoj projekt <em>zviditeľniť</em>?\" button=\"Kontaktujte nás →\" link=\"{page:3400}\"]Pomáhame zložité projekty vysvetliť, zdokumentovať, vizualizovať a sprístupniť digitálne.[/sb_contact]"
+  },
+  "3182": {
+   "title": "Impressum",
+   "slug": "impressum-sk",
+   "content": "Impressum:\n\n<strong>studiobaff.com OG</strong>\nGentzgasse 6/17\n1180 Viedeň\nRakúsko\n\nIČ DPH: ATU71710446\nObchodný register: FN461930i\n\n<b>Telefón</b>: <a href=\"tel:+4369917600606\">+43 699 1760 0606</a>\n<b>Fax</b>: +43 (1)952 1930 9\n\n<b>E-mail</b>: <a href=\"mailto:office@studiobaff.com\">office@studiobaff.com</a>"
+  }
+ },
+ "projects": {
+  "freie-zeitraffer": {
+   "t": "Časozber – Terenten, Neziderské jazero, Peking",
+   "l": "Časozber, film",
+   "x": "Voľná tvorba, pomenovaná podľa miesta: východ slnka v Terentene (Južné Tirolsko), Neziderské jazero, tai-či v pekinskom parku.",
+   "k": "Voľná tvorba"
+  },
+  "athesia-ic-10-award": {
+   "t": "Athesia Digital Innovation Camp",
+   "l": "Eventový film",
+   "x": "Úvodný workshop pre Athesiu o vstupe do digitálneho sveta: pozvané tímy rozvíjali svoje vízie. Film z finále s pitch prezentáciami a odovzdávaním cien – jedenásť filmov od intra po slávnostné vyhlásenie."
+  },
+  "forforest-zeitraffer": {
+   "t": "For Forest – časozber deň/noc",
+   "l": "Časozber"
+  },
+  "oesgi-feier-hofburg": {
+   "t": "Výročie ÖSGI, Hofburg",
+   "l": "Eventový film, viackamerový záznam",
+   "x": "„Every winter turns into spring“ – oslava výročia 25. júna 2011 vo viedenskom Hofburgu, záznam celého programu."
+  },
+  "mmg-mafraq-ghweifat-motorway": {
+   "t": "MMG Mafraq–Ghweifat Motorway – ponuka PPP",
+   "l": "3D animácia",
+   "x": "3D animácia pre ponuku PPP spoločnosti STRABAG na diaľnicu Mafraq–Ghweifat (Abú Zabí), koncový klient MMG."
+  },
+  "bio-wipptal": {
+   "t": "Bylinkové záhrady Bio Wipptal",
+   "l": "Časozber"
+  },
+  "gueterzentrum-wien-sued": {
+   "t": "Nákladné centrum Viedeň-juh – 1. etapa",
+   "l": "Interaktívna prehliadka, 3D",
+   "x": "Interaktívna prehliadka 1. etapy Nákladného centra Viedeň-juh – tu vo videoverzii (v angličtine, stav marec 2015)."
+  },
+  "anschlussstelle-stockerau-mitte": {
+   "t": "Diaľničná križovatka Stockerau Mitte a parkovisko P+R",
+   "l": "Obhliadka na mieste, zábery dronom",
+   "x": "Obhliadka na mieste pri diaľničnej križovatke Stockerau Mitte: letecké zábery ako podklad pre projekt „Park-and-Ride budúcnosti“.",
+   "k": "ASFINAG a ÖBB Infra"
+  },
+  "apg-zentralraum-ooe": {
+   "t": "APG – centrálny región Horného Rakúska",
+   "l": "Koncept, film, strih, animovaná mapa, časozber, dron",
+   "x": "Projektový film o elektrickom vedení v centrálnom regióne Horného Rakúska."
+  },
+  "asfinag-s1-tunnel-donau-lobau": {
+   "t": "Tunel S1 Dunaj–Lobau",
+   "l": "3D animácia, vysvetľujúci film, animácia mapy",
+   "x": "Poloha a výstavba tunela: úseky budované v otvorenej stavebnej jame, razenie štítom s 15 m raziacim strojom, prstence z tubingov, priečne prepojenia razené s pomocou zmrazovania zeminy. K tomu v roku 2021 animácia mapy priečnych prepojení (národný park) a video o zariadení staveniska."
+  },
+  "bahnhof-lustenau": {
+   "t": "Nová stanica Lustenau",
+   "l": "3D animácia",
+   "x": "Projektový film k novej stanici, aktualizovaný na stav projektu z júla 2016."
+  },
+  "bahnhof-lienz": {
+   "t": "Nová stanica Lienz",
+   "l": "3D animácia, film",
+   "x": "Prezentácia návrhu na informačné stretnutie s verejnosťou 6. mája 2019 v Lienzi."
+  },
+  "haltestelle-lauterach-luft": {
+   "t": "Zastávka Lauterach – letecké zábery",
+   "l": "Dron, fotografia",
+   "x": "Dokončená zastávka Lauterach z výšky, 2023."
+  },
+  "haltestelle-lauterach": {
+   "t": "Zastávka Lauterach",
+   "l": "3D animácia, fotografia",
+   "x": "Moderná, ústretová k cestujúcim a bezbariérová: zastávka Lauterach dostala v rámci koncepcie Rýnskeho údolia novú podobu; prestavba bola dokončená v roku 2015. Po dokončení fotograficky zdokumentovaná: 3D návrh a postavená realita v porovnaní."
+  },
+  "oebb-flughafenspange": {
+   "t": "ÖBB – železničné prepojenie na letisko",
+   "l": "3D animácia",
+   "x": "Štyri scény plánovaného prepojenia na letisko: otvorená vaňa, tunel a stanica Enzersdorf an der Fischa."
+  },
+  "ebenfurth-gaussian-splat": {
+   "t": "Most Ebenfurth – Gaussian splat",
+   "l": "Gaussian splat, dron",
+   "x": "3D model z leteckých záberov, ktorým sa dá prechádzať priamo v prehliadači.",
+   "c": "3D model z leteckých záberov, ktorým sa dá prechádzať."
+  },
+  "art-o-mat-plus": {
+   "t": "Art-O-Mat Plus",
+   "l": "AI webová aplikácia",
+   "x": "Návštevníci si pomocou AI zostavia z archívu múzea vlastný kozmos umenia.",
+   "c": "Jedno múzeum, jeden archív a tvoj pohľad."
+  },
+  "weltapotheke-360": {
+   "t": "Weltapotheke 360°",
+   "l": "360° panoráma",
+   "x": "Virtuálna prehliadka predajného priestoru."
+  },
+  "bahnhof-kirchberg": {
+   "t": "ÖBB Kirchberg in Tirol",
+   "l": "3D vizualizácia",
+   "x": "Bezbariérová prestavba s novým podchodom pre cestujúcich a výťahmi."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet": {
+   "t": "Stanica Ebreichsdorf 2023",
+   "l": "Vizualizácia, dron, dokumentácia stavby",
+   "x": "Nová trasa Pottendorfskej trate: od vizualizácií návrhu z roku 2018 po fotografickú dokumentáciu otvorenia v roku 2023, na zemi aj zo vzduchu."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet-2": {
+   "t": "ÖBB stanica Hard-Fussach",
+   "l": "3D vizualizácia",
+   "x": "Modernizácia na bezbariérový prestupný uzol vo Vorarlbergu."
+  },
+  "apoauhof": {
+   "t": "Apotheke im Auhofcenter",
+   "l": "Web, e-shop, správa",
+   "x": "E-shop, mailing, zákaznícke databázy, sociálne siete – priebežná správa."
+  },
+  "weltapotheke": {
+   "t": "Weltapotheke",
+   "l": "Web, e-shop, správa"
+  },
+  "bahnhof-wampersdorf": {
+   "t": "Stanica Wampersdorf",
+   "l": "3D modelovanie, rendering"
+  },
+  "oswaldschleife": {
+   "t": "ÖBB most Wittmayerbrücke, Oswaldschleife",
+   "l": "3D, fotografia",
+   "x": "Predĺženie mosta pre ďalšiu koľaj, nové obloženie, čiastočne zelená strecha."
+  },
+  "oebb-bahnhof-hall": {
+   "t": "ÖBB stanica Hall in Tirol"
+  },
+  "bahnhof-hennersdorf-movie": {
+   "t": "Stanica Hennersdorf – film",
+   "l": "Film"
+  },
+  "bahnhof-hennersdorf-finished": {
+   "t": "Stanica Hennersdorf – dokončená",
+   "l": "3D, fotografia, film",
+   "x": "Modernizácia Pottendorfskej trate: renderingy vo fáze projektovania, film a fotografia po dokončení."
+  },
+  "oebb-wientalquerung": {
+   "t": "ÖBB Infra – premostenie údolia Viedenky na Verbindungsbahn",
+   "l": "3D, fotografia",
+   "x": "Nový, približne 300 metrov dlhý most linky S80 cez údolie Viedenky – vizualizácia zakomponovaná do reálnej fotografie."
+  },
+  "bahnhof-muenchendorf": {
+   "t": "Stanica Münchendorf",
+   "l": "3D vizualizácia"
+  },
+  "bahnhof-ebreichsdorf": {
+   "t": "Stanica Ebreichsdorf (vo fáze plánovania)",
+   "l": "3D vizualizácia"
+  },
+  "bahnhof-hennersdorf": {
+   "t": "Stanica Hennersdorf",
+   "l": "3D vizualizácia"
+  },
+  "schauspielhaus-plakatserie": {
+   "t": "Plagátová séria Schauspielhaus",
+   "l": "3D, fotografia, plagát"
+  },
+  "bahnhof-achau": {
+   "t": "Stanica Achau",
+   "l": "3D vizualizácia"
+  },
+  "hussl-st6n": {
+   "t": "Hussl ST6N + ST6N Junior",
+   "l": "Vizualizácia produktu",
+   "x": "Rad stoličiek vo všetkých farebných variantoch a variantoch operadiel."
+  },
+  "2699": {
+   "t": "ATV+",
+   "l": "3D logo, vizuálne médiá",
+   "x": "3D logo k štartu prvej súkromnej celorakúskej televíznej stanice."
+  }
+ }
+}

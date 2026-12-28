@@ -1,0 +1,299 @@
+{
+ "locale": "pt_PT",
+ "name": "Português",
+ "flag": "pt",
+ "order": 11,
+ "short": "PT",
+ "strings": {
+  "Projekte": "projetos",
+  "Projektverzeichnis": "Índice de projetos",
+  "Alle": "Todos",
+  "Jahr": "Ano",
+  "Kunde": "Cliente",
+  "Leistung": "Serviço",
+  "Bereich": "Área",
+  "Bilder": "Imagens",
+  "← Verzeichnis": "← Índice",
+  "Vorheriges": "Anterior",
+  "Nächstes": "Seguinte",
+  "Nächstes Projekt": "Projeto seguinte",
+  "Live ansehen ↗": "Ver online ↗",
+  "Interaktiv ansehen": "Vista interativa",
+  "Alle Projekte →": "Todos os projetos →",
+  "Alle Kunden →": "Todos os clientes →",
+  "Kunden": "clientes",
+  "Projekte filtern": "Filtrar projetos",
+  "Vorheriges Projekt": "Projeto anterior",
+  "Nächstes Projekt (Taste)": "Projeto seguinte",
+  "Adresse": "Morada",
+  "Telefon": "Telefone",
+  "Kapitel": "Capítulos",
+  "Bereiche": "áreas",
+  "Projektnavigation": "Navegação de projetos",
+  "Auswahl": "Seleção",
+  "Film": "Filme",
+  "Neuer Bahnsteig mit Holzdach": "Novo cais com cobertura em madeira",
+  "Verkaufsraum als 360°-Panorama": "Zona de venda em panorâmica 360°",
+  "Neues Stationsgebäude": "Novo edifício da estação",
+  "Verlängerte Brücke mit zusätzlichem Gleis": "Ponte prolongada com uma via adicional",
+  "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft": "Estação, terminal rodoviário e parque dissuasor vistos do ar",
+  "Neue Brücke, in die Fotografie des Bestands montiert": "Nova ponte integrada na fotografia da situação existente",
+  "Radboxen am Zugang": "Cacifos para bicicletas no acesso",
+  "Bahnhofsgebäude mit Bahnsteigdach": "Edifício da estação com cobertura do cais",
+  "Vorplatz und Zugang": "Largo da estação e acesso",
+  "Bahnsteigdach und Vorplatz": "Cobertura do cais e largo da estação",
+  "Webshop auf Desktop und Smartphone": "Loja online em computador e smartphone",
+  "Standbild aus dem Projektfilm": "Fotograma do filme do projeto",
+  "Bahnhof Hennersdorf bei Nacht": "Estação de Hennersdorf à noite",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof Achau Studie Optimierung Bahnhöfe 2013 Variante Vorplatz abgesenkt": "Duplicação da linha de Pottendorf – estação de Achau, estudo de otimização de estações 2013, variante com largo rebaixado",
+  "Planungsvisualisierung": "Visualização de projeto",
+  "Planungsvisualisierung 2018": "Visualização de projeto 2018",
+  "Vorplatz": "Largo da estação",
+  "Bahnsteig": "Cais",
+  "ST6N und ST6N junior": "ST6N e ST6N junior",
+  "Motiv der Plakatserie": "Motivo da série de cartazes",
+  "3D-Visualisierung: studiobaff": "Visualização 3D: studiobaff",
+  "360°: studiobaff": "360°: studiobaff",
+  "Drohne: studiobaff": "Drone: studiobaff",
+  "Fotomontage: studiobaff": "Fotomontagem: studiobaff",
+  "Fotografie: studiobaff": "Fotografia: studiobaff",
+  "Webdesign & Umsetzung: studiobaff": "Web design e desenvolvimento: studiobaff",
+  "Film: studiobaff": "Filme: studiobaff",
+  "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Visualização de produto: studiobaff · Fabricante: Hussl",
+  "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Agência: Jung von Matt",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Duplicação da linha de Pottendorf – estação de Achau, estudo de otimização de estações 2013, variante com largo rebaixado"
+ },
+ "footer": "studiobaff.com OG | <a href=\"{imprint}\">Informação legal</a> | <a href=\"{privacy}\">Política de privacidade (em alemão)</a> | <a href=\"{contact}\">Contacto</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Termos e condições (em alemão)</a>",
+ "menu": {
+  "name": "Main menu – PT 2026",
+  "items": [
+   ["Serviços", 3397],
+   ["Projetos", 3398],
+   ["Perfil", 3399],
+   ["Contacto", 3400]
+  ]
+ },
+ "terms": {
+  "spatial": "360° e captura espacial",
+  "3d": "3D e animação",
+  "architektur": "Arquitetura",
+  "event": "Eventos e streaming",
+  "photo": "Fotografia e drone",
+  "design": "Design gráfico",
+  "health": "Saúde",
+  "infrastruktur": "Infraestruturas",
+  "pr": "Relações públicas",
+  "web": "Web e apps"
+ },
+ "pages": {
+  "3356": {
+   "title": "Início",
+   "slug": "home-pt",
+   "content": "[sb_slide name=\"Início\"][sb_hero bild=\"3156\" lead=\"Fotografia, 3D, filme, captura espacial e aplicações digitais – para projetos que precisam de ser explicados.\" info=\"Infraestruturas · Arquitetura · Cultura · Design · Web<br>Há mais de 25 anos, Viena\"]Tornamos <em>visível</em> o complexo.[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Abordagem\" ton=\"schwarz\"][sb_statement]Criamos imagens para <em>o novo, o singular e o difícil de apreender</em> – e tornamo-lo compreensível.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Serviços\"][sb_teaser titel=\"O que fazemos\" link=\"{page:3397}\" rechts=\"Todos os serviços →\"]\nInfraestruturas e espaço público\nFotografia, vídeo e drone\nCaptura espacial e 360°\nVisualização 3D e animação\nAplicações web, websites e lojas online\nDesign gráfico e tipografia\nComunicação e conceito\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Trabalhos\" ton=\"grau\"][sb_featured titel=\"Trabalhos selecionados\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Contacto\" ton=\"akzent\"][sb_contact titel=\"Quer tornar o seu projeto <em>visível</em>?\" button=\"Contacte-nos →\" link=\"{page:3400}\" ton=\"akzent\"]Ajudamos a explicar, documentar, visualizar e tornar digitalmente acessíveis projetos complexos.[/sb_contact][/sb_slide]"
+  },
+  "3397": {
+   "title": "Serviços",
+   "slug": "servicos-pt",
+   "content": "[sb_pagetitle intro=\"Sete áreas, um objetivo: tornar os projetos compreensíveis – do primeiro render à imagem aérea da inauguração.\"]Serviços[/sb_pagetitle]\n\n[sb_services titel=\"\"]\nInfraestruturas e espaço público | Estações, traçados, pontes, estradas, linhas elétricas. Acompanhamos visualmente processos de avaliação de impacte ambiental e concebemos exposições de projeto e processos de participação pública. | 3302\nFotografia, vídeo e drone | Arquitetura, obras, produtos, imagens aéreas, eventos e transmissões em direto. | 3298\nCaptura espacial e 360° | Panorâmicas, também aéreas, fotogrametria, Gaussian splats, comparações antes e depois. | 3334\nVisualização 3D e animação | Renders e filmes de projetos antes de serem construídos. | 3348\nAplicações web, websites e lojas online | Aplicações para museus, apps de IA, lojas online – desenvolvidas e mantidas. | 3224\nDesign gráfico e tipografia | Cartazes, logótipos, identidades visuais. A nossa origem. | 756\nComunicação e conceito | Organizar conteúdos, encontrar histórias, tornar compreensível o complexo. | 3097\n[/sb_services]"
+  },
+  "3398": {
+   "title": "Projetos",
+   "slug": "projetos-pt",
+   "content": "[sb_pagetitle]Projetos[/sb_pagetitle]\n\n[sb_index titel=\"Índice de projetos\"]\n\n[sb_clients titel=\"Para\" link=\"{page:3401}\"]{clients:3398}[/sb_clients]"
+  },
+  "3399": {
+   "title": "Perfil",
+   "slug": "perfil-pt",
+   "content": "[sb_pagetitle]Perfil[/sb_pagetitle]\n\n[sb_profile titel=\"\" zahl=\"25+\" label=\"Anos de experiência em projetos\"]\nO studiobaff é um pequeno estúdio em Viena. Vimos do design gráfico, da tipografia e da visualização de arquitetura – hoje acompanhamos sobretudo projetos de infraestruturas, do primeiro render à imagem aérea da inauguração.\n\nA isto juntam-se a fotografia, os espaços 360° e as aplicações digitais, mais recentemente uma app de IA para um museu. Uma equipa, um interlocutor, do conceito à execução.\n[/sb_profile]"
+  },
+  "3400": {
+   "title": "Contacto",
+   "slug": "contacto-pt",
+   "content": "[sb_contact titel=\"Quer tornar o seu projeto <em>visível</em>?\" button=\"\" ton=\"akzent\" adresse=\"ja\" anschrift=\"studiobaff.com OG<br>Gentzgasse 6/17<br>1180 Viena, Áustria\" telefon=\"+43 699 1760 0606\"]Ajudamos a explicar, documentar, visualizar e tornar digitalmente acessíveis projetos complexos.[/sb_contact]"
+  },
+  "3401": {
+   "title": "Clientes",
+   "slug": "clientes-pt",
+   "content": "[sb_clients titel=\"Clientes\" alle=\"1\"]{clients:3401}[/sb_clients]\n\n[sb_contact titel=\"Quer tornar o seu projeto <em>visível</em>?\" button=\"Contacte-nos →\" link=\"{page:3400}\"]Ajudamos a explicar, documentar, visualizar e tornar digitalmente acessíveis projetos complexos.[/sb_contact]"
+  },
+  "3182": {
+   "title": "Informação legal",
+   "slug": "informacao-legal-pt",
+   "content": "Informação legal:\n\n<strong>studiobaff.com OG</strong>\nGentzgasse 6/17\n1180 Viena\nÁustria\n\nN.º de IVA: ATU71710446\nRegisto comercial: FN461930i\n\n<b>Telefone</b>: <a href=\"tel:+4369917600606\">+43 699 1760 0606</a>\n<b>Fax</b>: +43 (1)952 1930 9\n\n<b>E-mail</b>: <a href=\"mailto:office@studiobaff.com\">office@studiobaff.com</a>"
+  }
+ },
+ "projects": {
+  "freie-zeitraffer": {
+   "t": "Timelapse – Terenten, lago Neusiedl, Pequim",
+   "l": "Timelapse, filme",
+   "x": "Trabalhos pessoais, com o nome do local: nascer do sol em Terenten (Tirol do Sul), lago Neusiedl, tai chi num parque de Pequim.",
+   "k": "Trabalho pessoal"
+  },
+  "athesia-ic-10-award": {
+   "t": "Athesia Digital Innovation Camp",
+   "l": "Filme de evento",
+   "x": "Workshop de arranque para a Athesia sobre a entrada no mundo digital: as equipas convidadas desenvolveram as suas visões. Filme da final com apresentações de pitch e entrega de prémios – onze filmes, da introdução à cerimónia de entrega de prémios."
+  },
+  "forforest-zeitraffer": {
+   "t": "For Forest – timelapse dia/noite",
+   "l": "Timelapse"
+  },
+  "oesgi-feier-hofburg": {
+   "t": "Aniversário da ÖSGI, Hofburg",
+   "l": "Filme de evento, multicâmara",
+   "x": "«Every winter turns into spring» – celebração do aniversário a 25 de junho de 2011 no Hofburg de Viena, gravação de todo o programa."
+  },
+  "mmg-mafraq-ghweifat-motorway": {
+   "t": "MMG Mafraq–Ghweifat Motorway – proposta PPP",
+   "l": "Animação 3D",
+   "x": "Animação 3D para a proposta PPP da STRABAG para a autoestrada Mafraq–Ghweifat (Abu Dhabi), cliente final MMG."
+  },
+  "bio-wipptal": {
+   "t": "Jardins de ervas aromáticas Bio Wipptal",
+   "l": "Timelapse"
+  },
+  "gueterzentrum-wien-sued": {
+   "t": "Centro de mercadorias Viena Sul – fase 1",
+   "l": "Visita interativa, 3D",
+   "x": "Visita interativa à fase 1 do Centro de mercadorias Viena Sul – aqui na versão em vídeo (em inglês, março de 2015)."
+  },
+  "anschlussstelle-stockerau-mitte": {
+   "t": "Nó de Stockerau Mitte e parque dissuasor",
+   "l": "Visita ao local, imagens de drone",
+   "x": "Visita ao nó de autoestrada de Stockerau Mitte: imagens aéreas como trabalho preparatório para o projeto «Parque dissuasor do futuro».",
+   "k": "ASFINAG e ÖBB Infra"
+  },
+  "apg-zentralraum-ooe": {
+   "t": "APG região central da Alta Áustria",
+   "l": "Conceito, filme, montagem, mapa animado, timelapse, drone",
+   "x": "Filme do projeto sobre a linha elétrica na região central da Alta Áustria."
+  },
+  "asfinag-s1-tunnel-donau-lobau": {
+   "t": "Túnel S1 Danúbio-Lobau",
+   "l": "Animação 3D, filme explicativo, animação cartográfica",
+   "x": "Localização e construção do túnel: troços a céu aberto, escavação com escudo por tuneladora de 15 m, anéis de aduelas, galerias de ligação executadas por congelação do solo. Além disso, em 2021, uma animação cartográfica das galerias de ligação (parque nacional) e um vídeo sobre a instalação do estaleiro."
+  },
+  "bahnhof-lustenau": {
+   "t": "A nova estação de Lustenau",
+   "l": "Animação 3D",
+   "x": "Filme do projeto da nova estação, atualizado para o estado do projeto de julho de 2016."
+  },
+  "bahnhof-lienz": {
+   "t": "A nova estação de Lienz",
+   "l": "Animação 3D, filme",
+   "x": "Apresentação do projeto para a sessão pública de informação de 6 de maio de 2019 em Lienz."
+  },
+  "haltestelle-lauterach-luft": {
+   "t": "Apeadeiro de Lauterach – imagens aéreas",
+   "l": "Drone, fotografia",
+   "x": "O apeadeiro de Lauterach concluído, visto do ar, 2023."
+  },
+  "haltestelle-lauterach": {
+   "t": "Apeadeiro de Lauterach",
+   "l": "Animação 3D, fotografia",
+   "x": "Moderno, pensado para o passageiro e acessível: o apeadeiro de Lauterach ganhou uma nova imagem no âmbito do conceito do Vale do Reno; obras concluídas em 2015. Documentado fotograficamente após a conclusão: projeto 3D e realidade construída lado a lado."
+  },
+  "oebb-flughafenspange": {
+   "t": "ÖBB ligação ferroviária ao aeroporto",
+   "l": "Animação 3D",
+   "x": "Quatro cenas da futura ligação ferroviária ao aeroporto: trincheira aberta, túnel e estação de Enzersdorf an der Fischa."
+  },
+  "ebenfurth-gaussian-splat": {
+   "t": "Ponte de Ebenfurth – Gaussian splat",
+   "l": "Gaussian splat, drone",
+   "x": "Modelo 3D navegável a partir de imagens aéreas, diretamente no browser.",
+   "c": "Modelo 3D navegável a partir de imagens aéreas."
+  },
+  "art-o-mat-plus": {
+   "t": "Art-O-Mat Plus",
+   "l": "Aplicação web com IA",
+   "x": "Os visitantes compõem com IA o seu próprio cosmos artístico a partir do arquivo do museu.",
+   "c": "Um museu, um arquivo e o teu olhar."
+  },
+  "weltapotheke-360": {
+   "t": "Weltapotheke 360°",
+   "l": "Panorâmica 360°",
+   "x": "Visita virtual à zona de venda."
+  },
+  "bahnhof-kirchberg": {
+   "t": "ÖBB Kirchberg in Tirol",
+   "l": "Visualização 3D",
+   "x": "Remodelação acessível com nova passagem inferior para peões e elevadores."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet": {
+   "t": "Estação de Ebreichsdorf 2023",
+   "l": "Visualização, drone, documentação de obra",
+   "x": "Novo traçado da linha de Pottendorf: das imagens de projeto de 2018 à documentação fotográfica da inauguração em 2023, em terra e do ar."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet-2": {
+   "t": "Estação ÖBB de Hard-Fussach",
+   "l": "Visualização 3D",
+   "x": "Modernização como interface de mobilidade acessível em Vorarlberg."
+  },
+  "apoauhof": {
+   "t": "Apotheke im Auhofcenter",
+   "l": "Website, loja online, manutenção",
+   "x": "Loja online, mailing, listas de clientes, redes sociais – acompanhamento contínuo."
+  },
+  "weltapotheke": {
+   "t": "Weltapotheke",
+   "l": "Website, loja online, manutenção"
+  },
+  "bahnhof-wampersdorf": {
+   "t": "Estação de Wampersdorf",
+   "l": "Modelação 3D, render"
+  },
+  "oswaldschleife": {
+   "t": "ÖBB ponte Wittmayer, Oswaldschleife",
+   "l": "3D, fotografia",
+   "x": "Prolongamento da ponte para uma via adicional, novo revestimento, cobertura parcialmente verde."
+  },
+  "oebb-bahnhof-hall": {
+   "t": "Estação ÖBB de Hall in Tirol"
+  },
+  "bahnhof-hennersdorf-movie": {
+   "t": "Estação de Hennersdorf – filme",
+   "l": "Filme"
+  },
+  "bahnhof-hennersdorf-finished": {
+   "t": "Estação de Hennersdorf – concluída",
+   "l": "3D, fotografia, filme",
+   "x": "Modernização da linha de Pottendorf: renders durante o projeto, filme e fotografia após a conclusão."
+  },
+  "oebb-wientalquerung": {
+   "t": "ÖBB Infra – travessia do vale do Wien pela Verbindungsbahn",
+   "l": "3D, fotografia",
+   "x": "Nova ponte com cerca de 300 metros da S80 sobre o vale do Wien – visualização integrada em fotografia real."
+  },
+  "bahnhof-muenchendorf": {
+   "t": "Estação de Münchendorf",
+   "l": "Visualização 3D"
+  },
+  "bahnhof-ebreichsdorf": {
+   "t": "Estação de Ebreichsdorf (em projeto)",
+   "l": "Visualização 3D"
+  },
+  "bahnhof-hennersdorf": {
+   "t": "Estação de Hennersdorf",
+   "l": "Visualização 3D"
+  },
+  "schauspielhaus-plakatserie": {
+   "t": "Série de cartazes do Schauspielhaus",
+   "l": "3D, fotografia, cartaz"
+  },
+  "bahnhof-achau": {
+   "t": "Estação de Achau",
+   "l": "Visualização 3D"
+  },
+  "hussl-st6n": {
+   "t": "Hussl ST6N + ST6N Junior",
+   "l": "Visualização de produto",
+   "x": "Família de cadeiras em todas as variantes de cor e de encosto."
+  },
+  "2699": {
+   "t": "ATV+",
+   "l": "Logótipo 3D, conteúdos visuais",
+   "x": "Logótipo em 3D para o lançamento do primeiro canal privado de âmbito nacional na Áustria."
+  }
+ }
+}

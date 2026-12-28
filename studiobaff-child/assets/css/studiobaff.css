@@ -1,8 +1,12 @@
 /* studiobaff – Gestaltung. Alle Regeln sind auf .sb bzw. .sb-page begrenzt, damit Salient-Seiten unberührt bleiben. */
-:root{--sb-bg:#fff;--sb-ink:#111;--sb-mute:#6b6b6b;--sb-line:#dcdcdc;--sb-acc:#111;--sb-acc-ink:#fff;--sb-hl:var(--sb-mute);--sb-soft:#f2f1ee;--sb-serif:"Instrument Serif",Georgia,serif;--sb-sans:"Inter Tight",system-ui,-apple-system,sans-serif;--sb-logo:"Helvetica Neue",Helvetica,Arial,sans-serif;--sb-pad:clamp(16px,4vw,48px)}
+:root{--sb-bg:#fff;--sb-ink:#111;--sb-mute:#6b6b6b;--sb-line:#dcdcdc;--sb-acc:#111;--sb-acc-ink:#fff;--sb-hl:var(--sb-mute);--sb-soft:#f2f1ee;--sb-serif:"Instrument Serif",Georgia,serif;--sb-sans:"Inter Tight",system-ui,-apple-system,sans-serif;--sb-logo:"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif;--sb-pad:clamp(16px,4vw,48px)}
 
-/* Logo als Text in Helvetica Regular (falls in Salient ein Text-Logo verwendet wird) */
-#header-outer #logo:not(:has(img)){font-family:var(--sb-logo)!important;font-weight:400!important;letter-spacing:-.02em}
+/* Logo als Text in Helvetica (Light, wo vorhanden) (falls in Salient ein Text-Logo verwendet wird) */
+#header-outer #logo:not(:has(img)){font-family:var(--sb-logo)!important;font-weight:300!important;-webkit-font-smoothing:antialiased;letter-spacing:-.02em}
+
+/* Haus-Symbol vor dem Logo */
+#header-outer #logo{display:inline-flex!important;align-items:center;gap:12px}
+#header-outer #logo::before{content:"";flex:none;width:22px;height:22px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8'/%3E%3Cpath d='M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8'/%3E%3Cpath d='M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3C/svg%3E") center/contain no-repeat}
 
 /* Salient-Abstände auf studiobaff-Seiten neutralisieren */
 body.sb-page .container-wrap{padding:0!important;background:var(--sb-bg)}
@@ -14,6 +18,8 @@ body.sb-page .main-content>.row{padding:0!important}
 .sb img{display:block;width:100%;height:100%;object-fit:cover;max-width:none;margin:0}
 .sb h1,.sb h2,.sb h3,.sb .sb-serif{font-family:var(--sb-serif);font-weight:400;line-height:1.02;letter-spacing:-.01em;margin:0;color:inherit;text-transform:none}
 .sb em{font-style:italic}
+/* Salient setzt „body em, body i“ auf die Kursiv-Schrift aus den Theme-Optionen – im neuen Auftritt erbt Kursiv die Schrift des Elternelements */
+html body :is(.sb,.sb-slide,.sb-hero,.sb-pg,.sb-ctpage,.sb-teaser) :is(em,i){font-family:inherit;font-weight:inherit;font-style:italic}
 .sb p{margin:0;padding:0}
 .sb :focus-visible{outline:2px solid var(--sb-acc);outline-offset:3px}
 .sb-w{max-width:1440px;margin-inline:auto;padding-inline:var(--sb-pad)}
@@ -31,7 +37,7 @@ body.sb-page .main-content>.row{padding:0!important}
 .sb-hero h1{font-size:clamp(54px,11.5vw,188px);padding:clamp(28px,6vw,72px) 0 clamp(20px,3vw,36px);max-width:12ch}
 .sb-lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;padding-bottom:clamp(24px,4vw,48px)}
 .sb-lead p{font-size:clamp(18px,1.6vw,22px);max-width:34ch;line-height:1.4}
-.sb-lead .sb-info{justify-self:end;text-align:right;font-size:15px;color:var(--sb-mute)}
+.sb-lead .sb-info{max-width:none;justify-self:end;text-align:right;font-size:15px;color:var(--sb-mute)}
 .sb-heroimg .sb-pi{height:min(62vh,760px);overflow:hidden}
 .sb-reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#222}
 .sb-pp{position:absolute;left:clamp(16px,4vw,48px);bottom:14px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font-size:14px;line-height:1;cursor:pointer}
@@ -191,3 +197,11 @@ body.sb-page .main-content>.row{padding:0!important}
 }
 @media(max-width:600px){.sb-heroimg .sb-pi{height:56vh}}
 @media(prefers-reduced-motion:reduce){.sb *{transition:none!important}}
+/* Salient „Boxed Layout“ neutralisieren – Design ist randlos */
+html body.sb-page,html body:has(.sb){background:var(--sb-bg)!important}
+html body #boxed{width:100%!important;max-width:none!important;margin:0!important;box-shadow:none!important;background:var(--sb-bg)!important}
+html body #boxed #header-outer,html body #boxed #header-space,html body #boxed #footer-outer{width:100%!important;max-width:none!important;left:0!important;margin-left:0!important;margin-right:0!important}
+/* Japanisch: keine falsche Kursive, normale Lauf- und Wortweite, Umbruch nach Wortgruppen (Japanisch kommt aus system-ui/sans-serif) */
+html:lang(ja) body .sb :is(em,i){font-style:normal}
+html:lang(ja) body .sb :is(h1,h2,h3,p,.sb-serif,li,dd){letter-spacing:normal!important;word-spacing:normal!important;word-break:auto-phrase;line-break:strict}
+html:lang(ja) body .sb :is(h1,h2,h3){line-height:1.2}

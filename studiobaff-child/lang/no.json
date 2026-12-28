@@ -1,0 +1,311 @@
+{
+ "locale": "nb_NO",
+ "name": "Norsk",
+ "flag": "no",
+ "order": 8,
+ "short": "NO",
+ "strings": {
+  "Projekte": "prosjekter",
+  "Projektverzeichnis": "Prosjektoversikt",
+  "Alle": "Alle",
+  "Jahr": "År",
+  "Kunde": "Kunde",
+  "Leistung": "Tjeneste",
+  "Bereich": "Område",
+  "Bilder": "Bilder",
+  "← Verzeichnis": "← Oversikt",
+  "Vorheriges": "Forrige",
+  "Nächstes": "Neste",
+  "Nächstes Projekt": "Neste prosjekt",
+  "Live ansehen ↗": "Se live ↗",
+  "Interaktiv ansehen": "Interaktiv visning",
+  "Alle Projekte →": "Alle prosjekter →",
+  "Alle Kunden →": "Alle kunder →",
+  "Kunden": "kunder",
+  "Projekte filtern": "Filtrer prosjekter",
+  "Vorheriges Projekt": "Forrige prosjekt",
+  "Nächstes Projekt (Taste)": "Neste prosjekt",
+  "Adresse": "Adresse",
+  "Telefon": "Telefon",
+  "Kapitel": "Kapitler",
+  "Bereiche": "områder",
+  "Projektnavigation": "Prosjektnavigasjon",
+  "Auswahl": "Utvalg",
+  "Film": "Film",
+  "Neuer Bahnsteig mit Holzdach": "Ny plattform med tretak",
+  "Verkaufsraum als 360°-Panorama": "Salgslokale som 360°-panorama",
+  "Neues Stationsgebäude": "Nytt stasjonsbygg",
+  "Verlängerte Brücke mit zusätzlichem Gleis": "Forlenget bru med ekstra spor",
+  "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft": "Stasjon, bussterminal og innfartsparkering fra lufta",
+  "Neue Brücke, in die Fotografie des Bestands montiert": "Ny bru montert inn i et fotografi av dagens situasjon",
+  "Radboxen am Zugang": "Sykkelbokser ved inngangen",
+  "Bahnhofsgebäude mit Bahnsteigdach": "Stasjonsbygning med plattformtak",
+  "Vorplatz und Zugang": "Forplass og inngang",
+  "Bahnsteigdach und Vorplatz": "Plattformtak og forplass",
+  "Webshop auf Desktop und Smartphone": "Nettbutikk på PC og smarttelefon",
+  "Standbild aus dem Projektfilm": "Stillbilde fra prosjektfilmen",
+  "Bahnhof Hennersdorf bei Nacht": "Hennersdorf stasjon om natten",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof Achau Studie Optimierung Bahnhöfe 2013 Variante Vorplatz abgesenkt": "Dobbeltspor på Pottendorf-linjen – Achau stasjon, studie om optimalisering av stasjoner 2013, alternativ med senket forplass",
+  "Planungsvisualisierung": "Planleggingsvisualisering",
+  "Planungsvisualisierung 2018": "Planleggingsvisualisering 2018",
+  "Vorplatz": "Forplass",
+  "Bahnsteig": "Plattform",
+  "ST6N und ST6N junior": "ST6N og ST6N junior",
+  "Motiv der Plakatserie": "Motiv fra plakatserien",
+  "3D-Visualisierung: studiobaff": "3D-visualisering: studiobaff",
+  "360°: studiobaff": "360°: studiobaff",
+  "Drohne: studiobaff": "Drone: studiobaff",
+  "Fotomontage: studiobaff": "Fotomontasje: studiobaff",
+  "Fotografie: studiobaff": "Fotografi: studiobaff",
+  "Webdesign & Umsetzung: studiobaff": "Webdesign og utvikling: studiobaff",
+  "Film: studiobaff": "Film: studiobaff",
+  "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Produktvisualisering: studiobaff · Produsent: Hussl",
+  "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Byrå: Jung von Matt",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Dobbeltspor på Pottendorf-linjen – Achau stasjon, studie om optimalisering av stasjoner 2013, alternativ med senket forplass"
+ },
+ "footer": "studiobaff.com OG | <a href=\"{imprint}\">Juridisk informasjon</a> | <a href=\"{privacy}\">Personvernerklæring (på tysk)</a> | <a href=\"{contact}\">Kontakt</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Forretningsvilkår (på tysk)</a>",
+ "menu": {
+  "name": "Main menu – NO 2026",
+  "items": [
+   [
+    "Tjenester",
+    3397
+   ],
+   [
+    "Prosjekter",
+    3398
+   ],
+   [
+    "Profil",
+    3399
+   ],
+   [
+    "Kontakt",
+    3400
+   ]
+  ]
+ },
+ "terms": {
+  "spatial": "360° og spatial",
+  "3d": "3D og animasjon",
+  "architektur": "Arkitektur",
+  "event": "Arrangement og livestream",
+  "photo": "Fotografi og drone",
+  "design": "Grafisk design",
+  "health": "Helse",
+  "infrastruktur": "Infrastruktur",
+  "pr": "PR og kommunikasjon",
+  "web": "Web og apper"
+ },
+ "pages": {
+  "3356": {
+   "title": "Hjem",
+   "slug": "home-no",
+   "content": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" lead=\"Fotografi, 3D, film, spatial capture og digitale løsninger – for prosjekter som trenger å forklares.\" info=\"Infrastruktur · Arkitektur · Kultur · Design · Web<br>I over 25 år, Wien\"]Vi gjør det komplekse <em>synlig.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Holdning\" ton=\"schwarz\"][sb_statement]Vi skaper bilder for <em>det nye, det spesielle og det som er vanskelig å gripe</em> – og gjør det forståelig.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Tjenester\"][sb_teaser titel=\"Hva vi gjør\" link=\"{page:3397}\" rechts=\"Alle tjenester →\"]\nInfrastruktur og offentlige rom\nFotografi, video og drone\nSpatial capture og 360°\n3D-visualisering og animasjon\nWebapper, nettsteder og nettbutikker\nGrafisk design og typografi\nKommunikasjon og konsept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Arbeider\" ton=\"grau\"][sb_featured titel=\"Utvalgte arbeider\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Kontakt\" ton=\"akzent\"][sb_contact titel=\"Vil du gjøre prosjektet ditt <em>synlig</em>?\" button=\"Ta kontakt →\" link=\"{page:3400}\" ton=\"akzent\"]Vi hjelper deg med å forklare, dokumentere, visualisere og gjøre komplekse prosjekter digitalt tilgjengelige.[/sb_contact][/sb_slide]"
+  },
+  "3397": {
+   "title": "Tjenester",
+   "slug": "tjenester-no",
+   "content": "[sb_pagetitle intro=\"Sju områder, ett mål: å gjøre prosjekter forståelige – fra første rendering til luftfotoet fra åpningen.\"]Tjenester[/sb_pagetitle]\n\n[sb_services titel=\"\"]\nInfrastruktur og offentlige rom | Stasjoner, traseer, bruer, veier, ledninger. Vi støtter konsekvensutredninger visuelt og utformer planutstillinger og medvirkningsprosesser. | 3302\nFotografi, video og drone | Arkitektur, byggeplasser, produkter, luftopptak, arrangementer og livestreaming. | 3298\nSpatial capture og 360° | Panoramaer, også fra lufta, fotogrammetri, Gaussian splats, før-og-etter-sammenligninger. | 3334\n3D-visualisering og animasjon | Renderinger og filmer for prosjekter før de er bygget. | 3348\nWebapper, nettsteder og nettbutikker | Museumsløsninger, KI-apper, nettbutikker – utviklet og driftet. | 3224\nGrafisk design og typografi | Plakater, logoer, visuelle identiteter. Der vi startet. | 756\nKommunikasjon og konsept | Strukturere innhold, finne historiene, gjøre det komplekse forståelig. | 3097\n[/sb_services]"
+  },
+  "3398": {
+   "title": "Prosjekter",
+   "slug": "prosjekter-no",
+   "content": "[sb_pagetitle]Prosjekter[/sb_pagetitle]\n\n[sb_index titel=\"Prosjektoversikt\"]\n\n[sb_clients titel=\"For\" link=\"{page:3401}\"]{clients:3398}[/sb_clients]"
+  },
+  "3399": {
+   "title": "Profil",
+   "slug": "profil-no",
+   "content": "[sb_pagetitle]Profil[/sb_pagetitle]\n\n[sb_profile titel=\"\" zahl=\"25+\" label=\"års prosjekterfaring\"]\nstudiobaff er et lite studio i Wien. Vi har bakgrunn i grafisk design, typografi og arkitekturvisualisering – i dag følger vi først og fremst infrastrukturprosjekter, fra første rendering til luftfotoet fra åpningen.\n\nI tillegg kommer fotografi, 360°-rom og digitale løsninger, sist en KI-app for et museum. Ett team, én kontaktperson, fra konsept til gjennomføring.\n[/sb_profile]"
+  },
+  "3400": {
+   "title": "Kontakt",
+   "slug": "kontakt-no",
+   "content": "[sb_contact titel=\"Vil du gjøre prosjektet ditt <em>synlig</em>?\" button=\"\" ton=\"akzent\" adresse=\"ja\" anschrift=\"studiobaff.com OG<br>Gentzgasse 6/17<br>1180 Wien, Østerrike\" telefon=\"+43 699 1760 0606\"]Vi hjelper deg med å forklare, dokumentere, visualisere og gjøre komplekse prosjekter digitalt tilgjengelige.[/sb_contact]"
+  },
+  "3401": {
+   "title": "Kunder",
+   "slug": "kunder-no",
+   "content": "[sb_clients titel=\"Kunder\" alle=\"1\"]{clients:3401}[/sb_clients]\n\n[sb_contact titel=\"Vil du gjøre prosjektet ditt <em>synlig</em>?\" button=\"Ta kontakt →\" link=\"{page:3400}\"]Vi hjelper deg med å forklare, dokumentere, visualisere og gjøre komplekse prosjekter digitalt tilgjengelige.[/sb_contact]"
+  },
+  "3182": {
+   "title": "Juridisk informasjon",
+   "slug": "juridisk-informasjon-no",
+   "content": "Juridisk informasjon:\n\n<strong>studiobaff.com OG</strong>\nGentzgasse 6/17\n1180 Wien\nØsterrike\n\nMVA-nummer (VAT ID): ATU71710446\nForetaksregister: FN461930i\n\n<b>Telefon</b>: <a href=\"tel:+4369917600606\">+43 699 1760 0606</a>\n<b>Faks</b>: +43 (1)952 1930 9\n\n<b>E-post</b>: <a href=\"mailto:office@studiobaff.com\">office@studiobaff.com</a>"
+  }
+ },
+ "projects": {
+  "freie-zeitraffer": {
+   "t": "Timelapse – Terenten, Neusiedler See, Beijing",
+   "l": "Timelapse, film",
+   "x": "Frie arbeider, oppkalt etter stedet: soloppgang i Terenten (Sør-Tirol), Neusiedler See, tai chi i en park i Beijing.",
+   "k": "Fritt arbeid"
+  },
+  "athesia-ic-10-award": {
+   "t": "Athesia Digital Innovation Camp",
+   "l": "Eventfilm",
+   "x": "Inspirasjonsworkshop for Athesia om veien inn i den digitale verden: Inviterte team utviklet sine visjoner. Film fra finalen med pitchpresentasjoner og prisutdeling – elleve filmer fra intro til prisutdeling."
+  },
+  "forforest-zeitraffer": {
+   "t": "For Forest – timelapse dag/natt",
+   "l": "Timelapse"
+  },
+  "oesgi-feier-hofburg": {
+   "t": "ÖSGI-jubileum, Hofburg",
+   "l": "Eventfilm, flerkamera",
+   "x": "«Every winter turns into spring» – jubileumsfeiring 25. juni 2011 i Hofburg i Wien, opptak av hele programmet."
+  },
+  "mmg-mafraq-ghweifat-motorway": {
+   "t": "MMG Mafraq–Ghweifat Motorway – OPS-tilbud",
+   "l": "3D-animasjon",
+   "x": "3D-animasjon til STRABAGs OPS-tilbud for motorveien Mafraq–Ghweifat (Abu Dhabi), sluttkunde MMG."
+  },
+  "bio-wipptal": {
+   "t": "Bio Wipptal urtehager",
+   "l": "Timelapse"
+  },
+  "gueterzentrum-wien-sued": {
+   "t": "Godsterminal Wien Süd – byggetrinn 1",
+   "l": "Interaktiv tur, 3D",
+   "x": "Interaktiv tur gjennom byggetrinn 1 av godsterminalen Wien Süd – her i videoversjon (engelsk, per mars 2015)."
+  },
+  "anschlussstelle-stockerau-mitte": {
+   "t": "Kryss Stockerau Mitte og innfartsparkering",
+   "l": "Befaring, droneopptak",
+   "x": "Befaring ved krysset Stockerau Mitte: luftopptak som forarbeid til prosjektet «Fremtidens innfartsparkering».",
+   "k": "ASFINAG og ÖBB Infra"
+  },
+  "apg-zentralraum-ooe": {
+   "t": "APG sentralregionen i Oberösterreich",
+   "l": "Konsept, film, videoredigering, animert kart, timelapse, drone",
+   "x": "Prosjektfilm om kraftledningen i sentralregionen i Oberösterreich."
+  },
+  "asfinag-s1-tunnel-donau-lobau": {
+   "t": "S1-tunnelen Donau–Lobau",
+   "l": "3D-animasjon, forklaringsfilm, kartanimasjon",
+   "x": "Tunnelens beliggenhet og bygging: åpen byggegrop, skjoldboring med 15 m tunnelboremaskin, segmentringer, tverrslag bygget med grunnfrysing. I tillegg en kartanimasjon av tverrslagene (nasjonalpark) fra 2021 og en video om riggområdet."
+  },
+  "bahnhof-lustenau": {
+   "t": "Den nye stasjonen i Lustenau",
+   "l": "3D-animasjon",
+   "x": "Prosjektfilm om den nye stasjonen, oppdatert til planstatus juli 2016."
+  },
+  "bahnhof-lienz": {
+   "t": "Den nye stasjonen i Lienz",
+   "l": "3D-animasjon, film",
+   "x": "Presentasjon av utformingen til informasjonsmøtet for innbyggerne 6. mai 2019 i Lienz."
+  },
+  "haltestelle-lauterach-luft": {
+   "t": "Lauterach holdeplass – luftopptak",
+   "l": "Drone, fotografi",
+   "x": "Den ferdige holdeplassen Lauterach fra lufta, 2023."
+  },
+  "haltestelle-lauterach": {
+   "t": "Lauterach holdeplass",
+   "l": "3D-animasjon, fotografi",
+   "x": "Moderne, kundevennlig og universelt utformet: Lauterach holdeplass fikk et nytt ansikt som del av Rheintal-konseptet; ombyggingen sto ferdig i 2015. Dokumentert fotografisk etter ferdigstillelse: 3D-planlegging og bygget virkelighet side om side."
+  },
+  "oebb-flughafenspange": {
+   "t": "ÖBB flyplassforbindelse",
+   "l": "3D-animasjon",
+   "x": "Fire scener fra den planlagte flyplassforbindelsen: åpent betongtrau, tunnel og stasjonen Enzersdorf an der Fischa."
+  },
+  "ebenfurth-gaussian-splat": {
+   "t": "Brua i Ebenfurth – Gaussian splat",
+   "l": "Gaussian splat, drone",
+   "x": "Navigerbar 3D-modell laget av luftopptak, rett i nettleseren.",
+   "c": "Navigerbar 3D-modell laget av luftopptak."
+  },
+  "art-o-mat-plus": {
+   "t": "Art-O-Mat Plus",
+   "l": "KI-webapp",
+   "x": "Besøkende bruker KI til å sette sammen sitt eget kunstunivers fra museets arkiv.",
+   "c": "Et museum, et arkiv og ditt blikk."
+  },
+  "weltapotheke-360": {
+   "t": "Weltapotheke 360°",
+   "l": "360°-panorama",
+   "x": "Virtuell omvisning i salgslokalet."
+  },
+  "bahnhof-kirchberg": {
+   "t": "ÖBB Kirchberg in Tirol",
+   "l": "3D-visualisering",
+   "x": "Universelt utformet ombygging med ny gangtunnel og heiser."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet": {
+   "t": "Ebreichsdorf stasjon 2023",
+   "l": "Visualisering, drone, byggedokumentasjon",
+   "x": "Ny trasé for Pottendorf-linjen: fra planleggingsbildene i 2018 til den fotografiske dokumentasjonen av åpningen i 2023, på bakken og fra lufta."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet-2": {
+   "t": "ÖBB Hard-Fussach stasjon",
+   "l": "3D-visualisering",
+   "x": "Modernisering til et universelt utformet mobilitetsknutepunkt i Vorarlberg."
+  },
+  "apoauhof": {
+   "t": "Apotheke im Auhofcenter",
+   "l": "Nettsted, nettbutikk, drift",
+   "x": "Nettbutikk, nyhetsbrev, kundelister, sosiale medier – løpende oppfølging."
+  },
+  "weltapotheke": {
+   "t": "Weltapotheke",
+   "l": "Nettsted, nettbutikk, drift"
+  },
+  "bahnhof-wampersdorf": {
+   "t": "Wampersdorf stasjon",
+   "l": "3D-modellering, rendering"
+  },
+  "oswaldschleife": {
+   "t": "ÖBB Wittmayer-brua i Oswaldschleife",
+   "l": "3D, fotografi",
+   "x": "Brua forlenget for et ekstra spor, ny kledning, delvis grønt tak."
+  },
+  "oebb-bahnhof-hall": {
+   "t": "ÖBB Hall in Tirol stasjon"
+  },
+  "bahnhof-hennersdorf-movie": {
+   "t": "Hennersdorf stasjon – film",
+   "l": "Film"
+  },
+  "bahnhof-hennersdorf-finished": {
+   "t": "Hennersdorf stasjon – ferdigstilt",
+   "l": "3D, fotografi, film",
+   "x": "Utbygging av Pottendorf-linjen: renderinger i planfasen, film og fotografi etter ferdigstillelse."
+  },
+  "oebb-wientalquerung": {
+   "t": "ÖBB Infra – Verbindungsbahn over Wiental",
+   "l": "3D, fotografi",
+   "x": "Ny, rundt 300 meter lang bru for S80 over Wiental – visualisering montert inn i ekte fotografi."
+  },
+  "bahnhof-muenchendorf": {
+   "t": "Münchendorf stasjon",
+   "l": "3D-visualisering"
+  },
+  "bahnhof-ebreichsdorf": {
+   "t": "Ebreichsdorf stasjon (under planlegging)",
+   "l": "3D-visualisering"
+  },
+  "bahnhof-hennersdorf": {
+   "t": "Hennersdorf stasjon",
+   "l": "3D-visualisering"
+  },
+  "schauspielhaus-plakatserie": {
+   "t": "Schauspielhaus plakatserie",
+   "l": "3D, fotografi, plakat"
+  },
+  "bahnhof-achau": {
+   "t": "Achau stasjon",
+   "l": "3D-visualisering"
+  },
+  "hussl-st6n": {
+   "t": "Hussl ST6N + ST6N Junior",
+   "l": "Produktvisualisering",
+   "x": "Stolfamilie i alle farge- og ryggvarianter."
+  },
+  "2699": {
+   "t": "ATV+",
+   "l": "3D-logo, visuelle medier",
+   "x": "3D-logo for lanseringen av den første private, landsdekkende kanalen i Østerrike."
+  }
+ }
+}

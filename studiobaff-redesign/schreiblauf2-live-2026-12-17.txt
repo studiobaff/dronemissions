@@ -1,0 +1,84 @@
+Kategorie umbenennen: Fotografie & Drohne → Fotografie & Drohne
+Kategorie umbenennen: 360° & Spatial → 360° & Spatial
+Kategorie umbenennen: 3D & Animation → 3D & Animation
+Kategorie umbenennen: Web & Apps → Web & Apps
+Kategorie umbenennen: Grafik & Design → Grafik & Design
+Kategorie umbenennen: Event & Livestream → Event & Livestream
+Weltapotheke 360°                 2025     Weltapotheke Wien                1 Bilder  ★ Startseite
+ÖBB Kirchberg in Tirol            2020     ÖBB Infra / ostertag ARCHITECTS 1 Bilder
+Bahnhof Ebreichsdorf 2023          2018–23 ÖBB Infra / ostertag ARCHITECTS 5 Bilder  ★ Startseite
+ÖBB Bahnhof Hard Fussach          2023     ÖBB Infra / ostertag ARCHITECTS 1 Bilder
+Apotheke im Auhofcenter            2020–22 Apotheke im Auhofcenter          1 Bilder
+Weltapotheke                       2018–22 Weltapotheke Wien                1 Bilder
+Bahnhof Wampersdorf                2021     ostertag ARCHITECTS              2 Bilder
+ÖBB Wittmayerbrücke der Oswaldschleife 2021     ÖBB Infra / ostertag ARCHITECTS 2 Bilder
+ÖBB Infra Wientalquerung der Verbindungsbahn 2018     ÖBB Infra / ostertag ARCHITECTS 2 Bilder  ★ Startseite
+Bahnhof Hennersdorf-Fertiggestellt 2015–18 ÖBB Infra / ostertag ARCHITECTS 5 Bilder
+Bahnhof Achau                      2015     ÖBB Infra / ostertag ARCHITECTS 2 Bilder
+Bahnhof Münchendorf               2015     ÖBB Infra / ostertag ARCHITECTS 1 Bilder
+Schauspielhaus Plakatserie         2014     Günther Eder Grafisches Büro / Jung von Matt 3 Bilder
+Hussl ST6N + ST6N Junior           2013     Hussl                            2 Bilder
+ATV +                              2003     ATV+ / Dirnberger Felice         2 Bilder
+ÖBB Bahnhof Hall in Tirol                  ÖBB Infra / ostertag ARCHITECTS 0 Bilder
+Bahnhof Ebreichsdorf (in Planung)  2018     ÖBB Infra / ostertag ARCHITECTS 3 Bilder
+Bahnhof Hennersdorf                2015     ÖBB Infra / ostertag ARCHITECTS 2 Bilder
+Bahnhof Hennersdorf Film           2018     ÖBB Infra / ostertag ARCHITECTS 1 Bilder
+Warnung: Bild nicht gefunden – bitte in der Galerie von Hand wählen: hussl-st6n: ST6N_Familie_HIRES_snow0032
+Neues Projekt existiert schon: Art-O-Mat Plus
+Neues Projekt existiert schon: Brücke Ebenfurth – Gaussian Splat
+Felder ergänzen: ÖBB Flughafenspange                         2023     ÖBB Infra
+Felder ergänzen: Haltestelle Lauterach                        2013     ÖBB Infra / ostertag ARCHITECTS
+Felder ergänzen: Haltestelle Lauterach – Luftaufnahmen      2023     ÖBB Infra
+Felder ergänzen: Der neue Bahnhof Lienz                       2019     ÖBB Infra / ostertag ARCHITECTS
+Felder ergänzen: Der neue Bahnhof Lustenau                    2015–16 ÖBB Infra / ostertag ARCHITECTS
+Felder ergänzen: S1 Tunnel Donau-Lobau                        2016–21 ASFINAG / Geoconsult
+Felder ergänzen: APG Zentralraum Oberösterreich              2021     APG Austrian Power Grid / Geoconsult
+Felder ergänzen: Anschlussstelle Stockerau Mitte und Park-and-Ride 2022     ASFINAG und ÖBB Infra
+Felder ergänzen: Güterzentrum Wien Süd – Ausbaustufe 1    2015     ÖBB Infra / Geoconsult
+Felder ergänzen: Bio Wipptal – Zeitraffer                   2015     Bio Wipptal
+Felder ergänzen: MMG Mafraq–Ghweifat Motorway – PPP Proposal 2011     STRABAG
+Felder ergänzen: ÖSGI Jubiläums- und Freundschaftsfeier, Hofburg 2011     ÖSGI
+Neues Projekt als Entwurf: Athesia Digital Innovation Camp              2016     Athesia
+Felder ergänzen: For Forest – Zeitraffer Tag/Nacht          2019     For Forest
+Neues Projekt als Entwurf: Zeitraffer – Terenten, Neusiedler See, Peking 2012–13 frei
+Felder ergänzen: Brücke Ebenfurth – Gaussian Splat         2026     ÖBB Infra
+Übersprungen (noch nicht bestätigt): IVB – Panoramatour Regionalbahn Rum
+Übersprungen (noch nicht bestätigt): Netz Niederösterreich – Fotomontagen Strommasten
+Kunde umbenennen (Güterzentrum Wien Süd – Ausbaustufe 1): ÖBB-Infrastruktur / Geoconsult → ÖBB Infra / Geoconsult
+Kunde umbenennen (Anschlussstelle Stockerau Mitte und Park-and-Ride): ASFINAG und ÖBB-Infrastruktur → ASFINAG und ÖBB Infra
+Kunde umbenennen (Der neue Bahnhof Lustenau): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Kunde umbenennen (Haltestelle Lauterach – Luftaufnahmen): ÖBB-Infrastruktur → ÖBB Infra
+Kunde umbenennen (Der neue Bahnhof Lienz): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Kunde umbenennen (Haltestelle Lauterach): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Kunde umbenennen (ÖBB Flughafenspange): ÖBB-Infrastruktur → ÖBB Infra
+Kunde umbenennen (ÖBB Kirchberg in Tirol): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Warnung: Alter Kundenname im Seiteninhalt – bitte von Hand prüfen: ÖBB Kirchberg in Tirol (ID 3324)
+Kunde umbenennen (Bahnhof Ebreichsdorf 2023): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Warnung: Alter Kundenname im Seiteninhalt – bitte von Hand prüfen: Bahnhof Ebreichsdorf 2023 (ID 3255)
+Kunde umbenennen (ÖBB Bahnhof Hard Fussach): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Warnung: Alter Kundenname im Seiteninhalt – bitte von Hand prüfen: ÖBB Bahnhof Hard Fussach (ID 3341)
+Kunde umbenennen (ÖBB Wittmayerbrücke der Oswaldschleife): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Warnung: Alter Kundenname im Seiteninhalt – bitte von Hand prüfen: ÖBB Wittmayerbrücke der Oswaldschleife (ID 3299)
+Kunde umbenennen (ÖBB Bahnhof Hall in Tirol): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Warnung: Alter Kundenname im Seiteninhalt – bitte von Hand prüfen: ÖBB Bahnhof Hall in Tirol (ID 3306)
+Kunde umbenennen (Bahnhof Hennersdorf Film): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Kunde umbenennen (Bahnhof Hennersdorf-Fertiggestellt): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Kunde umbenennen (ÖBB Infra Wientalquerung der Verbindungsbahn): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Warnung: Alter Kundenname im Seiteninhalt – bitte von Hand prüfen: ÖBB Infra Wientalquerung der Verbindungsbahn (ID 3142)
+Kunde umbenennen (Bahnhof Münchendorf): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Kunde umbenennen (Bahnhof Ebreichsdorf (in Planung)): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Kunde umbenennen (Bahnhof Hennersdorf): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Warnung: Alter Kundenname im Seiteninhalt – bitte von Hand prüfen: Haupbahnhof Wien: Baustelle Vorplatz (ID 2771)
+Kunde umbenennen (Bahnhof Achau): ÖBB-Infrastruktur / ostertag ARCHITECTS → ÖBB Infra / ostertag ARCHITECTS
+Home – Neu 2026 (ID 3356) befüllen – Status bleibt: draft
+  Vorschau: https://www.studiobaff.com/?page_id=3356&preview=true
+Leistungen – Neu 2026 (ID 3397) befüllen – Status bleibt: draft
+  Vorschau: https://www.studiobaff.com/?page_id=3397&preview=true
+Projekte – Neu 2026 (ID 3398) befüllen – Status bleibt: draft
+  Vorschau: https://www.studiobaff.com/?page_id=3398&preview=true
+Profil – Neu 2026 (ID 3399) befüllen – Status bleibt: draft
+  Vorschau: https://www.studiobaff.com/?page_id=3399&preview=true
+Kontakt – Neu 2026 (ID 3400) befüllen – Status bleibt: draft
+  Vorschau: https://www.studiobaff.com/?page_id=3400&preview=true
+Seite „Kunden“ existiert (ID 3401) – Inhalt wird ersetzt, Status bleibt
+OK: Fertig.

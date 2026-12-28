@@ -83,7 +83,7 @@
 - Prüfformular mit Häkchen/Dropdowns: `projekte-pruefen.html`, als Artifact https://claude.ai/artifact/9sPfkaXLs9C2W5kdsG6qNH (privat); Antworten per „kopieren“ in den Chat. Checkliste: `projekte-checkliste.md`. Firmennamen geprüft (Sammlung Abschnitt F, IBV → IVB).
 - `kunden-alte-seite.md`: 121 Kunden aus „Unsere Kunden“ der alten Startseite (Bio Wipptal = Kunde, ÖSGI = Soka Gakkai, Geoconsult Wien bestätigt).
 - Kunden: Startseite zeigt Auswahl mit Link „Alle Kunden →“ (/kunden/); neue Seite „Kunden“ (setup.php Schritt 5b, Entwurf) mit 123 Namen alphabetisch, kleinere Schrift (`[sb_clients alle="1"]`). Schreibweisen-Vorschlag alt → neu in `kunden-alte-seite.md`, unsichere Namen dort markiert.
-- Prüfformular-Antworten 17.12. übernommen: 17 Projekte (4 bestätigt); Nationalpark-Karte → S1 Lobau, Pottendorfer Zeitraffer → Ebreichsdorf (setup.php `weitere`), Gossensass nicht zeigen; neu: IVB-Panoramatour, Netz-NÖ-Fotomontagen; Bahnhof Hall in setup.php.
+- Prüfformular-Antworten 17.12. übernommen: 17 Projekte (12 bestätigt); Nationalpark-Karte → S1 Lobau, Pottendorfer Zeitraffer → Ebreichsdorf (setup.php `weitere`), Gossensass nicht zeigen; neu: IVB-Panoramatour, Netz-NÖ-Fotomontagen; Bahnhof Hall in setup.php.
 - Noch offen: Panoramatouren, weitere SuperSplat-Szenen, Projekte 2024–2026 ohne Online-Medien.
 
 ## 17.12.2026 – Projekte übernommen, Startseite „erstes Kapitel“
@@ -105,7 +105,7 @@
 - Bilder: `img/lauterach.jpg` (Standbild aus Film 2023) und `img/v-lauterach.jpg` (Rendering aus Film 2013); Vorschaubild für WP: `tools/vorschaubilder/haltestelle-lauterach.jpg`. Kontaktbögen: `auswahl/lauterach.jpg`, `auswahl/lauterach23.jpg`.
 - `freie-zeitraffer`: bleibt unbestätigt, offen = „Nicht zeigen“ → setup.php legt es nicht an.
 - Prototyp: 28 Projekte, EN-Texte ergänzt.
-- Statement neu (Florian, 17.12.): „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We create images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php) Auch im Plugin studiobaff-startseite 1.1.0 (h1, title, og:title).
+- Statement neu (Florian, 17.12.): „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“ EN: „We create images for the new, the special and the hard to grasp – and make it understandable.“ (Prototyp + setup.php)
 - Nachtrag: Lauterach auf Wunsch getrennt → `haltestelle-lauterach` (2013, 3D-Animation, Film 63314440) und `haltestelle-lauterach-luft` (2023, Drohne/Fotografie, Film 813141102). Kunde des Luft-Projekts: ÖBB-Infrastruktur (bestätigt). Prototyp: 29 Projekte.
 
 ## 17.12.2026 – Showreel 2026 (in Arbeit, Branch `claude/adoring-meitner-rqybum`)
@@ -176,3 +176,182 @@
 - **Reel v3.1** (28.12.): neu Einstellung 7 „Kranaufbau“ (Footage Collection 1246854151 @86,4 s, 2,4 s, Eisele-Kran + Ballast-Lkw von oben, ohne Text).
   22 Einstellungen, 39,4 s, 8,3 / 7,0 MB in `reel/v2/`, Vorschau „Reel v3.1“. → abgenommen, **Plugin 1.3.2** enthält v3.1 (ZIP ~18 MB, getestet 1440/390, keine Fehler). Installation durch Florian, danach Cache leeren.
 - 28.12.: **Plugin 1.3.2 live** auf studiobaff.com (sb-deploy/v1/status), Startseite liefert reel-1080.mp4?v=1.3.2 mit 8 297 680 Bytes = v3.1. Deploy künftig: `./deploy.sh plugin studiobaff-startseite` (Skript auf Branch claude/beautiful-euler-nfjrq2).
+## 17.12.2026 mittags – Vimeo-Gesamtbestand, Antworten Florian (Branch claude/beautiful-euler-nfjrq2)
+- Branch `claude/amazing-gauss-dawesj` hier hineingemergt (dort ist der Hauptstand). Art-O-Mat-Screenshot neu (alle Bilder geladen, ohne schwarze Lücke, ohne heikles Archivmotiv), auch im Artifact „studiobaff – Entwurf 2026“ ersetzt.
+- Vimeo-API (Token als Network secret) liefert **280 Videos** (51 öffentlich, 136 nicht gelistet, 64 nur ich …): `vimeo-bestand-alle.md` mit automatischer Zuordnung. Florian: „nicht gelistet“ darf gezeigt werden.
+  Neue Projektkandidaten: Verbindungsbahn Bürgerinfo 2025–26 (26 Videos), Ebenfurth Ersatzbrücke 2026 (20, zum Splat-Projekt), Abbruch Brücke Werkskanal 2026, Park-and-Ride der Zukunft 2022–23 (Stockerau), APG 380-kV-Ersatzneubau 2017, Semmering-Basistunnel 2015, Donaubrücke Mauthausen 2022, ÖBB B60 Unterführung 2021, MAMUZ 2019, Mestiachala 360° 2018; unklar: W15 (Dez 2026), HFG „NS – Warum“, GA WVZ, Zeitraffer OA/NZ. Private Videos (Schule/Familie/Konzerte, SGI intern) markiert.
+- Antworten Florian eingetragen: Stockerau = Lokalaugenschein/Drohne als Vorleistung für Park-and-Ride der Zukunft; Lauterach + Fotodoku auf SmugMug (3D vs. Realität); AthesiaIC = Impulsworkshop (bestätigt); freie Zeitraffer zeigen, mit Ortsangabe (bestätigt); IVB = Panoramatour zur Linie nach Rum (Ort prüfen); Netz NÖ = Fotomontagen Strommasten für Anrainer, UVP-Vorbereitung. 16 von 18 bestätigt.
+- SmugMug: nur über lokale Sitzung mit Florians angemeldetem Browser (Vorschlag „SmugMug-Archiv durchgehen“); Showreel als eigene Sitzung vorgeschlagen.
+- Startseiten-Plugin: Überschrift wieder „Wir machen Komplexes sichtbar.“ (Florian: erster Satz war besser). Der neue Satz „Wir schaffen Bilder …“ bleibt nur als zweites Kapitel (Statement) im Prototyp/Theme. Plugin-Version 1.0.1.
+- Lead-Text: „räumliche Erfassung“ → „Spatial Capture“ auch auf Deutsch (Prototyp, setup.php, Plugin 1.0.2).
+- „Handel“ aus der Zeile „Infrastruktur · Architektur · Kultur“ entfernt (DE/EN, Prototyp, setup.php, Plugin).
+
+## 17.12.2026 mittags – Startseiten-Plugin ist live
+
+- Florian hat `studiobaff-startseite` 1.0.2 auf www.studiobaff.com installiert und aktiviert.
+- Geprüft (Desktop 1440 + Handy 390): neue Startseite wird ausgeliefert, kein Menü, Schriften laden, keine Fehler, keine 4xx, kein seitliches Scrollen.
+- Impressum `/impressum/` → 200. Datenschutz `/datenschutzerklaerung/` → 301 auf `/about-2/datenschutzerklaerung/` (funktioniert, Link könnte direkt gesetzt werden).
+- Rückweg: Plugin deaktivieren.
+
+## 17.12.2026 nachmittags – offene Projekte recherchiert (Vimeo)
+
+- Stockerau: Film 736902942 ist eine reine 4K-Drohnenaufnahme (29 s) → Leistung „Drohne, Luftaufnahmen“ als Vorschlag eingetragen (JSON + Prototyp). Bestätigung offen.
+- Athesia: Serie „AthesiaIC“ 0–10 (11 Filme, 15.03.2016). Intro-Titel: „Final Pitch Presentation – Athesia Digital Innovation Camp“, Logo „what a VENTURE“ im Bild. Titel/Text als Vorschlag, bleibt unbestätigt; Ort fehlt.
+- IVB und Netz NÖ: auf Vimeo nichts gefunden (Suche IVB, Innsbruck, Netz, EVN, Umspannwerk, Geoconsult, panorama). Braucht Angaben von Florian.
+- Logo: font-weight 300 (Helvetica Neue Light auf Mac/iOS) + antialiased, überall (Prototyp, Teaser, Plugin 1.0.3, Child Theme). Wo keine Light-Variante existiert (Windows/Arial), bleibt Regular.
+
+## 17.12.2026 – Abgleich der beiden Sitzungen (Branch claude/beautiful-euler-nfjrq2)
+- `claude/amazing-gauss-dawesj` (inkl. Logo Light, Plugin 1.0.3) hier hineingemergt. In `projekte-neu.json` gelten Florians direkte Antworten vor den Vimeo-Vorschlägen; Athesia = Titel „Athesia Digital Innovation Camp“ (aus Intro-Film) + Florians Beschreibung „Impulsworkshop“ + 11 Filme, bestätigt; Stockerau = Lokalaugenschein/Drohne als Vorleistung für „Park-and-Ride der Zukunft“, Kategorien infrastruktur+photo; freie Zeitraffer bestätigt (mit Ort).
+- **Für die andere Sitzung:** bitte diesen Branch (`claude/beautiful-euler-nfjrq2`) vor der nächsten Änderung an `projekte-neu.json` hineinmergen – sonst gehen Florians Antworten von 17.12. mittags verloren.
+- Logo unter Windows: Helvetica Light fehlt dort (Arial Regular). Getesteter Vorschlag, nicht übernommen: Fallback `"Inter Tight"` mit Gewicht 300 vor Arial (Google-Font-Link um 300 erweitern; Plugin-Schriftdatei deckt nur 400–600 ab).
+- Haus-Symbol (Linien-Icon, 22 px) vor dem Logo: Prototyp, Teaser, Plugin, Child Theme (Salient-Header per CSS-Maske `#header-outer #logo::before`). Florian wollte es ausdrücklich.
+- Fußzeile kleiner: 12 px, Padding 12/14 px (Plugin 1.0.4, Teaser, Prototyp).
+
+## 17.12.2026 – Startseiten-Plugin 1.1.0: Update über REST
+
+- Live lief nach Florians Upload noch 1.0.2 (auch ungecacht) → Upload hat die Version nicht ersetzt.
+- 1.1.0: CSS und Body als eingebaute Fassung + Einstellungen `sb_startseite_title|desc|css|body` (show_in_rest, nur manage_options). Leer = eingebaut. Platzhalter {{home}} {{assets}} {{v}} {{email}}. Meta `generator` zeigt die Version.
+- Lokal getestet: Standard-Ausgabe = 1.0.4 (Haus-Symbol, Light-Logo, kleine Fußzeile); REST-Update mit Anwendungspasswort ändert Titel/CSS/Body; Zurücksetzen auf leer funktioniert; ohne Login 401.
+- Nächster Schritt: Florian installiert 1.1.0 (Version ersetzen!), legt Anwendungspasswort an, hinterlegt es per sicherem Formular für Host www.studiobaff.com (Basic Auth). Danach spielt Claude Änderungen selbst ein.
+- SSH/SFTP (studiobaff.com:22, FTP 21) ist aus dieser Umgebung nicht erreichbar (connection refused); Zugangsdaten dafür lassen sich hier auch nicht sicher hinterlegen.
+- Live-Test: Anmeldung per Anwendungspasswort scheitert – auch absichtlich falsche Basic-Auth-Daten ergeben `rest_not_logged_in` statt `invalid_username` → der Server (nginx/PHP) gibt den Header „Authorization“ nicht an WordPress weiter.
+- 1.1.1: Ersatz-Header `X-Sb-Auth: benutzer:anwendungspasswort` (auch „Basic <base64>“), nur für REST-Anfragen, geprüft mit `wp_authenticate_application_password`. Lokal getestet: richtig → Zugriff, falsch/ohne → 401.
+- Danach Zugangsdaten neu im sicheren Formular hinterlegen: Host www.studiobaff.com, Header `X-Sb-Auth`, ohne Präfix, Wert `benutzer:anwendungspasswort`.
+- 17.12.: Zugang über X-Sb-Auth funktioniert live (GET /wp/v2/settings liefert sb_startseite_*). Alle vier Werte leer = eingebaute Fassung 1.1.1.
+
+## 17.12.2026 – Einrichtung der ganzen Website vorbereitet
+
+- Plan (Florian: „Ja vorbereiten“): Backup + Updates → Florian lädt `studiobaff-child.zip` (NICHT aktivieren) und `studiobaff-startseite.zip` 1.2.0 hoch → Claude Probelauf → nach OK „schreiben“ (alles Entwurf) → Florian prüft in Live-Vorschau → Theme aktivieren, Plugin zurücknehmen.
+- Plugin 1.2.0: REST-Route `POST /wp-json/sb-startseite/v1/setup` (`args`: schreiben, alle) führt `tools/setup.php` des Child Themes aus; WP-CLI-Ersatz in `includes/wp-cli-shim.php` sammelt das Protokoll. Lokal getestet (Probelauf 82 Zeilen, ohne Login 401).
+- Risiko: Schreiblauf lädt Vorschaubilder → bei kurzem PHP/nginx-Timeout ggf. mehrmals ausführen (setup.php überspringt Vorhandenes).
+
+## 17.12.2026 nachmittags – Schreiblauf live ausgeführt
+
+- Florian: „Ohne Backup starten“. Schreiblauf über `POST /wp-json/sb-startseite/v1/setup` mit `schreiben`: 37 s, ohne Fehler. Protokoll: `schreiblauf-live-2026-12-17.txt`.
+- Angelegt: 4 Kategorien (2 umbenannt), 16 Projekte als Entwurf, Seiten-Entwürfe 3356 (Home), 3397 Leistungen, 3398 Projekte, 3399 Profil, 3400 Kontakt – Neu 2026, 3401 Kunden.
+- Achtung: Es gab schon ältere Entwürfe „Leistungen – Neu 2026“ (3357) und „Profil – Neu 2026“ (3358) ohne `_sb_setup`-Markierung → jetzt doppelt. Nicht gelöscht; Florian entscheiden lassen.
+- Danach Florian: „ÖBB Infra nicht länger“ → Kundenname überall „ÖBB Infra“ statt „ÖBB-Infrastruktur“ (setup.php inkl. Umbenennungsregel 4c, JSON, Shortcode-Doku, Prototyp, Sammlung, Checkliste). Live braucht das: Theme-Zip neu hochladen (ersetzen) + Schreiblauf nochmal.
+- Offen aus dem Lauf: alter Kundenname im Text von 7 Projekten (IDs 3324, 3255, 3341, 3299, 3306, 3142, 2771); Hussl-Bild „ST6N_Familie_HIRES_snow0032“ fehlt.
+## 2026-12-17 – Logo auch unter Windows dünn (Branch claude/beautiful-euler-nfjrq2)
+- Logo-Schrift jetzt `"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif`, Stärke 300. Ohne Helvetica (Windows, Android) greift Inter Tight Light.
+- Die vorhandene `InterTight.woff2` ist die variable Google-Datei (byte-gleich), deckt also 300–600 ab; nur die `@font-face`-Angaben wurden auf `300 600` erweitert (fonts.css, Plugin).
+- Geändert: index.html, teaser.html, studiobaff-child (fonts.css, studiobaff.css `--sb-logo`, page-teaser.php), Plugin studiobaff-startseite.php.
+- Versionen: Plugin 1.1.2, Child-Theme 1.1.2; beide ZIPs neu gebaut. **Live erst nach Plugin-Update** (ZIP hochladen; oder sb_startseite_css per REST, falls eigenes CSS gesetzt ist – dann dort `.logo`-Schrift und `@font-face` ebenso anpassen).
+- Entwurf-Artifact (3WDGaiB6NfKhz7XnNDnBRk) ebenfalls aktualisiert.
+- Andere Sitzung (claude/amazing-gauss-dawesj): bitte diesen Branch mergen, bevor Logo/Plugin weiter geändert werden.
+
+## 17.12.2026 – Merge mit claude/beautiful-euler-nfjrq2
+
+- Projektdaten aus der anderen Sitzung übernommen (Florians spätere Antworten: freie Zeitraffer jetzt bestätigt „benannt nach dem Ort“, Athesia bestätigt, IVB Rum, Netz NÖ Strommasten, Stockerau „Lokalaugenschein, Drohnenaufnahmen“), danach überall „ÖBB Infra“.
+- Plugin 1.2.1 = 1.2.0 (REST-Setup) + 1.1.2 (Logo Inter Tight Light). Child Theme 1.1.3 = 1.1.2 + ÖBB Infra.
+- Hinweis: Projekte, die im Schreiblauf schon angelegt wurden, behalten ihre Felder (setup.php überschreibt nur den Kundennamen). Geänderte Texte/Leistungen (z. B. Stockerau) müssen dort nachgezogen werden.
+- Zweiter Schreiblauf (Theme 1.1.3, Plugin 1.2.1): 50 s, ohne Fehler. Neu: Athesia, Zeitraffer – Terenten, Neusiedler See, Peking. Alle Kundennamen auf „ÖBB Infra …“ umgestellt (live auch bei veröffentlichten Projekten). Kunden-Seite 3401 aktualisiert. Protokoll: `schreiblauf2-live-2026-12-17.txt`.
+- Kategorie-Zeilen „X → X“ sind wirkungslos (HTML-Entity-Vergleich), unkritisch.
+- Noch nicht nachgezogen (setup.php lässt Felder bestehender Projekte stehen): Stockerau Leistung/Text, Lauterach Leistung, IVB/Netz NÖ (unbestätigt).
+- Alte Entwürfe 3357 (Leistungen – Neu 2026) und 3358 (Profil – Neu 2026, beide vom 22.07.2026, WPBakery) auf Florians Wunsch in den Papierkorb verschoben (30 Tage wiederherstellbar).
+
+## 17.12.2026 – Check nach Updates (WordPress 7.2)
+
+- WordPress 7.2, Salient 18.5.0, WPBakery 9.0.1.1, alle Plugins aktiv. Startseite (Plugin 1.2.1), /projekte/, /contact/, /impressum/, Datenschutz: 200, keine JS-Fehler, keine 4xx, kein seitliches Scrollen (1440/390). REST-Zugang ok.
+- Bestehend, nicht durch Update verursacht: Borlabs blockiert Google Fonts (Source Sans Pro, Open Sans) bis zur Einwilligung → ohne Einwilligung Ersatzschrift (Serif). Erledigt sich mit dem Child Theme (Schriften lokal).
+- Neues inaktives Theme „ipsum“ 1.0 auf dem Server (nicht von uns).
+- Schriften lokal (alte Salient-Seiten): Plugin „Local Google Fonts“ (wordpress.org, slug local-google-fonts, 0.25.0) – ersetzt die per wp_enqueue_style geladenen Google-Fonts durch lokale Kopien; Option „Auto Load“ (`local_google_fonts[auto_load]`) lädt neue Schriften automatisch. Installation per REST durch Claude wurde von der Sicherheitsprüfung blockiert → Florian installiert selbst, Claude prüft danach live (keine fonts.googleapis-Links mehr, Source Sans Pro geladen).
+- Local Google Fonts aktiv (Auto Load): /projekte/ lädt Source Sans Pro und Open Sans aus wp-content/uploads/fonts/, keine Anfragen an Google mehr, Schrift auch ohne Cookie-Einwilligung korrekt (geprüft 17.12.).
+
+## 17.12.2026 abends – Vorschau-Feedback, Menü, Umschalt-Plan
+
+- Florian in der Theme-Vorschau: „sichtbar.“ in falscher Schrift → Salient setzt `body em, body i` auf Source Sans Pro 300 italic (dynamic styles). Theme 1.1.4: `html body :is(.sb,.sb-slide,.sb-hero,.sb-pg,.sb-ctpage,.sb-teaser) :is(em,i){font-family:inherit;font-weight:inherit}` – lokal mit simulierter Salient-Regel geprüft.
+- Menü „Hauptmenü – Neu 2026“ (ID 151) per REST angelegt, NICHT zugewiesen: Leistungen /leistungen/, Projekte /projekte/, Profil /profil/, Kontakt /contact/ (Items 3415–3418, eigene Links auf die späteren Adressen).
+- Umschalt-Plan (erst auf Florians Go, alles per REST außer Theme-Aktivierung):
+  1. Florian aktiviert studiobaff-child (Design → Themes).
+  2. Alte Seiten 2825 leistungen, 2748 projekte, 2922 profil, 2092 contact → Slug `-alt`, Status Entwurf.
+  3. Neue Seiten 3397/3398/3399/3400 → Titel ohne „– Neu 2026“, Slugs leistungen/projekte/profil/contact, veröffentlichen; 3356 als Startseite (`page_on_front`), Kunden 3401 veröffentlichen.
+  4. Menü 151 der Position top_nav zuweisen.
+  5. Startseiten-Plugin deaktivieren lassen (Florian) bzw. Werte leeren.
+  6. Projekte mit Florians neueren Angaben nachziehen (Meta per REST, sobald Theme aktiv).
+
+## 17.12.2026 abends – UMGESCHALTET
+
+- Florian hat studiobaff-child 1.1.4 aktiviert. Danach per REST: alte Seiten 2825/2748/2922/2092 → Entwurf, Slug `…-alt`; neue Seiten 3397 /leistungen/, 3398 /projekte/, 3399 /profil/, 3400 /contact/, 3401 /kunden/ veröffentlicht (Titel ohne „– Neu 2026“); 3356 „Home“ veröffentlicht (Slug home-2, weil „home“ belegt) und als Startseite gesetzt (vorher page_on_front 2129); Menü 151 → top_nav (vorher Menü 87).
+- Geprüft 1440/390: alle Unterseiten 200, neues Menü, keine JS-Fehler, keine 4xx, kein seitliches Scrollen. Projektverzeichnis zeigt 19 veröffentlichte Projekte – die 18 neuen sind noch Entwürfe.
+- Startseite wird weiterhin vom Plugin ausgeliefert, bis Florian es deaktiviert.
+- Rückweg: Salient aktivieren, Seiten-Slugs/Status zurück (siehe oben), page_on_front 2129, Menü 87 → top_nav.
+- Offen: neue Projekte veröffentlichen (Florian fragen), Logo-Text zeigt Website-Titel „studiobaff.com“.
+
+## 17.12.2026 – nach der Umschaltung
+
+- 17 neue Projekte veröffentlicht (live 36 Projekte, /projekte/ zeigt alle 36).
+- Live-Titel zurückgesetzt: „Bio Wipptal Kräutergärten“ und „ÖSGI Jubiläum, Hofburg“ (JSON angepasst).
+- Bereichszeile jetzt „Infrastruktur · Architektur · Kultur · Design · Web“ (Home 3356 live, Plugin, setup.php, Prototyp DE/EN).
+- Telefon: Mobilnummer +43 699 1760 0606 (tel:+4369917600606) statt +43 1 952 1930.
+  Live geändert: Kontakt 3400 (Attribut telefon im sb_contact), Impressum 3182 (Tel; Fax unverändert).
+  Kopf/Fußzeile (Salient-Optionen) hatte schon die Mobilnummer.
+- Neue Zips: Theme 1.1.5 (Telefon-Default, Teaser), Plugin 1.2.2 (Bereichszeile, Telefon).
+- Offen: Startseiten-Plugin deaktivieren → neue Home 3356 erscheint; danach WP-Optimize-Cache leeren.
+- Startseiten-Plugin deaktiviert (17.12.) → neue Home 3356 live, geprüft 1440/390, keine Fehler.
+- Live entdeckt: In Salient ist „Boxed Layout“ aktiv (#boxed 90 % Breite, grauer Rand). Theme 1.1.6 neutralisiert das per CSS
+  (randlos, weiß) und lässt die Bereichszeile nicht mehr umbrechen (.sb-info max-width:none). Alternativ in Salient → Layout „Boxed“ ausschalten.
+- 18.12.: Theme 1.1.6 live, geprüft ohne Test-CSS: randlos, weiß, Bereichszeile einzeilig, kein Überlauf (Home, Projekte, Kontakt).
+- Theme 1.1.7: nur screenshot.png (1200×900, Startseite) als Vorschaubild unter Design → Themes.
+- Logo bleibt „studiobaff.com“ (Entscheidung Florian 18.12.).
+- 18.12.: Schriftvergleich als Entwurf Seite 3455 (A Instrument Serif, B Cheltenham, C Recife, D Forma DJR, E Franklin, F Chelt.+Franklin).
+  Cheltenham ist NICHT im Adobe-Fonts-Abo (nur Kauf, z. B. MyFonts). Entscheidung Florian: E · Franklin Gothic URW.
+- Theme 1.1.8: Überschriften (--sb-serif) in Franklin Gothic URW über Adobe-Webprojekt eqg1ieu (use.typekit.net), Text bleibt Inter Tight.
+  Zurück zu Instrument Serif: theme_mod sb_adobe_kit = '' setzen. Datenschutzerklärung + Borlabs um Adobe Fonts ergänzen.
+- Datenschutz 3043: Abschnitt „Typekit“ → „Adobe Fonts“ (DPF statt Privacy Shield), „Google Fonts“ → „Lokal eingebundene Schriftarten“. Vorher-Stand: backup-datenschutz-3043-vor-2026-12-18.json.
+- 18.12.: Theme 1.1.8 live geprüft: Franklin normal+kursiv lädt (auch vor Cookie-Zustimmung, Borlabs blockt nicht), kein Überlauf, keine JS-Fehler. Menü noch Salient/Source Sans Pro.
+- Theme 1.1.9: Menü (Desktop + Mobil) in Franklin; Überschriften enger (letter-spacing -.03/-.035em, word-spacing -.04/-.07em), Florian: „sehr lose“.
+- Theme 1.2.0: Handy-Menü (Salient Off-Canvas) schwarz #111, weiße Franklin 32–44px, weißes X.
+
+## 18.12.2026 – Deploy ohne ZIP-Hochladen
+- Neues Plugin `studiobaff-deploy` 1.0.0: REST-Route sb-deploy/v1/install (nur Admin, nur Slugs studiobaff-child, studiobaff-startseite, studiobaff-deploy),
+  prüft ZIP-Pfade, installiert per Theme_/Plugin_Upgrader mit overwrite, aktiviert optional, leert WP-Optimize-Cache. Auch /status und /flush.
+- `./deploy.sh theme` bzw. `./deploy.sh plugin studiobaff-startseite` im Repo-Root.
+- Lokal getestet (Theme 0.9.9 → 1.2.0, Plugin, Ablehnung fremder Slugs, 401 ohne Anmeldung).
+  ACHTUNG lokaler Test: Plugins/Themes in der Test-WP sind Symlinks ins Repo – Upgrader löscht durch den Link! Nur mit Kopien testen.
+- SSH/SFTP (Port 22) ist von der Claude-Umgebung aus weiterhin „connection refused“.
+- 18.12.: Deploy-Plugin live aktiv. Theme 1.2.0 erstmals selbst per ./deploy.sh eingespielt (37 s inkl. Cache leeren), live geprüft.
+- 18.12.: Florian hat Franklin Gothic URW aus dem Adobe-Projekt entfernt → Theme 1.2.1 nutzt "franklin-gothic" (ATF Book 400/Italic), selbst deployt + geprüft.
+- Theme 1.2.2: Überschriften + Menü in "franklin-gothic-condensed" (ATF, Book 400 + Italic), selbst deployt, geprüft 1440/390.
+- Theme 1.2.3: kursive Wörter in Überschriften (em/i in h1–h3, z. B. „sichtbar.“) in Demi 600, Rest Book 400 – Florian: Variante B.
+- Theme 1.2.4–1.2.6: Betonung (em) auch im Statement/Zitat (.sb-state p, .sb-cl p) in Demi 600; dort Buchstaben enger (-.03em), Wortabstand normal.
+
+## 2026-12-18 – Statement „Neues, Spezielles und schwer Fassbares“ kursiv statt grau (live)
+- Florian: gleiche Schriftfarbe, aber kursiv. Live direkt per REST geändert: Home 3356, im `[sb_statement]` `<span>` → `<em>` (Theme 1.1.9 setzt `.sb em` kursiv, Farbe erbt). Kein Theme-Upload nötig.
+- Backup vorher: `backup-home-3356-vor-kursiv-2026-12-18.json`. Geprüft live: em kursiv, weiß wie der Rest.
+- Quellen nachgezogen: setup.php (Slide Haltung) und Prototyp index.html nutzen `<em>`.
+- EN (nur Prototyp/Entwurf-Artifact, live gibt es keine englische Seite): Wörterbuch-Eintrag ebenfalls mit `<em>` → „the new, the special and the hard to grasp“ kursiv, weiß. Geprüft mit EN-Umschalter.
+
+## 2026-12-28 – Mehrsprachig mit Polylang: Englisch live (Theme 1.3.0)
+- Polylang 3.9.3 per REST installiert. Polylang hatte beim Aktivieren selbst en_US als Standard angelegt (Deutsch unter /de/) –
+  repariert: **Deutsch (de_AT) = Standard ohne Präfix**, Englisch en_GB unter **/en/**. `/de/` leitet auf `/` um.
+- Live: /en/ (Home), /en/services/, /en/projects/, /en/profile/, /en/contact-us/, /en/clients/, /en/imprint/ + alle 36 Projekte
+  (/en/portfolio/<englischer-slug>/), 10 englische Projektbereiche, Menü „Main menu – EN 2026“ (ID 266), Sprachumschalter (Dropdown „DE/EN“)
+  in beiden Hauptmenüs, englische Fußzeile (Datenschutz + AGB verlinken bewusst auf die deutschen Fassungen – Rechtstexte nicht maschinell übersetzt).
+- Mechanik:
+  - `studiobaff-child/lang/<sprache>.json` = alle Texte einer Sprache (UI-Strings, Bildunterschriften/Credits, Seiten-Inhalte als Shortcodes,
+    Projekt-Titel/Leistung/Beschreibung/Claim/Kunde, Bereiche, Menü, Fußzeile). Links: `{page:3397}`, Kundenliste: `{clients:3401}` (aus der DE-Seite).
+  - `tools/polylang.php` gleicht ab, Aufruf `POST /wp-json/sb/v1/polylang` (Probelauf) bzw. `?schreiben=1` (`&sprache=xx` optional). Wiederholbar.
+  - `inc/polylang.php`: Portfolio + project-type übersetzbar, Sync nur sprachneutraler Felder (Jahr, Galerie, Video, Link, Featured, Bild …),
+    Fußzeile je Sprache, REST-Route. `sb_t()`/`sb_tx()` in helpers.php lesen lang/xx.json.
+  - Polylang-Optionen: hide_default, force_lang=1 (Verzeichnis), redirect_lang=true (sonst /en/home-en/), browser=false, media_support=false.
+- WICHTIG für Änderungen: Deutsche Seiten/Projekte ändern sich NICHT automatisch in den anderen Sprachen (außer Galerie/Jahr/Video usw.).
+  Texte in lang/xx.json nachziehen und Abgleich laufen lassen. Neue DE-Projekte (setup.php-Import) bekommen beim nächsten Abgleich Sprache de
+  + Übersetzung (ohne Eintrag in der JSON mit deutschem Text).
+- Backup vorher: `studiobaff-redesign/backup-vor-polylang-2026-12-28/` (Seiten, Projekte, Menü, Bereiche).
+- Panne beim ersten Lauf (Abbruch am Ende → zweiter Lauf legte Dubletten an): erste Garnitur (Seiten 3468–3474, Projekte 3482–3517) gelöscht,
+  verknüpfte Garnitur (Seiten 3524–3530, Projekte 3538–3571) auf saubere Slugs umbenannt. Fehler werden jetzt im REST-Ergebnis gemeldet.
+- **Nächster Schritt (Florian, 28.12.):** weitere Sprachen für Kunden in Europa/Norwegen/Japan – insgesamt 12:
+  de, en + cs, hu, it, sk, fr, ja, no (Norwegisch Bokmål nb_NO, Pfad /no/), nl, es, pt. Pro Sprache eine lang/xx.json nach Muster en.json,
+  dann `?schreiben=1&sprache=xx`. Übersetzungen vor dem Livegang von Muttersprachlern gegenlesen lassen. Japanisch: Franklin Gothic hat keine
+  japanischen Zeichen → Systemschrift als Fallback prüfen.
+- 28.12. **Alle 12 Sprachen live (Theme 1.3.1):** de (/), en, cs, hu, it, sk, fr, ja, no, nl, es, pt – je 7 Seiten, 36 Projekte, Bereiche, Menü, Fußzeile,
+  Umschalter (Dropdown mit Kürzeln). Im Browser geprüft (Startseite, Verzeichnis 36 Zeilen, Projektseite, Fußzeile je Sprache).
+  Übersetzt maschinell (Quelle i18n-de-quelle.json, Regeln i18n-anleitung.md); offene Begriffe für Muttersprachler: i18n-gegenlesen.md.
+  Projekt-Slug optional per Feld "s" (Japanisch). Japanisch-CSS: keine Kursive, normale Laufweite, Umbruch nach Wortgruppen.
+  Hinweis: Der Schreiblauf für eine ganze Sprache dauert lange; bricht die Antwort ab (nginx-Fehlerseite), einfach Probelauf prüfen und ggf. wiederholen.
+- 28.12. **Gegenlese-Formular** (Artifact „Translation review – studiobaff.com“, https://claude.ai/artifact/HPcgj1vvWZdAgbCujvURpM, privat bis Florian teilt):
+  Oberfläche englisch, pro Sprache 241 Texte (DE + EN-Referenz + Übersetzung), OK/Korrektur/Notiz, Entwurf bleibt im Browser.
+  „Submit“ speichert in db-Sammlung `reviews` (nur wer Bearbeiten/Contributor-Recht hat – externe Gegenleser ggf. als Editor einladen),
+  sonst „Copy result“ per Mail an office@. Übernahme: `python3 studiobaff-redesign/gegenlesen-formular/anwenden.py ergebnis.json`,
+  dann deploy + Abgleich je Sprache. Quellen des Formulars: studiobaff-redesign/gegenlesen-formular/ (data-xx.json neu erzeugen, wenn lang/*.json sich ändert).

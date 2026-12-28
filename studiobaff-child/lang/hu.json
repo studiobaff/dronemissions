@@ -1,0 +1,311 @@
+{
+ "locale": "hu_HU",
+ "name": "Magyar",
+ "flag": "hu",
+ "order": 3,
+ "short": "HU",
+ "strings": {
+  "Projekte": "projekt",
+  "Projektverzeichnis": "Projektjegyzék",
+  "Alle": "Összes",
+  "Jahr": "Év",
+  "Kunde": "Ügyfél",
+  "Leistung": "Szolgáltatás",
+  "Bereich": "Terület",
+  "Bilder": "Képek",
+  "← Verzeichnis": "← Jegyzék",
+  "Vorheriges": "Előző",
+  "Nächstes": "Következő",
+  "Nächstes Projekt": "Következő projekt",
+  "Live ansehen ↗": "Megtekintés élőben ↗",
+  "Interaktiv ansehen": "Interaktív nézet",
+  "Alle Projekte →": "Összes projekt →",
+  "Alle Kunden →": "Összes ügyfél →",
+  "Kunden": "ügyfél",
+  "Projekte filtern": "Projektek szűrése",
+  "Vorheriges Projekt": "Előző projekt",
+  "Nächstes Projekt (Taste)": "Következő projekt",
+  "Adresse": "Cím",
+  "Telefon": "Telefon",
+  "Kapitel": "Fejezetek",
+  "Bereiche": "terület",
+  "Projektnavigation": "Projektnavigáció",
+  "Auswahl": "Válogatás",
+  "Film": "Film",
+  "Neuer Bahnsteig mit Holzdach": "Új peron fa tetővel",
+  "Verkaufsraum als 360°-Panorama": "Az eladótér 360°-os panorámában",
+  "Neues Stationsgebäude": "Új állomásépület",
+  "Verlängerte Brücke mit zusätzlichem Gleis": "Meghosszabbított híd új vágánnyal",
+  "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft": "Vasútállomás, buszpályaudvar és P+R parkoló a levegőből",
+  "Neue Brücke, in die Fotografie des Bestands montiert": "Az új híd a meglévő állapot fotójába montírozva",
+  "Radboxen am Zugang": "Kerékpártárolók a bejáratnál",
+  "Bahnhofsgebäude mit Bahnsteigdach": "Állomásépület peronfedéssel",
+  "Vorplatz und Zugang": "Állomás előtti tér és bejárat",
+  "Bahnsteigdach und Vorplatz": "Peronfedés és állomás előtti tér",
+  "Webshop auf Desktop und Smartphone": "Webshop asztali gépen és okostelefonon",
+  "Standbild aus dem Projektfilm": "Állókép a projektfilmből",
+  "Bahnhof Hennersdorf bei Nacht": "Hennersdorf állomás éjszaka",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof Achau Studie Optimierung Bahnhöfe 2013 Variante Vorplatz abgesenkt": "A Pottendorfi vonal kétvágányúsítása – Achau állomás, állomásoptimalizálási tanulmány 2013, süllyesztett előteres változat",
+  "Planungsvisualisierung": "Tervezési vizualizáció",
+  "Planungsvisualisierung 2018": "Tervezési vizualizáció, 2018",
+  "Vorplatz": "Állomás előtti tér",
+  "Bahnsteig": "Peron",
+  "ST6N und ST6N junior": "ST6N és ST6N junior",
+  "Motiv der Plakatserie": "A plakátsorozat egyik motívuma",
+  "3D-Visualisierung: studiobaff": "3D-vizualizáció: studiobaff",
+  "360°: studiobaff": "360°: studiobaff",
+  "Drohne: studiobaff": "Drón: studiobaff",
+  "Fotomontage: studiobaff": "Fotómontázs: studiobaff",
+  "Fotografie: studiobaff": "Fotó: studiobaff",
+  "Webdesign & Umsetzung: studiobaff": "Webdesign & fejlesztés: studiobaff",
+  "Film: studiobaff": "Film: studiobaff",
+  "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Termékvizualizáció: studiobaff · Gyártó: Hussl",
+  "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Ügynökség: Jung von Matt",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "A Pottendorfi vonal kétvágányúsítása – Achau állomás, állomásoptimalizálási tanulmány 2013, süllyesztett előteres változat"
+ },
+ "footer": "studiobaff.com OG | <a href=\"{imprint}\">Impresszum</a> | <a href=\"{privacy}\">Adatvédelmi tájékoztató (német nyelven)</a> | <a href=\"{contact}\">Kapcsolat</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Általános szerződési feltételek (német nyelven)</a>",
+ "menu": {
+  "name": "Main menu – HU 2026",
+  "items": [
+   [
+    "Szolgáltatások",
+    3397
+   ],
+   [
+    "Projektek",
+    3398
+   ],
+   [
+    "Profil",
+    3399
+   ],
+   [
+    "Kapcsolat",
+    3400
+   ]
+  ]
+ },
+ "terms": {
+  "spatial": "360° & spatial",
+  "3d": "3D & animáció",
+  "architektur": "Építészet",
+  "event": "Rendezvények & élő közvetítés",
+  "photo": "Fotó & drón",
+  "design": "Grafikai tervezés",
+  "health": "Egészségügy",
+  "infrastruktur": "Infrastruktúra",
+  "pr": "Public relations",
+  "web": "Web & alkalmazások"
+ },
+ "pages": {
+  "3356": {
+   "title": "Kezdőlap",
+   "slug": "home-hu",
+   "content": "[sb_slide name=\"Kezdőlap\"][sb_hero bild=\"3156\" lead=\"Fotó, 3D, film, spatial capture és digitális alkalmazások – olyan projektekhez, amelyeket el kell magyarázni.\" info=\"Infrastruktúra · Építészet · Kultúra · Design · Web<br>Több mint 25 éve, Bécsben\"]A bonyolultat <em>láthatóvá</em> tesszük.[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Szemlélet\" ton=\"schwarz\"][sb_statement]Képeket alkotunk <em>az újról, a különlegesről és a nehezen megfoghatóról</em> – és érthetővé tesszük.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Szolgáltatások\"][sb_teaser titel=\"Amit csinálunk\" link=\"{page:3397}\" rechts=\"Összes szolgáltatás →\"]\nInfrastruktúra & közterek\nFotó, videó & drón\nSpatial capture & 360°\n3D-vizualizáció & animáció\nWebalkalmazások, weboldalak & webshopok\nGrafika & tipográfia\nKommunikáció & koncepció\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Munkák\" ton=\"grau\"][sb_featured titel=\"Válogatott munkák\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Kapcsolat\" ton=\"akzent\"][sb_contact titel=\"Szeretné <em>láthatóvá</em> tenni projektjét?\" button=\"Kapcsolatfelvétel →\" link=\"{page:3400}\" ton=\"akzent\"]Segítünk komplex projekteket elmagyarázni, dokumentálni, vizualizálni és digitálisan hozzáférhetővé tenni.[/sb_contact][/sb_slide]"
+  },
+  "3397": {
+   "title": "Szolgáltatások",
+   "slug": "szolgaltatasok-hu",
+   "content": "[sb_pagetitle intro=\"Hét terület, egy cél: érthetővé tenni a projekteket – az első renderképtől a megnyitó légifelvételéig.\"]Szolgáltatások[/sb_pagetitle]\n\n[sb_services titel=\"\"]\nInfrastruktúra & közterek | Vasútállomások, nyomvonalak, hidak, utak, távvezetékek. Vizuálisan támogatjuk a környezeti hatásvizsgálati (KHV) eljárásokat, tervkiállításokat és lakossági részvételt alakítunk ki. | 3302\nFotó, videó & drón | Építészet, építkezések, termékek, légifelvételek, rendezvények és élő közvetítések. | 3298\nSpatial capture & 360° | Panorámák – a levegőből is –, fotogrammetria, Gaussian splatek, előtte–utána összehasonlítások. | 3334\n3D-vizualizáció & animáció | Renderképek és filmek projektekről, még mielőtt megépülnének. | 3348\nWebalkalmazások, weboldalak & webshopok | Múzeumi alkalmazások, MI-alkalmazások, webshopok – fejlesztés és üzemeltetés. | 3224\nGrafika & tipográfia | Plakátok, logók, arculatok. Innen indultunk. | 756\nKommunikáció & koncepció | Tartalmak rendszerezése, történetek megtalálása, a bonyolult érthetővé tétele. | 3097\n[/sb_services]"
+  },
+  "3398": {
+   "title": "Projektek",
+   "slug": "projektek-hu",
+   "content": "[sb_pagetitle]Projektek[/sb_pagetitle]\n\n[sb_index titel=\"Projektjegyzék\"]\n\n[sb_clients titel=\"Megbízóink\" link=\"{page:3401}\"]{clients:3398}[/sb_clients]"
+  },
+  "3399": {
+   "title": "Profil",
+   "slug": "profil-hu",
+   "content": "[sb_pagetitle]Profil[/sb_pagetitle]\n\n[sb_profile titel=\"\" zahl=\"25+\" label=\"év projekttapasztalat\"]\nA studiobaff egy kis bécsi stúdió. A grafika, a tipográfia és az építészeti vizualizáció felől érkeztünk – ma elsősorban infrastrukturális projekteket kísérünk, az első renderképtől a megnyitó légifelvételéig.\n\nEmellett fotózás, 360°-os terek és digitális alkalmazások – legutóbb egy MI-alkalmazás egy múzeum számára. Egy csapat, egy kapcsolattartó, a koncepciótól a megvalósításig.\n[/sb_profile]"
+  },
+  "3400": {
+   "title": "Kapcsolat",
+   "slug": "kapcsolat-hu",
+   "content": "[sb_contact titel=\"Szeretné <em>láthatóvá</em> tenni projektjét?\" button=\"\" ton=\"akzent\" adresse=\"ja\" anschrift=\"studiobaff.com OG<br>Gentzgasse 6/17<br>1180 Bécs, Ausztria\" telefon=\"+43 699 1760 0606\"]Segítünk komplex projekteket elmagyarázni, dokumentálni, vizualizálni és digitálisan hozzáférhetővé tenni.[/sb_contact]"
+  },
+  "3401": {
+   "title": "Ügyfelek",
+   "slug": "ugyfelek-hu",
+   "content": "[sb_clients titel=\"Ügyfelek\" alle=\"1\"]{clients:3401}[/sb_clients]\n\n[sb_contact titel=\"Szeretné <em>láthatóvá</em> tenni projektjét?\" button=\"Kapcsolatfelvétel →\" link=\"{page:3400}\"]Segítünk komplex projekteket elmagyarázni, dokumentálni, vizualizálni és digitálisan hozzáférhetővé tenni.[/sb_contact]"
+  },
+  "3182": {
+   "title": "Impresszum",
+   "slug": "impresszum-hu",
+   "content": "Impresszum:\n\n<strong>studiobaff.com OG</strong>\nGentzgasse 6/17\n1180 Bécs\nAusztria\n\nKözösségi adószám: ATU71710446\nCégjegyzékszám: FN461930i\n\n<b>Telefon</b>: <a href=\"tel:+4369917600606\">+43 699 1760 0606</a>\n<b>Fax</b>: +43 (1)952 1930 9\n\n<b>E-mail</b>: <a href=\"mailto:office@studiobaff.com\">office@studiobaff.com</a>"
+  }
+ },
+ "projects": {
+  "freie-zeitraffer": {
+   "t": "Timelapse – Terenten, Fertő tó, Peking",
+   "l": "Timelapse, film",
+   "x": "Szabad munkák, a helyszínről elnevezve: napfelkelte Terentenben (Dél-Tirol), Fertő tó, tajcsi egy pekingi parkban.",
+   "k": "Szabad munka"
+  },
+  "athesia-ic-10-award": {
+   "t": "Athesia Digital Innovation Camp",
+   "l": "Rendezvényfilm",
+   "x": "Indító workshop az Athesia számára a digitális világba való belépéshez: a meghívott csapatok kidolgozták elképzeléseiket. Film a döntőről pitch-prezentációkkal és díjátadóval – tizenegy film az introtól a díjátadó ünnepségig."
+  },
+  "forforest-zeitraffer": {
+   "t": "For Forest – timelapse nappal/éjszaka",
+   "l": "Timelapse"
+  },
+  "oesgi-feier-hofburg": {
+   "t": "ÖSGI-jubileum, Hofburg",
+   "l": "Rendezvényfilm, többkamerás",
+   "x": "„Every winter turns into spring” – jubileumi ünnepség 2011. június 25-én a bécsi Hofburgban, a teljes program felvétele."
+  },
+  "mmg-mafraq-ghweifat-motorway": {
+   "t": "MMG Mafraq–Ghweifat Motorway – PPP-ajánlat",
+   "l": "3D-animáció",
+   "x": "3D-animáció a STRABAG PPP-ajánlatához a Mafraq–Ghweifat autópályára (Abu-Dzabi), végső megrendelő: MMG."
+  },
+  "bio-wipptal": {
+   "t": "Bio Wipptal gyógynövénykertek",
+   "l": "Timelapse"
+  },
+  "gueterzentrum-wien-sued": {
+   "t": "Güterzentrum Wien Süd – 1. ütem",
+   "l": "Interaktív túra, 3D",
+   "x": "Interaktív túra a Güterzentrum Wien Süd teherközpont 1. ütemén – itt a videóváltozat (angol nyelvű, 2015. márciusi állapot)."
+  },
+  "anschlussstelle-stockerau-mitte": {
+   "t": "Stockerau Mitte csomópont és P+R",
+   "l": "Helyszíni bejárás, drónfelvételek",
+   "x": "Helyszíni bejárás a Stockerau Mitte autópálya-csomópontnál: légifelvételek előkészítő munkaként „A jövő P+R parkolója” projekthez.",
+   "k": "ASFINAG és ÖBB Infra"
+  },
+  "apg-zentralraum-ooe": {
+   "t": "APG – Felső-Ausztria központi régiója",
+   "l": "Koncepció, film, vágás, animált térkép, timelapse, drón",
+   "x": "Projektfilm a Felső-Ausztria központi régióján áthaladó távvezetékről."
+  },
+  "asfinag-s1-tunnel-donau-lobau": {
+   "t": "S1 Duna–Lobau alagút",
+   "l": "3D-animáció, magyarázó film, térképanimáció",
+   "x": "Az alagút fekvése és építése: nyitott munkagödrös szakaszok, pajzsos alagúthajtás 15 méteres alagútfúró géppel, tübbinggyűrűk, talajfagyasztással épített keresztjáratok. Emellett 2021-ben a keresztjáratok térképanimációja (nemzeti park) és egy videó a felvonulási területről."
+  },
+  "bahnhof-lustenau": {
+   "t": "Lustenau új vasútállomása",
+   "l": "3D-animáció",
+   "x": "Projektfilm az új állomásról, a 2016. júliusi tervezési állapotra frissítve."
+  },
+  "bahnhof-lienz": {
+   "t": "Lienz új vasútállomása",
+   "l": "3D-animáció, film",
+   "x": "Tervbemutató a 2019. május 6-i lienzi lakossági tájékoztató fórumra."
+  },
+  "haltestelle-lauterach-luft": {
+   "t": "Lauterach megállóhely – légifelvételek",
+   "l": "Drón, fotó",
+   "x": "Az elkészült lauterachi megállóhely a levegőből, 2023."
+  },
+  "haltestelle-lauterach": {
+   "t": "Lauterach megállóhely",
+   "l": "3D-animáció, fotó",
+   "x": "Korszerű, utasbarát és akadálymentes: a lauterachi megállóhely a Rajna-völgyi koncepció keretében új arculatot kapott; az átépítés 2015-ben fejeződött be. Elkészülte után fotókkal dokumentáltuk: a 3D-terv és a megépült valóság összevetve."
+  },
+  "oebb-flughafenspange": {
+   "t": "ÖBB repülőtéri összekötő vonal",
+   "l": "3D-animáció",
+   "x": "Négy jelenet a tervezett repülőtéri összekötő vonalról: nyitott teknőszakasz, alagút és Enzersdorf an der Fischa állomás."
+  },
+  "ebenfurth-gaussian-splat": {
+   "t": "Ebenfurthi híd – Gaussian splat",
+   "l": "Gaussian splat, drón",
+   "x": "Bejárható 3D-modell légifelvételekből, közvetlenül a böngészőben.",
+   "c": "Bejárható 3D-modell légifelvételekből."
+  },
+  "art-o-mat-plus": {
+   "t": "Art-O-Mat Plus",
+   "l": "MI-alapú webalkalmazás",
+   "x": "A látogatók mesterséges intelligencia segítségével állítják össze saját művészeti univerzumukat a múzeum archívumából.",
+   "c": "Egy múzeum, egy archívum és a te nézőpontod."
+  },
+  "weltapotheke-360": {
+   "t": "Weltapotheke 360°",
+   "l": "360°-os panoráma",
+   "x": "Virtuális séta az eladótérben."
+  },
+  "bahnhof-kirchberg": {
+   "t": "ÖBB Kirchberg in Tirol",
+   "l": "3D-vizualizáció",
+   "x": "Akadálymentes átépítés új gyalogos aluljáróval és liftekkel."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet": {
+   "t": "Ebreichsdorf állomás 2023",
+   "l": "Vizualizáció, drón, építési dokumentáció",
+   "x": "A Pottendorfi vonal új nyomvonala: a 2018-as tervezési képektől a 2023-as megnyitó fotódokumentációjáig, a földön és a levegőből."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet-2": {
+   "t": "ÖBB Hard-Fussach állomás",
+   "l": "3D-vizualizáció",
+   "x": "Korszerűsítés akadálymentes közlekedési csomóponttá Vorarlbergben."
+  },
+  "apoauhof": {
+   "t": "Apotheke im Auhofcenter",
+   "l": "Weboldal, webshop, üzemeltetés",
+   "x": "Webshop, hírlevelek, ügyféllisták, közösségi média – folyamatos támogatás."
+  },
+  "weltapotheke": {
+   "t": "Weltapotheke",
+   "l": "Weboldal, webshop, üzemeltetés"
+  },
+  "bahnhof-wampersdorf": {
+   "t": "Wampersdorf állomás",
+   "l": "3D-modellezés, renderelés"
+  },
+  "oswaldschleife": {
+   "t": "ÖBB Wittmayer-híd, Oswaldschleife",
+   "l": "3D, fotó",
+   "x": "A híd meghosszabbítása egy további vágány számára, új burkolat, részben zöldtető."
+  },
+  "oebb-bahnhof-hall": {
+   "t": "ÖBB Hall in Tirol állomás"
+  },
+  "bahnhof-hennersdorf-movie": {
+   "t": "Hennersdorf állomás – film",
+   "l": "Film"
+  },
+  "bahnhof-hennersdorf-finished": {
+   "t": "Hennersdorf állomás – elkészült",
+   "l": "3D, fotó, film",
+   "x": "A Pottendorfi vonal fejlesztése: renderképek a tervezés során, film és fotó az elkészülés után."
+  },
+  "oebb-wientalquerung": {
+   "t": "ÖBB Infra – a Verbindungsbahn Wien-völgyi átkelése",
+   "l": "3D, fotó",
+   "x": "Az S80 mintegy 300 méter hosszú új hídja a Wien folyó völgye felett – valós fotóba montírozott vizualizáció."
+  },
+  "bahnhof-muenchendorf": {
+   "t": "Münchendorf állomás",
+   "l": "3D-vizualizáció"
+  },
+  "bahnhof-ebreichsdorf": {
+   "t": "Ebreichsdorf állomás (tervezés alatt)",
+   "l": "3D-vizualizáció"
+  },
+  "bahnhof-hennersdorf": {
+   "t": "Hennersdorf állomás",
+   "l": "3D-vizualizáció"
+  },
+  "schauspielhaus-plakatserie": {
+   "t": "Schauspielhaus plakátsorozat",
+   "l": "3D, fotó, plakát"
+  },
+  "bahnhof-achau": {
+   "t": "Achau állomás",
+   "l": "3D-vizualizáció"
+  },
+  "hussl-st6n": {
+   "t": "Hussl ST6N + ST6N Junior",
+   "l": "Termékvizualizáció",
+   "x": "Székcsalád az összes szín- és háttámlaváltozatban."
+  },
+  "2699": {
+   "t": "ATV+",
+   "l": "3D-logó, vizuális média",
+   "x": "3D-logó az első osztrák országos magántelevízió indulásához."
+  }
+ }
+}

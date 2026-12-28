@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Translation review – studiobaff.com</title>
+<meta name="claude:search" content="A review form for native speakers checking the website translations of a Vienna visual studio, one language at a time. Each row shows the German source and the English reference next to the translated text, which the reviewer can confirm, correct or comment on. Results are submitted or copied as a list of changes. Similar to a translation proofreading sheet or localisation QA checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#dcdcdc,#333);--soft:light-dark(#f2f1ee,#1b1b1b);--acc:#ff4a1c;--ok:light-dark(#1d6b3a,#5fc287);--edit:light-dark(#b23c00,#ff8a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+header{background:#111;color:#fff;padding:40px 0 32px}
+header h1{font-weight:400;font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
+header h1 em{font-weight:600}
+header p{max-width:70ch;margin:0 0 6px;color:#cfcfcf}
+.setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+label.f{display:grid;gap:6px;font-size:14px;color:#cfcfcf}
+select,input,textarea,button{font:inherit;font-size:16px}
+header select,header input{background:#fff;color:#111;border:0;border-radius:8px;padding:11px 12px;min-height:44px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .w{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding-top:10px;padding-bottom:10px}
+.prog{flex:1 1 220px;display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.track{height:8px;background:var(--soft);border-radius:9px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--ink);width:0;transition:width .3s}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button,.btn{border:1px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:9px 14px;min-height:44px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar input[type=search]{border:1px solid var(--line);border-radius:99px;padding:9px 14px;min-height:44px;background:var(--bg);color:var(--ink);flex:0 1 220px}
+.notes{background:var(--soft);border-radius:12px;padding:16px 18px;margin:24px 0 8px;display:none}
+.notes h2{font-size:15px;margin:0 0 6px;font-weight:600}.notes p{margin:4px 0;font-size:15px}
+.help{font-size:14px;color:var(--mute);margin:16px 0 0}
+section h2{font-weight:500;font-size:26px;margin:36px 0 4px;letter-spacing:-.01em}
+section h2 small{font-size:14px;color:var(--mute);font-weight:400;margin-left:8px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px 24px;padding:16px 0;border-top:1px solid var(--line)}
+.row .lab{grid-column:1/-1;font-size:13px;color:var(--mute);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.src p{margin:0 0 6px;font-size:15px}.src b{display:inline-block;width:2.2em;font-size:12px;color:var(--mute);font-weight:500}
+.src .en{color:var(--mute)}
+.tr{display:grid;gap:8px}
+textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--bg);color:var(--ink);resize:vertical;min-height:46px;line-height:1.45}
+textarea:focus,input:focus,select:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.tr .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.okb{border:1px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:8px 14px;min-height:44px;cursor:pointer}
+.row[data-s=ok] .okb{background:var(--ok);border-color:var(--ok);color:#fff}
+.row[data-s=edit] textarea{border-color:var(--edit);box-shadow:0 0 0 1px var(--edit)}
+.tag{font-size:12px;border-radius:99px;padding:2px 8px;border:1px solid currentColor}
+.row[data-s=ok] .lab .st{color:var(--ok)}.row[data-s=edit] .lab .st{color:var(--edit)}
+.com{border:1px solid var(--line);border-radius:8px;padding:9px 12px;background:var(--bg);color:var(--ink);flex:1 1 220px;min-height:44px}
+.reset{background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;min-height:44px;font-size:14px}
+.empty{color:var(--mute);padding:24px 0}
+footer{margin:48px 0 0;background:#111;color:#fff;padding:32px 0 48px}
+footer h2{font-weight:400;font-size:clamp(26px,4vw,40px);margin:0 0 10px}
+footer p{color:#cfcfcf;max-width:70ch}
+footer .acts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+footer .btn{border-color:#fff;color:#fff}
+footer .btn.pri{background:var(--acc);border-color:var(--acc);color:#111;font-weight:600}
+#msg{min-height:1.5em;color:#fff}
+pre{background:#000;color:#ddd;padding:12px;border-radius:8px;max-height:220px;overflow:auto;font-size:12px;white-space:pre-wrap;display:none}
+.start{padding:48px 0;color:var(--mute);font-size:18px}
+@media(max-width:720px){.row{grid-template-columns:minmax(0,1fr)}.bar{position:static}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <h1>Translation review for <em>studiobaff.com</em></h1>
+  <p>Thank you for checking our website in your language. Each row shows the German original, the English version for reference and the translation that is live now.</p>
+  <p>Confirm a row with <b>OK</b>, or correct the text directly. Add a note if something is unclear. Your draft is kept in this browser while you work.</p>
+  <div class="setup">
+    <label class="f">Language<select id="lang"><option value="">Choose your language …</option></select></label>
+    <label class="f">Your name<input id="who" autocomplete="name" placeholder="First and last name"></label>
+  </div>
+</div></header>
+
+<div class="bar" id="bar" hidden><div class="w">
+  <div class="prog"><span id="pt">0 of 0 checked</span><div class="track"><i id="pb"></i></div></div>
+  <div class="chips" role="group" aria-label="Show">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="open" aria-pressed="false">Open</button>
+    <button type="button" data-f="edit" aria-pressed="false">Changed</button>
+  </div>
+  <input type="search" id="q" placeholder="Search" aria-label="Search texts">
+</div></div>
+
+<main class="w">
+  <div class="notes" id="notes"></div>
+  <p class="help" id="help" hidden>Keep markers such as <code>&lt;em&gt;…&lt;/em&gt;</code> (emphasis) and <code>&lt;br&gt;</code> (line break) in place. Proper names of clients, places and projects stay as they are unless your language has an established name. Privacy policy and terms are only available in German and are linked as such.</p>
+  <div id="list"><p class="start">Choose your language above to start.</p></div>
+</main>
+
+<footer id="foot" hidden><div class="w">
+  <h2>Done? Send your review.</h2>
+  <p id="sum"></p>
+  <div class="acts">
+    <button type="button" class="btn pri" id="send">Submit review</button>
+    <button type="button" class="btn" id="copy">Copy result</button>
+  </div>
+  <p id="msg" role="status"></p>
+  <p>If submitting does not work for you, use <b>Copy result</b> and send the copied text by email to office@studiobaff.com.</p>
+  <pre id="out"></pre>
+</div></footer>
+
+<script>
+{
+const LANGS={en:'English',cs:'Čeština',hu:'Magyar',it:'Italiano',sk:'Slovenčina',fr:'Français',ja:'日本語',no:'Norsk',nl:'Nederlands',es:'Español',pt:'Português'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let data=null,lang='',filter='all',q='';
+// state per language: {rows:{path:{s:'ok'|'edit',v,c}}, who}
+let state={};
+const key=l=>'sb-review-'+l;
+const load=l=>{try{return JSON.parse(localStorage.getItem(key(l))||'null')}catch(e){return null}};
+const save=()=>{if(!lang)return;try{localStorage.setItem(key(lang),JSON.stringify(state[lang]))}catch(e){}};
+const cur=()=>state[lang]||(state[lang]={rows:{},who:''});
+
+$('lang').innerHTML+=Object.entries(LANGS).map(([c,n])=>`<option value="${c}">${esc(n)}</option>`).join('');
+
+async function pick(l){
+  lang=l; if(!l){return}
+  $('list').innerHTML='<p class="start">Loading …</p>';
+  try{const r=await fetch('data-'+l+'.json');data=await r.json()}catch(e){$('list').innerHTML='<p class="start">Could not load the texts. Please reload the page.</p>';return}
+  if(!state[l]) state[l]=load(l)||{rows:{},who:''};
+  if(cur().who&&!$('who').value) $('who').value=cur().who;
+  const n=data.notes||{};
+  $('notes').style.display=n.offen?'block':'none';
+  $('notes').innerHTML=n.offen?`<h2>Notes from the translation (German)</h2><p><b>Form of address:</b> ${esc(n.anrede)}</p><p><b>Terms to check:</b> ${esc(n.offen)}</p>`:'';
+  $('bar').hidden=false;$('foot').hidden=false;$('help').hidden=false;
+  render();snap();
+}
+
+function rowHtml(it,i){
+  const r=cur().rows[it.p]||{};const v=r.v??it.tr;
+  return `<div class="row" data-i="${i}" data-s="${r.s||''}">
+    <div class="lab"><span>${esc(it.l)}</span><span class="st">${r.s==='ok'?'<span class="tag">OK</span>':r.s==='edit'?'<span class="tag">changed</span>':''}</span></div>
+    <div class="src">${it.de?`<p><b>DE</b>${esc(it.de)}</p>`:''}${it.en&&lang!=='en'?`<p class="en"><b>EN</b>${esc(it.en)}</p>`:''}</div>
+    <div class="tr"><textarea rows="${Math.min(8,Math.max(1,Math.ceil(v.length/60)))}" aria-label="${esc(LANGS[lang])}: ${esc(it.l)}">${esc(v)}</textarea>
+      <div class="acts"><button type="button" class="okb">OK</button><input class="com" placeholder="Note (optional)" value="${esc(r.c||'')}" aria-label="Note">${r.s==='edit'?'<button type="button" class="reset">Undo change</button>':''}</div></div></div>`;
+}
+function visible(it){
+  const r=cur().rows[it.p]||{};
+  if(filter==='open'&&r.s) return false;
+  if(filter==='edit'&&r.s!=='edit') return false;
+  if(q){const t=(it.l+' '+it.de+' '+(it.en||'')+' '+(r.v??it.tr)).toLowerCase();if(!t.includes(q))return false}
+  return true;
+}
+function render(){
+  const groups={};data.items.forEach((it,i)=>{if(visible(it))(groups[it.g]=groups[it.g]||[]).push([it,i])});
+  const html=Object.entries(groups).map(([g,rows])=>`<section><h2>${esc(g)}<small>${rows.length}</small></h2>${rows.map(([it,i])=>rowHtml(it,i)).join('')}</section>`).join('');
+  $('list').innerHTML=html||'<p class="empty">Nothing to show with this filter.</p>';
+  progress();
+}
+function progress(){
+  const tot=data.items.length,rows=cur().rows;
+  const done=data.items.filter(it=>rows[it.p]?.s).length,ed=data.items.filter(it=>rows[it.p]?.s==='edit').length;
+  const cm=data.items.filter(it=>rows[it.p]?.c).length;
+  $('pt').textContent=`${done} of ${tot} checked · ${ed} changed`;
+  $('pb').style.width=(tot?done/tot*100:0)+'%';
+  $('sum').textContent=`${LANGS[lang]}: ${done} of ${tot} texts checked, ${ed} corrected, ${cm} with a note.`;
+}
+function updRow(el){
+  const it=data.items[+el.dataset.i],r=cur().rows[it.p]||{};
+  el.dataset.s=r.s||'';
+  el.querySelector('.st').innerHTML=r.s==='ok'?'<span class="tag">OK</span>':r.s==='edit'?'<span class="tag">changed</span>':'';
+  const acts=el.querySelector('.acts'),rs=acts.querySelector('.reset');
+  if(r.s==='edit'&&!rs) acts.insertAdjacentHTML('beforeend','<button type="button" class="reset">Undo change</button>');
+  if(r.s!=='edit'&&rs) rs.remove();
+}
+
+$('lang').addEventListener('change',e=>pick(e.target.value));
+$('who').addEventListener('input',e=>{if(lang){cur().who=e.target.value;save();snap()}});
+$('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
+document.querySelector('.chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+$('list').addEventListener('input',e=>{
+  const el=e.target.closest('.row');if(!el)return;const it=data.items[+el.dataset.i];const rows=cur().rows;const r=rows[it.p]||(rows[it.p]={});
+  if(e.target.tagName==='TEXTAREA'){const v=e.target.value;if(v===it.tr){delete r.v;if(r.s==='edit')delete r.s}else{r.v=v;r.s='edit'}}
+  else if(e.target.classList.contains('com')){if(e.target.value)r.c=e.target.value;else delete r.c}
+  if(!r.s&&!r.c&&r.v===undefined)delete rows[it.p];
+  updRow(el);progress();save();snap();
+});
+$('list').addEventListener('click',e=>{
+  const el=e.target.closest('.row');if(!el)return;const it=data.items[+el.dataset.i];const rows=cur().rows;const r=rows[it.p]||(rows[it.p]={});
+  if(e.target.classList.contains('okb')){if(r.s==='ok'){delete r.s}else{delete r.v;r.s='ok';el.querySelector('textarea').value=it.tr}}
+  else if(e.target.classList.contains('reset')){delete r.v;delete r.s;el.querySelector('textarea').value=it.tr}
+  else return;
+  if(!r.s&&!r.c)delete rows[it.p];
+  updRow(el);progress();save();snap();
+});
+
+function result(){
+  const rows=cur().rows,ch=[];
+  data.items.forEach(it=>{const r=rows[it.p];if(r&&(r.s==='edit'||r.c))ch.push({p:it.p,label:it.l,de:it.de,old:it.tr,new:r.s==='edit'?r.v:it.tr,note:r.c||''})});
+  const done=data.items.filter(it=>rows[it.p]?.s).length;
+  return {lang,language:LANGS[lang],reviewer:$('who').value.trim(),date:new Date().toLocaleString('sv-SE'),checked:done,total:data.items.length,changes:ch};
+}
+$('copy').addEventListener('click',async()=>{
+  const t=JSON.stringify(result(),null,1);$('out').textContent=t;$('out').style.display='block';
+  try{await navigator.clipboard.writeText(t);$('msg').textContent='Copied. Please paste it into an email to office@studiobaff.com.'}catch(e){$('msg').textContent='Copying was blocked – select the text below and copy it by hand.'}
+});
+let db=null;
+(async()=>{try{db=await window.claude?.use?.('db')}catch(e){db=null}})();
+$('send').addEventListener('click',async()=>{
+  const r=result();
+  if(!r.reviewer){$('msg').textContent='Please enter your name at the top first.';$('who').focus();return}
+  if(!db){$('msg').textContent='Submitting is not available for you here. Please use “Copy result” and send it by email.';return}
+  $('msg').textContent='Sending …';
+  try{await db.doc('reviews/'+lang+'-'+Date.now()+'-'+Math.random().toString(36).slice(2,7)).set(r);$('msg').textContent=`Thank you – your review (${r.changes.length} changes or notes) was submitted.`}
+  catch(e){$('msg').textContent='Submitting did not work ('+(e&&e.message||'no permission')+'). Please use “Copy result” and send it by email.'}
+});
+
+// keep work across a page update
+const snap=()=>window.claude?.hot?.snapshot?.(()=>({lang,state}));
+const boot=d=>{if(d&&d.state){state=d.state;if(d.lang){$('lang').value=d.lang;pick(d.lang)}}};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

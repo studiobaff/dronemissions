@@ -14,7 +14,7 @@ defined( 'ABSPATH' ) || exit;
  * [sb_services titel="Was wir tun"]Titel | Text | Bild-ID (eine Zeile pro Leistung)[/sb_services]
  * [sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="/projekte/"]
  * [sb_index titel="Projektverzeichnis"]
- * [sb_clients titel="Für" link="/kunden/"]ÖBB-Infrastruktur, ostertag ARCHITECTS, …[/sb_clients]   (Auswahl, mit Link „Alle Kunden →“)
+ * [sb_clients titel="Für" link="/kunden/"]ÖBB Infra, ostertag ARCHITECTS, …[/sb_clients]   (Auswahl, mit Link „Alle Kunden →“)
  * [sb_clients titel="Kunden" alle="1"]…alle Namen…[/sb_clients]   (vollständige Liste, alphabetisch, kleiner)
  * [sb_profile titel="Profil" zahl="25+" label="Jahre Projekterfahrung"]Absätze …[/sb_profile]
  * [sb_contact titel="Sie wollen Ihr Projekt <em>sichtbar</em> machen?" button="Kontakt aufnehmen →" link="/contact/" ton="akzent" adresse="ja"]Text[/sb_contact]
@@ -137,7 +137,7 @@ add_shortcode( 'sb_services', function ( $a, $c = '' ) {
 		$img    = ! empty( $p[2] ) ? wp_get_attachment_image( (int) $p[2], 'sb-thumb', false, [ 'loading' => 'lazy', 'alt' => '' ] ) : '';
 		$items .= '<li><h3>' . esc_html( $p[0] ) . '</h3><p>' . esc_html( $p[1] ?? '' ) . '</p><div class="sb-th">' . $img . '</div></li>';
 	}
-	return '<section class="sb sb-sec sb-w" id="leistungen">' . sb_head( $a['titel'], $n ? $n . ' ' . ( sb_is_en() ? 'fields' : 'Bereiche' ) : '' ) . '<ul class="sb-svc">' . $items . '</ul></section>';
+	return '<section class="sb sb-sec sb-w" id="leistungen">' . sb_head( $a['titel'], $n ? $n . ' ' . sb_t( 'Bereiche' ) : '' ) . '<ul class="sb-svc">' . $items . '</ul></section>';
 } );
 
 add_shortcode( 'sb_featured', function ( $a ) {
@@ -234,7 +234,7 @@ add_shortcode( 'sb_contact', function ( $a, $c = '' ) {
 		'ton'     => 'schwarz',
 		'adresse' => '',
 		'anschrift' => 'studiobaff.com OG<br>Gentzgasse 6/17<br>1180 Wien',
-		'telefon' => '+43 1 952 1930',
+		'telefon' => '+43 699 1760 0606',
 		'email'   => 'office@studiobaff.com',
 	], $a );
 	$blau = in_array( $a['ton'], [ 'akzent', 'blau' ], true );
