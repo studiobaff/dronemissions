@@ -450,3 +450,11 @@
 - Ohne Video: „Bahnhof Hennersdorf Film“ (3164) und „ÖSGI Jubiläum, Hofburg“ (3392). Kandidaten: 327951876 „BHf Hennersdorf“ (wird schon bei anderem Projekt genutzt),
   ÖSGI-Serie 2011 (z. B. 61815521 Finale, 61874164 „The beginning“). Florian fragen.
 - „freie-zeitraffer“ (Zeitraffer Terenten/Neusiedler See/Peking) ist veröffentlicht + übersetzt, obwohl Florian am 17.12. „freie Zeitraffer weglassen“ sagte → klären.
+
+## 28.12.2026 – Lokale Kran-Ausschnitte Ebenfurth (lokale Sitzung, Laufwerk G:)
+- Abgelegt in `studiobaff-redesign/reel/lokal/`: 6 Clips, je 4 s, 1920×1080 25p, ohne Ton, alle unter 10 MB, kein Text im Bild:
+  `kranaufbau_1–3` (Liebherr LTM 1650 Eisele: Aufrichten, Ballast laden, Luftbild in der Baugrube), `sonnenuntergang_1–2` (Kran im Abendlicht, 9.10.),
+  `sonnenaufgang_1` (orangener Himmel, aber **Morgen** 9.10., nicht als Abend ausgeben). Quellen, Startzeiten und Befunde: `reel/lokal/README.md`.
+- Rohmaterial Oktober liegt unter `G:\ÖBB\Ebenfurth\input` (nicht unter `Video`). Der Ballast-9:16-Clip hat durchgehend eine Terminal-Einblendung.
+  Seine 16:9-Quelle ohne Text ist der Osmo-Zeitraffer `OsmoAction6A\DJI_002_A01\DJI_20261009153441_0004_D_A001.MP4`.
+- Bestandsliste `reel/lokal/bestand.md`, Kontaktbögen `reel/lokal/ks_*.jpg`. In `schnitt-v2.json` ist noch nichts eingebaut.
