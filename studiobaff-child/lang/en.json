@@ -1,0 +1,311 @@
+{
+ "locale": "en_GB",
+ "name": "English",
+ "flag": "gb",
+ "order": 1,
+ "short": "EN",
+ "strings": {
+  "Projekte": "projects",
+  "Projektverzeichnis": "Project index",
+  "Alle": "All",
+  "Jahr": "Year",
+  "Kunde": "Client",
+  "Leistung": "Service",
+  "Bereich": "Field",
+  "Bilder": "Images",
+  "← Verzeichnis": "← Index",
+  "Vorheriges": "Previous",
+  "Nächstes": "Next",
+  "Nächstes Projekt": "Next project",
+  "Live ansehen ↗": "View live ↗",
+  "Interaktiv ansehen": "Interactive view",
+  "Alle Projekte →": "All projects →",
+  "Alle Kunden →": "All clients →",
+  "Kunden": "clients",
+  "Projekte filtern": "Filter projects",
+  "Vorheriges Projekt": "Previous project",
+  "Nächstes Projekt (Taste)": "Next project",
+  "Adresse": "Address",
+  "Telefon": "Phone",
+  "Kapitel": "Chapters",
+  "Bereiche": "fields",
+  "Projektnavigation": "Project navigation",
+  "Auswahl": "Selection",
+  "Film": "Film",
+  "Neuer Bahnsteig mit Holzdach": "New platform with timber roof",
+  "Verkaufsraum als 360°-Panorama": "Sales floor as a 360° panorama",
+  "Neues Stationsgebäude": "New station building",
+  "Verlängerte Brücke mit zusätzlichem Gleis": "Extended bridge with additional track",
+  "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft": "Station, bus terminal and park-and-ride from the air",
+  "Neue Brücke, in die Fotografie des Bestands montiert": "New bridge composited into a photograph of the existing site",
+  "Radboxen am Zugang": "Bike lockers at the entrance",
+  "Bahnhofsgebäude mit Bahnsteigdach": "Station building with platform roof",
+  "Vorplatz und Zugang": "Forecourt and entrance",
+  "Bahnsteigdach und Vorplatz": "Platform roof and forecourt",
+  "Webshop auf Desktop und Smartphone": "Web shop on desktop and smartphone",
+  "Standbild aus dem Projektfilm": "Still from the project film",
+  "Bahnhof Hennersdorf bei Nacht": "Hennersdorf station at night",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof Achau Studie Optimierung Bahnhöfe 2013 Variante Vorplatz abgesenkt": "Double-tracking of the Pottendorf line – Achau station, station optimisation study 2013, lowered forecourt option",
+  "Planungsvisualisierung": "Planning visualisation",
+  "Planungsvisualisierung 2018": "Planning visualisation 2018",
+  "Vorplatz": "Forecourt",
+  "Bahnsteig": "Platform",
+  "ST6N und ST6N junior": "ST6N and ST6N junior",
+  "Motiv der Plakatserie": "Motif from the poster series",
+  "3D-Visualisierung: studiobaff": "3D visualisation: studiobaff",
+  "360°: studiobaff": "360°: studiobaff",
+  "Drohne: studiobaff": "Drone: studiobaff",
+  "Fotomontage: studiobaff": "Photomontage: studiobaff",
+  "Fotografie: studiobaff": "Photography: studiobaff",
+  "Webdesign & Umsetzung: studiobaff": "Web design & development: studiobaff",
+  "Film: studiobaff": "Film: studiobaff",
+  "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Product visualisation: studiobaff · Manufacturer: Hussl",
+  "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Agency: Jung von Matt",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Double-tracking of the Pottendorf line – Achau station, station optimisation study 2013, lowered forecourt option"
+ },
+ "footer": "studiobaff.com OG | <a href=\"{imprint}\">Imprint</a> | <a href=\"{privacy}\">Privacy policy (German)</a> | <a href=\"{contact}\">Contact</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Terms and conditions (German)</a>",
+ "menu": {
+  "name": "Main menu – EN 2026",
+  "items": [
+   [
+    "Services",
+    3397
+   ],
+   [
+    "Projects",
+    3398
+   ],
+   [
+    "Profile",
+    3399
+   ],
+   [
+    "Contact",
+    3400
+   ]
+  ]
+ },
+ "terms": {
+  "spatial": "360° & spatial",
+  "3d": "3D & animation",
+  "architektur": "Architecture",
+  "event": "Events & livestream",
+  "photo": "Photography & drone",
+  "design": "Graphic design",
+  "health": "Health",
+  "infrastruktur": "Infrastructure",
+  "pr": "Public relations",
+  "web": "Web & apps"
+ },
+ "pages": {
+  "3356": {
+   "title": "Home",
+   "slug": "home-en",
+   "content": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" lead=\"Photography, 3D, film, spatial capture and digital applications – for projects that need explaining.\" info=\"Infrastructure · Architecture · Culture · Design · Web<br>For more than 25 years, Vienna\"]We make complex things <em>visible.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Approach\" ton=\"schwarz\"][sb_statement]We create images for <em>the new, the special and the hard to grasp</em> – and make it understandable.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Services\"][sb_teaser titel=\"What we do\" link=\"{page:3397}\" rechts=\"All services →\"]\nInfrastructure & public space\nPhotography, video & drone\nSpatial capture & 360°\n3D visualisation & animation\nWeb apps, websites & shops\nGraphic design & typography\nCommunication & concept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Work\" ton=\"grau\"][sb_featured titel=\"Selected work\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Contact\" ton=\"akzent\"][sb_contact titel=\"Want to make your project <em>visible</em>?\" button=\"Get in touch →\" link=\"{page:3400}\" ton=\"akzent\"]We help explain, document, visualise and digitally open up complex projects.[/sb_contact][/sb_slide]"
+  },
+  "3397": {
+   "title": "Services",
+   "slug": "services",
+   "content": "[sb_pagetitle intro=\"Seven fields, one goal: making projects understandable – from the first rendering to the aerial shot of the opening.\"]Services[/sb_pagetitle]\n\n[sb_services titel=\"\"]\nInfrastructure & public space | Stations, routes, bridges, roads, power lines. We support environmental impact assessments visually and design plan exhibitions and public participation. | 3302\nPhotography, video & drone | Architecture, construction sites, products, aerial shots, events and livestreams. | 3298\nSpatial capture & 360° | Panoramas, also from the air, photogrammetry, Gaussian splats, before-and-after comparisons. | 3334\n3D visualisation & animation | Renderings and films for projects before they are built. | 3348\nWeb apps, websites & shops | Museum applications, AI apps, online shops – built and maintained. | 3224\nGraphic design & typography | Posters, logos, visual identities. Where we started. | 756\nCommunication & concept | Structuring content, finding stories, making complexity understandable. | 3097\n[/sb_services]"
+  },
+  "3398": {
+   "title": "Projects",
+   "slug": "projects",
+   "content": "[sb_pagetitle]Projects[/sb_pagetitle]\n\n[sb_index titel=\"Project index\"]\n\n[sb_clients titel=\"For\" link=\"{page:3401}\"]{clients:3398}[/sb_clients]"
+  },
+  "3399": {
+   "title": "Profile",
+   "slug": "profile",
+   "content": "[sb_pagetitle]Profile[/sb_pagetitle]\n\n[sb_profile titel=\"\" zahl=\"25+\" label=\"Years of project experience\"]\nstudiobaff is a small studio in Vienna. We come from graphic design, typography and architectural visualisation – today we mainly accompany infrastructure projects, from the first rendering to the aerial shot of the opening.\n\nAdd to that photography, 360° spaces and digital applications, most recently an AI app for a museum. One team, one contact, from concept to delivery.\n[/sb_profile]"
+  },
+  "3400": {
+   "title": "Contact",
+   "slug": "contact-us",
+   "content": "[sb_contact titel=\"Want to make your project <em>visible</em>?\" button=\"\" ton=\"akzent\" adresse=\"ja\" anschrift=\"studiobaff.com OG<br>Gentzgasse 6/17<br>1180 Vienna, Austria\" telefon=\"+43 699 1760 0606\"]We help explain, document, visualise and digitally open up complex projects.[/sb_contact]"
+  },
+  "3401": {
+   "title": "Clients",
+   "slug": "clients",
+   "content": "[sb_clients titel=\"Clients\" alle=\"1\"]{clients:3401}[/sb_clients]\n\n[sb_contact titel=\"Want to make your project <em>visible</em>?\" button=\"Get in touch →\" link=\"{page:3400}\"]We help explain, document, visualise and digitally open up complex projects.[/sb_contact]"
+  },
+  "3182": {
+   "title": "Imprint",
+   "slug": "imprint",
+   "content": "Imprint:\n\n<strong>studiobaff.com OG</strong>\nGentzgasse 6/17\n1180 Vienna\nAustria\n\nVAT ID: ATU71710446\nCompany register: FN461930i\n\n<b>Phone</b>: <a href=\"tel:+4369917600606\">+43 699 1760 0606</a>\n<b>Fax</b>: +43 (1)952 1930 9\n\n<b>Email</b>: <a href=\"mailto:office@studiobaff.com\">office@studiobaff.com</a>"
+  }
+ },
+ "projects": {
+  "freie-zeitraffer": {
+   "t": "Time-lapse – Terenten, Lake Neusiedl, Beijing",
+   "l": "Time-lapse, film",
+   "x": "Personal work, named after the place: sunrise in Terenten (South Tyrol), Lake Neusiedl, tai chi in a Beijing park.",
+   "k": "Personal work"
+  },
+  "athesia-ic-10-award": {
+   "t": "Athesia Digital Innovation Camp",
+   "l": "Event film",
+   "x": "Kick-off workshop for Athesia on entering the digital world: invited teams developed their visions. Film of the final with pitch presentations and award ceremony – eleven films from the intro to the award ceremony."
+  },
+  "forforest-zeitraffer": {
+   "t": "For Forest – day-to-night time-lapse",
+   "l": "Time-lapse"
+  },
+  "oesgi-feier-hofburg": {
+   "t": "ÖSGI anniversary, Hofburg",
+   "l": "Event film, multi-camera",
+   "x": "“Every winter turns into spring” – anniversary celebration on 25 June 2011 in Vienna's Hofburg, recording of the full programme."
+  },
+  "mmg-mafraq-ghweifat-motorway": {
+   "t": "MMG Mafraq–Ghweifat Motorway – PPP proposal",
+   "l": "3D animation",
+   "x": "3D animation for STRABAG's PPP bid for the Mafraq–Ghweifat motorway (Abu Dhabi), end client MMG."
+  },
+  "bio-wipptal": {
+   "t": "Bio Wipptal herb gardens",
+   "l": "Time-lapse"
+  },
+  "gueterzentrum-wien-sued": {
+   "t": "Freight Centre Vienna South – stage 1",
+   "l": "Interactive tour, 3D",
+   "x": "Interactive tour of stage 1 of Freight Centre Vienna South – shown here as the video version (English, March 2015)."
+  },
+  "anschlussstelle-stockerau-mitte": {
+   "t": "Stockerau Mitte junction and park-and-ride",
+   "l": "Site visit, drone footage",
+   "x": "Site visit at the Stockerau Mitte motorway junction: aerial footage as groundwork for the project “Park-and-ride of the future”.",
+   "k": "ASFINAG and ÖBB Infra"
+  },
+  "apg-zentralraum-ooe": {
+   "t": "APG Upper Austria central region",
+   "l": "Concept, film, editing, animated map, time-lapse, drone",
+   "x": "Project film on the power line in the Upper Austria central region."
+  },
+  "asfinag-s1-tunnel-donau-lobau": {
+   "t": "S1 Danube–Lobau tunnel",
+   "l": "3D animation, explainer film, map animation",
+   "x": "Location and construction of the tunnel: cut-and-cover sections, shield tunnelling with a 15 m tunnel boring machine, segment rings, cross passages built with ground freezing. Plus a 2021 map animation of the cross passages (national park) and a film on the site set-up."
+  },
+  "bahnhof-lustenau": {
+   "t": "The new Lustenau station",
+   "l": "3D animation",
+   "x": "Project film for the new station, updated to the July 2016 planning status."
+  },
+  "bahnhof-lienz": {
+   "t": "The new Lienz station",
+   "l": "3D animation, film",
+   "x": "Design presentation for the public information evening on 6 May 2019 in Lienz."
+  },
+  "haltestelle-lauterach-luft": {
+   "t": "Lauterach station – aerial footage",
+   "l": "Drone, photography",
+   "x": "The finished Lauterach station from the air, 2023."
+  },
+  "haltestelle-lauterach": {
+   "t": "Lauterach station",
+   "l": "3D animation, photography",
+   "x": "Modern, customer-friendly and step-free: Lauterach station in Vorarlberg was given a new face as part of the Rhine Valley concept; refurbishment completed in 2015. Documented photographically after completion: 3D planning and built reality side by side."
+  },
+  "oebb-flughafenspange": {
+   "t": "ÖBB airport link",
+   "l": "3D animation",
+   "x": "Four scenes of the planned airport rail link: open trough, tunnel and Enzersdorf an der Fischa station."
+  },
+  "ebenfurth-gaussian-splat": {
+   "t": "Ebenfurth bridge – Gaussian splat",
+   "l": "Gaussian splat, drone",
+   "x": "Walkable 3D model from aerial imagery, right in the browser.",
+   "c": "Walkable 3D model from aerial imagery."
+  },
+  "art-o-mat-plus": {
+   "t": "Art-O-Mat Plus",
+   "l": "AI web app",
+   "x": "Visitors use AI to assemble their own art cosmos from the museum's archive.",
+   "c": "A museum, an archive and your view."
+  },
+  "weltapotheke-360": {
+   "t": "Weltapotheke 360°",
+   "l": "360° panorama",
+   "x": "Virtual tour of the sales floor."
+  },
+  "bahnhof-kirchberg": {
+   "t": "ÖBB Kirchberg in Tirol",
+   "l": "3D visualisation",
+   "x": "Accessible refurbishment with a new passenger tunnel and lifts."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet": {
+   "t": "Ebreichsdorf station 2023",
+   "l": "Visualisation, drone, construction docs",
+   "x": "New alignment of the Pottendorf line: from the planning images in 2018 to the photographic documentation of the opening in 2023, on the ground and from the air."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet-2": {
+   "t": "ÖBB Hard-Fussach station",
+   "l": "3D visualisation",
+   "x": "Modernisation into an accessible mobility hub in Vorarlberg."
+  },
+  "apoauhof": {
+   "t": "Apotheke im Auhofcenter",
+   "l": "Website, web shop, maintenance",
+   "x": "Online shop, mailing, customer lists, social media – ongoing support."
+  },
+  "weltapotheke": {
+   "t": "Weltapotheke",
+   "l": "Website, web shop, maintenance"
+  },
+  "bahnhof-wampersdorf": {
+   "t": "Wampersdorf station",
+   "l": "3D modelling, rendering"
+  },
+  "oswaldschleife": {
+   "t": "ÖBB Wittmayer bridge, Oswald loop",
+   "l": "3D, photography",
+   "x": "Bridge extended for an additional track, new cladding, partly green roof."
+  },
+  "oebb-bahnhof-hall": {
+   "t": "ÖBB Hall in Tirol station"
+  },
+  "bahnhof-hennersdorf-movie": {
+   "t": "Hennersdorf station – film",
+   "l": "Film"
+  },
+  "bahnhof-hennersdorf-finished": {
+   "t": "Hennersdorf station – completed",
+   "l": "3D, photography, film",
+   "x": "Upgrade of the Pottendorf line: renderings during planning, film and photography after completion."
+  },
+  "oebb-wientalquerung": {
+   "t": "ÖBB Infra Wien valley crossing of the Verbindungsbahn",
+   "l": "3D, photography",
+   "x": "A new bridge of around 300 metres carrying the S80 across the Wien valley – visualisation composited into real photography."
+  },
+  "bahnhof-muenchendorf": {
+   "t": "Münchendorf station",
+   "l": "3D visualisation"
+  },
+  "bahnhof-ebreichsdorf": {
+   "t": "Ebreichsdorf station (planning)",
+   "l": "3D visualisation"
+  },
+  "bahnhof-hennersdorf": {
+   "t": "Hennersdorf station",
+   "l": "3D visualisation"
+  },
+  "schauspielhaus-plakatserie": {
+   "t": "Schauspielhaus poster series",
+   "l": "3D, photography, poster"
+  },
+  "bahnhof-achau": {
+   "t": "Achau station",
+   "l": "3D visualisation"
+  },
+  "hussl-st6n": {
+   "t": "Hussl ST6N + ST6N Junior",
+   "l": "Product visualisation",
+   "x": "Chair family in all colour and backrest variants."
+  },
+  "2699": {
+   "t": "ATV+",
+   "l": "3D logo, visual media",
+   "x": "3D logo for the launch of the first private nationwide channel in Austria."
+  }
+ }
+}

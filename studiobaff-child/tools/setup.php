@@ -275,7 +275,7 @@ $pages = [
 	'home' => [ 'Home – Neu 2026', 3356, <<<HTML
 [sb_slide name="Start"][sb_hero bild="{$hero}" lead="Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen." info="Infrastruktur · Architektur · Kultur · Design · Web<br>Seit über 25 Jahren, Wien"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero][/sb_slide]
 
-[sb_slide name="Haltung" ton="schwarz"][sb_statement]Wir schaffen Bilder für <span>Neues, Spezielles und schwer Fassbares</span> – und machen es verständlich.[/sb_statement][/sb_slide]
+[sb_slide name="Haltung" ton="schwarz"][sb_statement]Wir schaffen Bilder für <em>Neues, Spezielles und schwer Fassbares</em> – und machen es verständlich.[/sb_statement][/sb_slide]
 
 [sb_slide name="Leistungen"][sb_teaser titel="Was wir tun" link="/leistungen/" rechts="Alle Leistungen →"]
 {$titles}

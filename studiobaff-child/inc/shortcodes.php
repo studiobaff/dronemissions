@@ -75,7 +75,7 @@ add_shortcode( 'sb_services', function ( $a, $c = '' ) {
 		$img    = ! empty( $p[2] ) ? wp_get_attachment_image( (int) $p[2], 'sb-thumb', false, [ 'loading' => 'lazy', 'alt' => '' ] ) : '';
 		$items .= '<li><h3>' . esc_html( $p[0] ) . '</h3><p>' . esc_html( $p[1] ?? '' ) . '</p><div class="sb-th">' . $img . '</div></li>';
 	}
-	return '<section class="sb sb-sec sb-w" id="leistungen">' . sb_head( $a['titel'], $n ? $n . ' ' . ( sb_is_en() ? 'fields' : 'Bereiche' ) : '' ) . '<ul class="sb-svc">' . $items . '</ul></section>';
+	return '<section class="sb sb-sec sb-w" id="leistungen">' . sb_head( $a['titel'], $n ? $n . ' ' . sb_t( 'Bereiche' ) : '' ) . '<ul class="sb-svc">' . $items . '</ul></section>';
 } );
 
 add_shortcode( 'sb_featured', function ( $a ) {

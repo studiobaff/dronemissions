@@ -3,54 +3,56 @@ defined( 'ABSPATH' ) || exit;
 
 /**
  * Feste Oberflächentexte. Deutsch ist die Grundsprache.
- * Mit Polylang erscheinen sie unter Sprachen → Übersetzungen (Gruppe „studiobaff“) und können dort geändert werden.
- * Ohne eigene Übersetzung wird bei englischer Sprache die Vorgabe aus SB_EN verwendet.
+ * Übersetzungen je Sprache in lang/<sprachkürzel>.json („strings“: Deutsch → Übersetzung, auch Bildunterschriften/Credits).
+ * Mit Polylang erscheinen die UI-Texte zusätzlich unter Sprachen → Übersetzungen (Gruppe „studiobaff“);
+ * eine dort eingetragene Übersetzung hat Vorrang.
  */
-const SB_EN = [
-	'Projekte'                 => 'projects',
-	'Projektverzeichnis'       => 'Project index',
-	'Alle'                     => 'All',
-	'Jahr'                     => 'Year',
-	'Kunde'                    => 'Client',
-	'Leistung'                 => 'Service',
-	'Bereich'                  => 'Field',
-	'Bilder'                   => 'Images',
-	'← Verzeichnis'            => '← Index',
-	'Vorheriges'               => 'Previous',
-	'Nächstes'                 => 'Next',
-	'Nächstes Projekt'         => 'Next project',
-	'Live ansehen ↗'           => 'View live ↗',
-	'Interaktiv ansehen'       => 'Interactive view',
-	'Alle Projekte →'          => 'All projects →',
-	'Alle Kunden →'            => 'All clients →',
-	'Kunden'                   => 'clients',
-	'Projekte filtern'         => 'Filter projects',
-	'Vorheriges Projekt'       => 'Previous project',
-	'Nächstes Projekt (Taste)' => 'Next project',
-	'Adresse'                  => 'Address',
-	'Telefon'                  => 'Phone',
-	'Kapitel'                  => 'Chapters',
-];
+const SB_UI = [ 'Projekte', 'Projektverzeichnis', 'Alle', 'Jahr', 'Kunde', 'Leistung', 'Bereich', 'Bilder', '← Verzeichnis', 'Vorheriges',
+	'Nächstes', 'Nächstes Projekt', 'Live ansehen ↗', 'Interaktiv ansehen', 'Alle Projekte →', 'Alle Kunden →', 'Kunden', 'Projekte filtern',
+	'Vorheriges Projekt', 'Nächstes Projekt (Taste)', 'Adresse', 'Telefon', 'Kapitel', 'Bereiche', 'Projektnavigation' ];
 
 add_action( 'init', function () {
 	if ( function_exists( 'pll_register_string' ) ) {
-		foreach ( array_keys( SB_EN ) as $s ) {
+		foreach ( SB_UI as $s ) {
 			pll_register_string( 'sb-' . md5( $s ), $s, 'studiobaff' );
 		}
 	}
 } );
 
+/** Aktuelle Sprache (Polylang-Kürzel), ohne Polylang „de“. */
+function sb_lang(): string {
+	$l = function_exists( 'pll_current_language' ) ? pll_current_language( 'slug' ) : '';
+	return is_string( $l ) && $l !== '' ? $l : 'de';
+}
+
 function sb_is_en(): bool {
-	$l = function_exists( 'pll_current_language' ) ? pll_current_language( 'locale' ) : get_locale();
-	return is_string( $l ) && str_starts_with( $l, 'en' );
+	return sb_lang() === 'en';
+}
+
+/** Übersetzungsdatei einer Sprache (lang/xx.json), leer für Deutsch oder wenn sie fehlt. */
+function sb_dict( ?string $lang = null ): array {
+	static $cache = [];
+	$lang = $lang ?? sb_lang();
+	if ( ! isset( $cache[ $lang ] ) ) {
+		$f              = SB_DIR . '/lang/' . sanitize_key( $lang ) . '.json';
+		$cache[ $lang ] = $lang !== 'de' && is_readable( $f ) ? (array) json_decode( (string) file_get_contents( $f ), true ) : [];
+	}
+	return $cache[ $lang ];
+}
+
+/** Text aus der Übersetzungsdatei der aktuellen Sprache, sonst unverändert. */
+function sb_tx( string $s ): string {
+	if ( $s === '' || sb_lang() === 'de' ) {
+		return $s;
+	}
+	$map = sb_dict()['strings'] ?? [];
+	$key = trim( (string) preg_replace( '/\s+/u', ' ', $s ) );
+	return (string) ( $map[ $s ] ?? $map[ $key ] ?? $s );
 }
 
 function sb_t( string $s ): string {
 	$tr = function_exists( 'pll__' ) ? pll__( $s ) : $s;
-	if ( $tr === $s && sb_is_en() && isset( SB_EN[ $s ] ) ) {
-		$tr = SB_EN[ $s ];
-	}
-	return $tr;
+	return $tr !== $s ? $tr : sb_tx( $s );
 }
 
 /** Alle Projektfelder eines Portfolio-Eintrags. */
@@ -119,12 +121,12 @@ function sb_video_src( string $url ): string {
 
 /** Credit eines Bildes (Feld „Credit“ in der Mediathek). */
 function sb_credit( int $att ): string {
-	return (string) get_post_meta( $att, '_sb_credit', true );
+	return sb_tx( (string) get_post_meta( $att, '_sb_credit', true ) );
 }
 
 /** Bildunterschrift (WordPress-Feld „Beschriftung“). */
 function sb_caption( int $att ): string {
-	return (string) wp_get_attachment_caption( $att );
+	return sb_tx( (string) wp_get_attachment_caption( $att ) );
 }
 
 /** Bild mit Credit vertikal im Bild und kleiner Unterschrift darunter. */

@@ -223,3 +223,57 @@
 - Startseiten-Plugin deaktiviert (17.12.) → neue Home 3356 live, geprüft 1440/390, keine Fehler.
 - Live entdeckt: In Salient ist „Boxed Layout“ aktiv (#boxed 90 % Breite, grauer Rand). Theme 1.1.6 neutralisiert das per CSS
   (randlos, weiß) und lässt die Bereichszeile nicht mehr umbrechen (.sb-info max-width:none). Alternativ in Salient → Layout „Boxed“ ausschalten.
+- 18.12.: Theme 1.1.6 live, geprüft ohne Test-CSS: randlos, weiß, Bereichszeile einzeilig, kein Überlauf (Home, Projekte, Kontakt).
+- Theme 1.1.7: nur screenshot.png (1200×900, Startseite) als Vorschaubild unter Design → Themes.
+- Logo bleibt „studiobaff.com“ (Entscheidung Florian 18.12.).
+- 18.12.: Schriftvergleich als Entwurf Seite 3455 (A Instrument Serif, B Cheltenham, C Recife, D Forma DJR, E Franklin, F Chelt.+Franklin).
+  Cheltenham ist NICHT im Adobe-Fonts-Abo (nur Kauf, z. B. MyFonts). Entscheidung Florian: E · Franklin Gothic URW.
+- Theme 1.1.8: Überschriften (--sb-serif) in Franklin Gothic URW über Adobe-Webprojekt eqg1ieu (use.typekit.net), Text bleibt Inter Tight.
+  Zurück zu Instrument Serif: theme_mod sb_adobe_kit = '' setzen. Datenschutzerklärung + Borlabs um Adobe Fonts ergänzen.
+- Datenschutz 3043: Abschnitt „Typekit“ → „Adobe Fonts“ (DPF statt Privacy Shield), „Google Fonts“ → „Lokal eingebundene Schriftarten“. Vorher-Stand: backup-datenschutz-3043-vor-2026-12-18.json.
+- 18.12.: Theme 1.1.8 live geprüft: Franklin normal+kursiv lädt (auch vor Cookie-Zustimmung, Borlabs blockt nicht), kein Überlauf, keine JS-Fehler. Menü noch Salient/Source Sans Pro.
+- Theme 1.1.9: Menü (Desktop + Mobil) in Franklin; Überschriften enger (letter-spacing -.03/-.035em, word-spacing -.04/-.07em), Florian: „sehr lose“.
+- Theme 1.2.0: Handy-Menü (Salient Off-Canvas) schwarz #111, weiße Franklin 32–44px, weißes X.
+
+## 18.12.2026 – Deploy ohne ZIP-Hochladen
+- Neues Plugin `studiobaff-deploy` 1.0.0: REST-Route sb-deploy/v1/install (nur Admin, nur Slugs studiobaff-child, studiobaff-startseite, studiobaff-deploy),
+  prüft ZIP-Pfade, installiert per Theme_/Plugin_Upgrader mit overwrite, aktiviert optional, leert WP-Optimize-Cache. Auch /status und /flush.
+- `./deploy.sh theme` bzw. `./deploy.sh plugin studiobaff-startseite` im Repo-Root.
+- Lokal getestet (Theme 0.9.9 → 1.2.0, Plugin, Ablehnung fremder Slugs, 401 ohne Anmeldung).
+  ACHTUNG lokaler Test: Plugins/Themes in der Test-WP sind Symlinks ins Repo – Upgrader löscht durch den Link! Nur mit Kopien testen.
+- SSH/SFTP (Port 22) ist von der Claude-Umgebung aus weiterhin „connection refused“.
+- 18.12.: Deploy-Plugin live aktiv. Theme 1.2.0 erstmals selbst per ./deploy.sh eingespielt (37 s inkl. Cache leeren), live geprüft.
+- 18.12.: Florian hat Franklin Gothic URW aus dem Adobe-Projekt entfernt → Theme 1.2.1 nutzt "franklin-gothic" (ATF Book 400/Italic), selbst deployt + geprüft.
+- Theme 1.2.2: Überschriften + Menü in "franklin-gothic-condensed" (ATF, Book 400 + Italic), selbst deployt, geprüft 1440/390.
+- Theme 1.2.3: kursive Wörter in Überschriften (em/i in h1–h3, z. B. „sichtbar.“) in Demi 600, Rest Book 400 – Florian: Variante B.
+- Theme 1.2.4–1.2.6: Betonung (em) auch im Statement/Zitat (.sb-state p, .sb-cl p) in Demi 600; dort Buchstaben enger (-.03em), Wortabstand normal.
+
+## 2026-12-18 – Statement „Neues, Spezielles und schwer Fassbares“ kursiv statt grau (live)
+- Florian: gleiche Schriftfarbe, aber kursiv. Live direkt per REST geändert: Home 3356, im `[sb_statement]` `<span>` → `<em>` (Theme 1.1.9 setzt `.sb em` kursiv, Farbe erbt). Kein Theme-Upload nötig.
+- Backup vorher: `backup-home-3356-vor-kursiv-2026-12-18.json`. Geprüft live: em kursiv, weiß wie der Rest.
+- Quellen nachgezogen: setup.php (Slide Haltung) und Prototyp index.html nutzen `<em>`.
+- EN (nur Prototyp/Entwurf-Artifact, live gibt es keine englische Seite): Wörterbuch-Eintrag ebenfalls mit `<em>` → „the new, the special and the hard to grasp“ kursiv, weiß. Geprüft mit EN-Umschalter.
+
+## 2026-12-28 – Mehrsprachig mit Polylang: Englisch live (Theme 1.3.0)
+- Polylang 3.9.3 per REST installiert. Polylang hatte beim Aktivieren selbst en_US als Standard angelegt (Deutsch unter /de/) –
+  repariert: **Deutsch (de_AT) = Standard ohne Präfix**, Englisch en_GB unter **/en/**. `/de/` leitet auf `/` um.
+- Live: /en/ (Home), /en/services/, /en/projects/, /en/profile/, /en/contact-us/, /en/clients/, /en/imprint/ + alle 36 Projekte
+  (/en/portfolio/<englischer-slug>/), 10 englische Projektbereiche, Menü „Main menu – EN 2026“ (ID 266), Sprachumschalter (Dropdown „DE/EN“)
+  in beiden Hauptmenüs, englische Fußzeile (Datenschutz + AGB verlinken bewusst auf die deutschen Fassungen – Rechtstexte nicht maschinell übersetzt).
+- Mechanik:
+  - `studiobaff-child/lang/<sprache>.json` = alle Texte einer Sprache (UI-Strings, Bildunterschriften/Credits, Seiten-Inhalte als Shortcodes,
+    Projekt-Titel/Leistung/Beschreibung/Claim/Kunde, Bereiche, Menü, Fußzeile). Links: `{page:3397}`, Kundenliste: `{clients:3401}` (aus der DE-Seite).
+  - `tools/polylang.php` gleicht ab, Aufruf `POST /wp-json/sb/v1/polylang` (Probelauf) bzw. `?schreiben=1` (`&sprache=xx` optional). Wiederholbar.
+  - `inc/polylang.php`: Portfolio + project-type übersetzbar, Sync nur sprachneutraler Felder (Jahr, Galerie, Video, Link, Featured, Bild …),
+    Fußzeile je Sprache, REST-Route. `sb_t()`/`sb_tx()` in helpers.php lesen lang/xx.json.
+  - Polylang-Optionen: hide_default, force_lang=1 (Verzeichnis), redirect_lang=true (sonst /en/home-en/), browser=false, media_support=false.
+- WICHTIG für Änderungen: Deutsche Seiten/Projekte ändern sich NICHT automatisch in den anderen Sprachen (außer Galerie/Jahr/Video usw.).
+  Texte in lang/xx.json nachziehen und Abgleich laufen lassen. Neue DE-Projekte (setup.php-Import) bekommen beim nächsten Abgleich Sprache de
+  + Übersetzung (ohne Eintrag in der JSON mit deutschem Text).
+- Backup vorher: `studiobaff-redesign/backup-vor-polylang-2026-12-28/` (Seiten, Projekte, Menü, Bereiche).
+- Panne beim ersten Lauf (Abbruch am Ende → zweiter Lauf legte Dubletten an): erste Garnitur (Seiten 3468–3474, Projekte 3482–3517) gelöscht,
+  verknüpfte Garnitur (Seiten 3524–3530, Projekte 3538–3571) auf saubere Slugs umbenannt. Fehler werden jetzt im REST-Ergebnis gemeldet.
+- **Nächster Schritt (Florian, 28.12.):** weitere Sprachen für Kunden in Europa/Norwegen/Japan – insgesamt 12:
+  de, en + cs, hu, it, sk, fr, ja, no (Norwegisch Bokmål nb_NO, Pfad /no/), nl, es, pt. Pro Sprache eine lang/xx.json nach Muster en.json,
+  dann `?schreiben=1&sprache=xx`. Übersetzungen vor dem Livegang von Muttersprachlern gegenlesen lassen. Japanisch: Franklin Gothic hat keine
+  japanischen Zeichen → Systemschrift als Fallback prüfen.
