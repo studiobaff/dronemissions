@@ -175,3 +175,4 @@
   im Chat gezeigten Vimeo-Token widerrufen.
 - **Reel v3.1** (28.12.): neu Einstellung 7 „Kranaufbau“ (Footage Collection 1246854151 @86,4 s, 2,4 s, Eisele-Kran + Ballast-Lkw von oben, ohne Text).
   22 Einstellungen, 39,4 s, 8,3 / 7,0 MB in `reel/v2/`, Vorschau „Reel v3.1“. → abgenommen, **Plugin 1.3.2** enthält v3.1 (ZIP ~18 MB, getestet 1440/390, keine Fehler). Installation durch Florian, danach Cache leeren.
+- 28.12.: **Plugin 1.3.2 live** auf studiobaff.com (sb-deploy/v1/status), Startseite liefert reel-1080.mp4?v=1.3.2 mit 8 297 680 Bytes = v3.1. Deploy künftig: `./deploy.sh plugin studiobaff-startseite` (Skript auf Branch claude/beautiful-euler-nfjrq2).
