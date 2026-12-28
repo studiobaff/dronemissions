@@ -1,7 +1,17 @@
 === studiobaff – Startseite (erstes Kapitel) ===
 
 Zeigt auf www.studiobaff.com/ nur das erste Kapitel des neuen Auftritts:
-Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild, Fußzeile – ohne Menü.
+Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Showreel, Galerie „Aktuelle Arbeiten“, Fußzeile – ohne Menü.
+
+Showreel (ab 1.2.0, v3.1 ab 1.3.2): stumme Endlosschleife, 39 s, 22 Einstellungen, assets/reel-1080.mp4 (Desktop, ~8,3 MB)
+und assets/reel-720.mp4 (Handy, ~7 MB), Standbild assets/reel-poster.jpg.
+Lädt erst nach dem Seitenaufbau. Bei „Bewegung reduzieren“ (Betriebssystem) oder Datensparmodus
+bleibt das Standbild stehen. Knopf unten links hält das Video an.
+Neu schneiden: studiobaff-redesign/reel/reel.sh + schnitt-v2.json (Repo).
+
+Galerie (ab 1.3.0): 10 Bilder in assets/galerie/ (je 80–290 KB, ab Bild 3 erst beim Blättern geladen),
+Reihenfolge und Bildunterschriften in der Liste $gal oben in studiobaff-startseite.php.
+Seitlich wischen, Pfeil-Knöpfe oder Pfeiltasten.
 
 - Alle anderen Seiten (Projekte, Impressum, Datenschutz …) bleiben, wie sie sind.
 - Kein Theme-Wechsel nötig, Salient bleibt aktiv.
@@ -12,21 +22,3 @@ Logo, „Wir machen Komplexes sichtbar.“, Einleitung, Bild, Fußzeile – ohne
 
 Installation: Plugins → Installieren → Plugin hochladen → studiobaff-startseite.zip → Aktivieren.
 Falls ein Cache-Plugin oder Server-Cache aktiv ist: danach Cache leeren.
-
-Ab Version 1.1.0 – Aktualisieren ohne Zip:
-Inhalt und Gestaltung lassen sich über die WordPress-Schnittstelle ändern
-(POST /wp-json/wp/v2/settings, nur mit Administratorrechten, z. B. per Anwendungspasswort):
-- sb_startseite_title  Seitentitel
-- sb_startseite_desc   Kurzbeschreibung
-- sb_startseite_css    CSS
-- sb_startseite_body   HTML zwischen <body> und </body>
-  Platzhalter: {{home}}, {{assets}}, {{v}}, {{email}}
-Leerer Wert = eingebaute Fassung. Zurücksetzen: alle vier Werte leer speichern.
-Ab 1.1.1: Falls der Server den Header „Authorization“ nicht an PHP weitergibt, wird ersatzweise
-„X-Sb-Auth: benutzer:anwendungspasswort“ (nur REST) akzeptiert.
-Das Anwendungspasswort kann jederzeit unter Benutzer → Profil → Anwendungspasswörter widerrufen werden.
-Ab 1.1.2: Logo auch unter Windows dünn (Ersatzschrift Inter Tight Light, liegt im Plugin).
-
-Ab 1.2.0 – Einrichtung des Child Themes ohne Serverzugang:
-POST /wp-json/sb-startseite/v1/setup  {"args":[]} = Probelauf, {"args":["schreiben"]} = speichern.
-Führt themes/studiobaff-child/tools/setup.php aus und gibt das Protokoll zurück. Nur Administratoren.
