@@ -5,8 +5,8 @@ set -e
 W=${1:?Arbeitsordner}; SKIP=${2:-}
 HERE=$(cd "$(dirname "$0")" && pwd)
 mkdir -p "$W/n"
-XF=0.5   # Überblendung in s
-python3 -I - "$HERE/schnitt.json" "$SKIP" > "$W/liste.tsv" <<'PY'
+XF=${XF:-0.5}   # Überblendung in s (XF=0.4 ./reel.sh … für v2)
+python3 -I - "${SCHNITT:-$HERE/schnitt.json}" "$SKIP" > "$W/liste.tsv" <<'PY'
 import json,sys
 S=json.load(open(sys.argv[1])); skip={int(x) for x in sys.argv[2].replace('ohne=','').split(',') if x}
 for i,s in enumerate(S):

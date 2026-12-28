@@ -152,3 +152,8 @@
 - Auswahl-Artifact „Showreel – Einstellungen wählen“: https://claude.ai/artifact/MxQy4ajxF6mrHd8GRufRjE (Kürzel P0–P3, A0–A3, W0–W5).
 - Problem 28.12.: api.vimeo.com antwortet 401, obwohl das Network secret in der Umgebung steht → Token neu speichern lassen.
   Standbilder gehen über den Vimeo-Connector (get_video_frame), Video-Downloads dafür aber nicht.
+- Auswahl Florian 28.12.: P0, P2, P3 · A0, A2, A3 · W0, W2, W3, W5 → `reel/schnitt-v2.json` (20 Einstellungen à 2,0 s, Überblendung 0,4 s ≈ 32 s).
+  W5 (Nacht) nur aus der Homepage-Fassung mit Logo → Bildausschnitt so gewählt, dass das Logo oben links wegfällt (≈ 13 % Zoom); prüfen.
+  Bauen: `SCHNITT=reel/schnitt-v2.json XF=0.4 reel/reel.sh <ordner>`.
+- Blocker: Proxy meldet „upstream auth failed: connection Vimeo API Token (mit Edit)“ → gespeicherter Token wird von Vimeo abgelehnt
+  (auch nach Neuspeichern über das Formular). Neuer Token nötig (developer.vimeo.com → App → Token mit Scopes public, private, video_files).
