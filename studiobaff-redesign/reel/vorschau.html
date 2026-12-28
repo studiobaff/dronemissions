@@ -62,7 +62,7 @@ h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(
 </head>
 <body>
 <div class="first">
-<header><div class="w"><a class="logo" href="#">studiobaff</a><span class="tag">Vorschau Startseite · Showreel v1</span></div></header>
+<header><div class="w"><a class="logo" href="#">studiobaff</a><span class="tag">Vorschau Startseite · Showreel v2</span></div></header>
 <main>
  <div class="w">
   <h1>Wir schaffen Bilder für <em>Neues, Spezielles und schwer Fassbares</em> – und machen es verständlich.</h1>
@@ -82,9 +82,9 @@ h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(
 <section>
  <div class="w">
   <h2>Was im Reel ist</h2>
-  <p class="sub">30 Sekunden, 13 Einstellungen zu je 2,8 s mit weichen Überblendungen, stumm, ohne Text im Bild. Neueste Projekte zuerst, zum Schluss wieder Ebenfurth, damit die Schleife rund wirkt. Kein Rohmaterial.</p>
+  <p class="sub">Reel v2: 32 Sekunden, 20 Einstellungen zu je 2,0 s mit weichen Überblendungen (0,4 s), stumm, ohne Text im Bild. Neueste Projekte zuerst, zum Schluss wieder Ebenfurth, damit die Schleife rund wirkt. Kein Rohmaterial.</p>
   <div class="facts">
-   <span><b>30 s</b>Länge</span><span><b>7,2 MB</b>1080p, Desktop</span><span><b>5,4 MB</b>720p, Handy</span><span><b>13</b>Einstellungen</span>
+   <span><b>32 s</b>Länge</span><span><b>7,6 MB</b>1080p, Desktop</span><span><b>5,8 MB</b>720p, Handy</span><span><b>20</b>Einstellungen</span>
   </div>
   <div class="bar" id="bar" aria-hidden="true"></div>
   <ol class="shots" id="shots"></ol>
@@ -107,6 +107,7 @@ h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(
   <div class="qs">
    <div><h3>Musikfassung</h3><p>Die stumme Fassung ist für die Startseite. Für die Fassung mit Ton brauche ich einen lizenzierten Track (MP3/WAV). Die Artlist-Musik aus den Filmen verwende ich nicht.</p></div>
    <div><h3>Art-O-Mat und Gaussian Splat</h3><p>Dafür gibt es keinen Film. Mit einer kurzen Bildschirmaufnahme (MP4, je 5–10 s) kommen beide ins Reel.</p></div>
+   <div><h3>Wunderlgasse Nacht (W5)</h3><p>Eine Fassung ohne „WUNDERDORF“-Logo gibt es nicht. Das Bild ist deshalb um etwa 13 % vergrößert, damit das Logo oben links wegfällt. Passt das so?</p></div>
    <div><h3>Reihenfolge und Länge</h3><p>Einstellungen tauschen, kürzen oder ersetzen? Nummer nennen genügt.</p></div>
   </div>
  </div>
@@ -115,25 +116,32 @@ h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(
 <script>
 {
  const shots = [
-  ['Ersatzbrücke Ebenfurth', '2026', 'Montage, Zug unter der neuen Brücke', 'r00.jpg'],
-  ['Verbindungsbahn (VBB)', '2026', '3D-Animation, Bürgerinfo', 'r01.jpg'],
-  ['Ersatzbrücke Ebenfurth', '2026', 'Einhub in der Nacht', 'r02.jpg'],
-  ['Verbindungsbahn (VBB)', '2026', '3D-Animation, Speising', 'r03.jpg'],
-  ['Ebenfurth Brückenverschub', '2026', 'Luftaufnahme, Güterzug', 'r04.jpg'],
-  ['Ebenfurth Zeitraffer', '2026', 'Gleisbau, Februar', 'r05.jpg'],
-  ['Wunderlgasse', '2026', 'Drohne', 's06.jpg'],
-  ['ÖBB Flughafenspange', '2023', '3D-Schnitt Grundwasser', 's07.jpg'],
-  ['Bahnhof Ebreichsdorf', '2023', 'FPV-Flug', 's08.jpg'],
-  ['Haltestelle Lauterach – Luftaufnahmen', '2023', 'Drohne', 's09.jpg'],
-  ['Anschlussstelle Stockerau Mitte', '2022', 'Drohne', 's10.jpg'],
-  ['APG Zentralraum Oberösterreich', '2021', 'Drohne', 's11.jpg'],
-  ['Ersatzbrücke Ebenfurth', '2026', 'Abendlicht, Schluss der Schleife', 's12.jpg']
+  ['Ersatzbrücke Ebenfurth', '2026', 'Montage, Zug unter der neuen Brücke'],
+  ['Verbindungsbahn (VBB)', '2026', '3D-Animation, Bürgerinfo'],
+  ['Ersatzbrücke Ebenfurth', '2026', 'Einhub in der Nacht'],
+  ['Verbindungsbahn (VBB)', '2026', '3D-Animation, Speising'],
+  ['Ebenfurth Brückenverschub', '2026', 'Luftaufnahme, Güterzug'],
+  ['Ebenfurth Zeitraffer', '2026', 'Gleisbau, Februar'],
+  ['Wunderlgasse', '2026', 'Drohne, Haus von oben (W0)'],
+  ['Wunderlgasse', '2026', 'Dach und Fassade nah (W2)'],
+  ['Wunderlgasse', '2026', 'Eingang, Holzfassade (W3)'],
+  ['Wunderlgasse', '2026', 'Nacht (W5), Bildausschnitt ohne Logo', 1],
+  ['ÖBB Flughafenspange', '2023', '3D-Schnitt Grundwasser'],
+  ['Bahnhof Ebreichsdorf', '2023', 'FPV-Flug'],
+  ['Haltestelle Lauterach – Luftaufnahmen', '2023', 'Drohne'],
+  ['Anschlussstelle Stockerau Mitte', '2022', 'Drohne (P0)'],
+  ['Park&Ride der Zukunft, Stockerau', '2022', '3D, Draufsicht Solardächer (P2)'],
+  ['Park&Ride der Zukunft, Stockerau', '2022', '3D, Vorplatz (P3)'],
+  ['APG Zentralraum Oberösterreich', '2021', 'Drohne, See und Bahn (A0)'],
+  ['APG Zentralraum Oberösterreich', '2021', 'Solardach am Hof (A2)'],
+  ['APG Zentralraum Oberösterreich', '2021', 'Stift St. Florian (A3)'],
+  ['Ersatzbrücke Ebenfurth', '2026', 'Abendlicht, Schluss der Schleife']
  ];
  const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
- const t = i => (i * 2.3).toFixed(1).replace('.', ',');
+ const t = i => (i * 1.6).toFixed(1).replace('.', ',');
  document.getElementById('shots').innerHTML = shots.map((s, i) =>
-  `<li><img src="galerie/${s[3]}" alt="" loading="lazy"><span><b>${i + 1}. ${esc(s[0])}</b>${s[4] ? '<span class="flag">Freigabe offen</span>' : ''}</span><small>${esc(s[1])} · ${esc(s[2])} · ab ${t(i)} s</small></li>`).join('');
- document.getElementById('bar').innerHTML = shots.map(s => `<span class="${s[4] ? 'o' : ''}" style="flex:1"></span>`).join('');
+  `<li><img src="galerie-v2/t${String(i).padStart(2, '0')}.jpg" alt="" loading="lazy"><span><b>${i + 1}. ${esc(s[0])}</b>${s[3] ? '<span class="flag">bitte prüfen</span>' : ''}</span><small>${esc(s[1])} · ${esc(s[2])} · ab ${t(i)} s</small></li>`).join('');
+ document.getElementById('bar').innerHTML = shots.map(s => `<span class="${s[3] ? 'o' : ''}" style="flex:1"></span>`).join('');
 
  const gal = [
   ['r00.jpg', 'Ersatzbrücke Ebenfurth · 2026'], ['r01.jpg', 'Verbindungsbahn · 2026'], ['r04.jpg', 'Ebenfurth Brückenverschub · 2026'],

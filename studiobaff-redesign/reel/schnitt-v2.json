@@ -8,7 +8,7 @@
  {"id": "1255127421", "t": 23.0, "projekt": "Wunderlgasse", "jahr": "2026", "note": "Drohne – Freigabe Florian 17.12.", "dauer": 2.0},
  {"id": "1255127421", "t": 9.2, "projekt": "Wunderlgasse", "jahr": "2026", "note": "W2 Dach/Fassade nah – Schnittpunkte prüfen", "dauer": 2.0},
  {"id": "1255127421", "t": 12.2, "projekt": "Wunderlgasse", "jahr": "2026", "note": "W3 Eingang, Holzfassade", "dauer": 2.0},
- {"id": "1251745891", "t": 40.5, "projekt": "Wunderlgasse", "jahr": "2026", "note": "W5 Nacht – Homepage-Fassung, Logo oben links wegschneiden", "dauer": 2.0, "crop": "1700:956:220:124"},
+ {"id": "1251745891", "t": 40.64, "projekt": "Wunderlgasse", "jahr": "2026", "note": "W5 Nacht – Homepage-Fassung, Logo oben links wegschneiden", "dauer": 2.0, "crop": "1700:956:220:124"},
  {"id": "820857387", "t": 20.5, "projekt": "Flughafenspange", "jahr": "2023", "note": "3D-Schnitt", "dauer": 2.0},
  {"id": "836466744", "t": 41.5, "projekt": "Bahnhof Ebreichsdorf (FPV)", "jahr": "2023", "note": "FPV Dach", "dauer": 2.0},
  {"id": "813141102", "t": 1.0, "projekt": "Haltestelle Lauterach", "jahr": "2023", "note": "Luft", "dauer": 2.0},
@@ -17,6 +17,6 @@
  {"id": "768173030", "t": 268.5, "projekt": "Park&Ride der Zukunft (Stockerau)", "jahr": "2022", "note": "P3 Vorplatz E-Auto, ohne Text prüfen", "dauer": 2.0},
  {"id": "598905445", "t": 76.5, "projekt": "APG Zentralraum OÖ", "jahr": "2021", "note": "Luft, See + Bahn", "dauer": 2.0},
  {"id": "598905445", "t": 42.0, "projekt": "APG Zentralraum OÖ", "jahr": "2021", "note": "A2 Solardach am Hof", "dauer": 2.0},
- {"id": "598905445", "t": 66.0, "projekt": "APG Zentralraum OÖ", "jahr": "2021", "note": "A3 Stift St. Florian", "dauer": 2.0},
+ {"id": "598905445", "t": 67.0, "projekt": "APG Zentralraum OÖ", "jahr": "2021", "note": "A3 Stift St. Florian", "dauer": 2.0},
  {"id": "1246852203", "t": 33.5, "projekt": "Ersatzbrücke Ebenfurth", "jahr": "2026", "note": "Abendlicht, Schluss", "dauer": 2.0}
 ]

@@ -155,5 +155,9 @@
 - Auswahl Florian 28.12.: P0, P2, P3 · A0, A2, A3 · W0, W2, W3, W5 → `reel/schnitt-v2.json` (20 Einstellungen à 2,0 s, Überblendung 0,4 s ≈ 32 s).
   W5 (Nacht) nur aus der Homepage-Fassung mit Logo → Bildausschnitt so gewählt, dass das Logo oben links wegfällt (≈ 13 % Zoom); prüfen.
   Bauen: `SCHNITT=reel/schnitt-v2.json XF=0.4 reel/reel.sh <ordner>`.
-- Blocker: Proxy meldet „upstream auth failed: connection Vimeo API Token (mit Edit)“ → gespeicherter Token wird von Vimeo abgelehnt
+- (erledigt 28.12.) Blocker: Proxy meldet „upstream auth failed: connection Vimeo API Token (mit Edit)“ → gespeicherter Token wird von Vimeo abgelehnt
   (auch nach Neuspeichern über das Formular). Neuer Token nötig (developer.vimeo.com → App → Token mit Scopes public, private, video_files).
+- **Reel v2 geschnitten** (28.12.): 32,4 s, 20 Einstellungen, alle ohne Einblendung/harten Schnitt geprüft (W5 auf 40,64 s, A3 auf 67,0 s verschoben).
+  Dateien `reel/v2/reel-1080.mp4` (7,6 MB), `reel-720.mp4` (5,8 MB), `reel-poster.jpg`; Vorschau-Artifact aktualisiert (Version „Reel v2“).
+  Plugin enthält noch **v1** – nach Abnahme die drei Dateien nach `studiobaff-startseite/assets/` kopieren, Version 1.3.1, ZIP neu.
+- Vimeo-Token: Florian hat einen Token in den Chat kopiert – nicht verwendet; ihm geraten, ihn zu widerrufen. Danach funktionierte der Zugang über das Formular.
