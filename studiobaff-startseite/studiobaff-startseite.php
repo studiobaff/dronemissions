@@ -2,7 +2,7 @@
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
  * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Showreel (stumme Schleife, Standbild bei reduzierter Bewegung), Bildergalerie aktueller Projekte und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
- * Version: 1.3.1
+ * Version: 1.3.2
  * Requires PHP: 7.4
  * Author: studiobaff
  * License: GPL-2.0-or-later
@@ -20,7 +20,7 @@ add_action( 'template_redirect', function () {
 	}
 	$u    = plugin_dir_url( __FILE__ ) . 'assets/';
 	$home = home_url( '/' );
-	$v    = '1.3.1';
+	$v    = '1.3.2';
 	$gal  = [
 		[ 'r00', 1400, 788, 'Ersatzbrücke Ebenfurth · 2026' ],
 		[ 'r01', 1400, 788, 'Verbindungsbahn · 2026' ],
