@@ -355,3 +355,13 @@
 - **Reel v3.1** (28.12.): neu Einstellung 7 „Kranaufbau“ (Footage Collection 1246854151 @86,4 s, 2,4 s, Eisele-Kran + Ballast-Lkw von oben, ohne Text).
   22 Einstellungen, 39,4 s, 8,3 / 7,0 MB in `reel/v2/`, Vorschau „Reel v3.1“. → abgenommen, **Plugin 1.3.2** enthält v3.1 (ZIP ~18 MB, getestet 1440/390, keine Fehler). Installation durch Florian, danach Cache leeren.
 - 28.12.: **Plugin 1.3.2 live** auf studiobaff.com (sb-deploy/v1/status), Startseite liefert reel-1080.mp4?v=1.3.2 mit 8 297 680 Bytes = v3.1. Deploy künftig: `./deploy.sh plugin studiobaff-startseite` (Skript auf Branch claude/beautiful-euler-nfjrq2).
+
+## 28.12.2026 – Merge, Reel-Höhe, Projektseiten-Prüfung (Sitzung amazing-gauss)
+- Branches beautiful-euler (Theme 1.3.1) und adoring-meitner (Reel v3.1, Galerie, Plugin 1.3.2) in claude/amazing-gauss-dawesj gemergt → Theme 1.3.2 deployt.
+- Reel v3.1 ist bereits auf Home 3356 (sb_hero video=4169 video_mobil=4170 poster=4171, identisch mit plugin-assets). Meine Doppel-Uploads 4172–4174 wieder gelöscht.
+- Theme 1.3.3: Reel im Startbild volle 16:9-Höhe (max 86svh), Handy 62svh statt flachem Bildstreifen. Geprüft: spielt, 1440 → 774 px hoch, 390 → 523 px.
+- Projektseiten: alle 36 DE geprüft (1440/390): 200, kein Überlauf, keine kaputten Bilder, Schrift Condensed, keine alten Kundennamen.
+  Vimeo-Player meldet im Testbrowser 401 – Videos sind laut API öffentlich + einbettbar → Bot-Sperre der Testumgebung, kein Seitenfehler.
+- Ohne Video: „Bahnhof Hennersdorf Film“ (3164) und „ÖSGI Jubiläum, Hofburg“ (3392). Kandidaten: 327951876 „BHf Hennersdorf“ (wird schon bei anderem Projekt genutzt),
+  ÖSGI-Serie 2011 (z. B. 61815521 Finale, 61874164 „The beginning“). Florian fragen.
+- „freie-zeitraffer“ (Zeitraffer Terenten/Neusiedler See/Peking) ist veröffentlicht + übersetzt, obwohl Florian am 17.12. „freie Zeitraffer weglassen“ sagte → klären.
