@@ -168,3 +168,8 @@
 - Footage Collection Ebenfurth Okt. 2026 (1246854151, 6 min, ohne Texte) ist die beste Quelle für weitere Ebenfurth-Motive (Ballast laden ca. 86–100 s).
 - Material auf Florians Rechner (G:\ÖBB\Ebenfurth\Video\delivery\…) ist aus der Cloud nicht erreichbar; Aufgabe „Ebenfurth-Kranmaterial von G: fürs Showreel aufbereiten“
   als lokale Sitzung vorgeschlagen (legt Clips in `reel/lokal/`). Nachricht an lokale Sitzung 0e3633c2-… nicht zustellbar (lokale Sitzungen von hier nicht adressierbar).
+- **28.12. Reel v3 abgenommen** (Florian). Plugin `studiobaff-startseite` **1.3.1**: assets/reel-1080.mp4 (7,9 MB), reel-720.mp4 (6,6 MB), reel-poster.jpg = v3;
+  readme ergänzt, ZIP neu (~17 MB). Getestet mit PHP-Stubs + Playwright (1440/390: Video spielt, Galerie direkt darunter, keine Fehler).
+  Installation durch Florian (vorher Backup; Cache leeren – Dateien tragen ?v=1.3.1).
+- Offen: Musikfassung (lizenzierter Track von Florian), Bildschirmaufnahmen Art-O-Mat/Splat, Kranmaterial von G: (lokale Sitzung, `reel/lokal/`),
+  im Chat gezeigten Vimeo-Token widerrufen.

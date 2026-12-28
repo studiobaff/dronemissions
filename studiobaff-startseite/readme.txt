@@ -3,11 +3,11 @@
 Zeigt auf www.studiobaff.com/ nur das erste Kapitel des neuen Auftritts:
 Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Showreel, Galerie „Aktuelle Arbeiten“, Fußzeile – ohne Menü.
 
-Showreel (ab 1.2.0): stumme Endlosschleife, 30 s, assets/reel-1080.mp4 (Desktop, ~7 MB)
-und assets/reel-720.mp4 (Handy, ~5 MB), Standbild assets/reel-poster.jpg.
+Showreel (ab 1.2.0, v3 ab 1.3.1): stumme Endlosschleife, 37 s, 21 Einstellungen, assets/reel-1080.mp4 (Desktop, ~8 MB)
+und assets/reel-720.mp4 (Handy, ~6,6 MB), Standbild assets/reel-poster.jpg.
 Lädt erst nach dem Seitenaufbau. Bei „Bewegung reduzieren“ (Betriebssystem) oder Datensparmodus
 bleibt das Standbild stehen. Knopf unten links hält das Video an.
-Neu schneiden: studiobaff-redesign/reel/reel.sh + schnitt.json (Repo).
+Neu schneiden: studiobaff-redesign/reel/reel.sh + schnitt-v2.json (Repo).
 
 Galerie (ab 1.3.0): 10 Bilder in assets/galerie/ (je 80–290 KB, ab Bild 3 erst beim Blättern geladen),
 Reihenfolge und Bildunterschriften in der Liste $gal oben in studiobaff-startseite.php.
