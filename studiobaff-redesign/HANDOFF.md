@@ -282,3 +282,8 @@
   Übersetzt maschinell (Quelle i18n-de-quelle.json, Regeln i18n-anleitung.md); offene Begriffe für Muttersprachler: i18n-gegenlesen.md.
   Projekt-Slug optional per Feld "s" (Japanisch). Japanisch-CSS: keine Kursive, normale Laufweite, Umbruch nach Wortgruppen.
   Hinweis: Der Schreiblauf für eine ganze Sprache dauert lange; bricht die Antwort ab (nginx-Fehlerseite), einfach Probelauf prüfen und ggf. wiederholen.
+- 28.12. **Gegenlese-Formular** (Artifact „Translation review – studiobaff.com“, https://claude.ai/artifact/HPcgj1vvWZdAgbCujvURpM, privat bis Florian teilt):
+  Oberfläche englisch, pro Sprache 241 Texte (DE + EN-Referenz + Übersetzung), OK/Korrektur/Notiz, Entwurf bleibt im Browser.
+  „Submit“ speichert in db-Sammlung `reviews` (nur wer Bearbeiten/Contributor-Recht hat – externe Gegenleser ggf. als Editor einladen),
+  sonst „Copy result“ per Mail an office@. Übernahme: `python3 studiobaff-redesign/gegenlesen-formular/anwenden.py ergebnis.json`,
+  dann deploy + Abgleich je Sprache. Quellen des Formulars: studiobaff-redesign/gegenlesen-formular/ (data-xx.json neu erzeugen, wenn lang/*.json sich ändert).
