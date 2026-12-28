@@ -161,3 +161,10 @@
   Dateien `reel/v2/reel-1080.mp4` (7,6 MB), `reel-720.mp4` (5,8 MB), `reel-poster.jpg`; Vorschau-Artifact aktualisiert (Version „Reel v2“).
   Plugin enthält noch **v1** – nach Abnahme die drei Dateien nach `studiobaff-startseite/assets/` kopieren, Version 1.3.1, ZIP neu.
 - Vimeo-Token: Florian hat einen Token in den Chat kopiert – nicht verwendet; ihm geraten, ihn zu widerrufen. Danach funktionierte der Zugang über das Formular.
+- **Reel v3** (28.12.): Wünsche Florian umgesetzt – Flughafenspange länger (3,6 s, Grundwasser-Pfeile statt abgebrochener Spundwand-Bewegung),
+  neu P4 Überkopfanzeige (860969942 @22,4 s, „ab 7:02 · 721 Frei · 10 Frei“, A22-Schild weggeschnitten),
+  Schluss = Kran am Abend im Sonnenuntergang (Footage Collection 1246854151 @286,6 s, 3 s). 21 Einstellungen, 37,4 s, 7,9 / 6,6 MB.
+  Dateien in `reel/v2/` (Name bleibt), Schnittliste `reel/schnitt-v2.json`, Vorschau-Artifact Version „Reel v3“. Plugin weiter v1 bis zur Abnahme.
+- Footage Collection Ebenfurth Okt. 2026 (1246854151, 6 min, ohne Texte) ist die beste Quelle für weitere Ebenfurth-Motive (Ballast laden ca. 86–100 s).
+- Material auf Florians Rechner (G:\ÖBB\Ebenfurth\Video\delivery\…) ist aus der Cloud nicht erreichbar; Aufgabe „Ebenfurth-Kranmaterial von G: fürs Showreel aufbereiten“
+  als lokale Sitzung vorgeschlagen (legt Clips in `reel/lokal/`). Nachricht an lokale Sitzung 0e3633c2-… nicht zustellbar (lokale Sitzungen von hier nicht adressierbar).
