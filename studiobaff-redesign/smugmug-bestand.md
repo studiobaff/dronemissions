@@ -555,24 +555,33 @@ Projektvorschlag: (neu?) **Bon Ton – Produktfotografie** (2020–2026, ca. 6.0
 | – | Milaun 173 | /Milan-173/n-SQc3XP | 24 | 2024-01-30 | U | |
 | – | CPE 2025 | /Pilates-Center-Austria/n-nGXFBs | 436 | 2025-06-15 | U | (neu?) Pilates Center Austria 2025 |
 
-## 2. Bildauswahl pro Projekt (3–8 finale Bilder)
+## 2. Bildauswahl pro Projekt (Vorschlag, 3–6 Bilder)
 
-Noch offen. Braucht die Galerien im angemeldeten Browser (einzelne Bilder ansehen). Erste Quellen je Projekt:
+Stand 17.12.2026, lokale Sitzung auf SAPO, nur gelesen. **Vorschlag von Claude nach Vorschaubildern – Florian bestätigt oder tauscht.**
+Bild-Link = `https://photoservice.studiobaff.com` + Galeriepfad + `/i-<Key>` (z. B. `https://photoservice.studiobaff.com/Architecture/Infrastructure/PR-Stockeau-/P-R-Stockerau-Still-Frames/i-sXhPM7r`). „…/“ = gleicher Elternordner wie der Galeriepfad davor.
+Keine SmugMug-Bilder für: oebb-flughafenspange, gueterzentrum-wien-sued, mmg-mafraq-ghweifat-motorway, oesgi-feier-hofburg (nur Gruppenfotos), freie-zeitraffer → Bilder lokal bzw. aus den Filmen.
 
-| Projekt (slug) | Galerie(n) für die Auswahl | Notiz |
-|---|---|---|
-| `anschlussstelle-stockerau-mitte` | P&R Stockeau Mitte Bestand, P&R Stockerau - Still Frames | Storyboards v18/v22 = Zwischenstände |
-| `haltestelle-lauterach` | Bahnhof Lauterach, Bahnhof Lauterach 2014 | Renderings |
-| `haltestelle-lauterach-luft` | BHf Lauterach 2023 (41) | gebaute Realität 2023 |
-| `bahnhof-lustenau` | BhF Lustenau, BHf Lustenau 2023 (105) | 2023 = Fotos nach Fertigstellung? |
-| `bahnhof-lienz` | BHF Lienz rev1/rev2, Supermarkt | 12 Bilder gesamt |
-| `apg-zentralraum-ooe` | APG Oberösterreich (56) | |
-| `oebb-bahnhof-hall` | BHf Hall in Tirol (22) | |
-| `bio-wipptal` | BioWipptal (115), Kräutergärten Wipptal (9) | |
-| `forforest-zeitraffer` | Wörterseestadium (68) | |
-| `netz-noe-fotomontagen` | EDL-KRB Fotomontagen (34), EVN 110 kV Mistelbach–Ernstbrunn (28) | |
-| `athesia-ic-10-award` | AthesiaIC-Team-Digital HUB (7) | |
-| `pottendorfer-linie (neu?)` | 06 BHF Ebreichsdorf 2023 09 Selektion (4), 11 BHF Wampersdorf 2024 07 - Auswahl (26), OeBB Pottendorf - Ebenfurth 2026-11 | Reihe 2020–2026 |
+| Projekt (slug) | Galerie (Pfad) | Titelbild | weitere | Notiz |
+|---|---|---|---|---|
+| `anschlussstelle-stockerau-mitte` | /Architecture/Infrastructure/PR-Stockeau-/P-R-Stockerau-Still-Frames | sXhPM7r (Still, Überkopf-Wegweiser) | vp96Hkv (Still Einfahrt) · /Architecture/Infrastructure/PR-Stockeau-/PR-Stockeau-Mitte: bTBJbw5 (Parkdeck), kxcQPmM (Parkplatz), dKQvzkw (Gleise), 8MW3RgJ (Bahnsteig) | Stills = Wegeleit-Visualisierung, Rest = Lokalaugenschein 2022 |
+| `haltestelle-lauterach` | /Architecture/Trainstations/Bahnhof-Lauterach | 8Hq989h (Galerie …-2014, rev6) | ZgJQBZt, 4NrVR3w, g5nPN8Q, Zb3XMtQ (Vorplatz Ost), pgzCSPq (rev5) | Renderings |
+| `haltestelle-lauterach-luft` | /Architecture/Trainstations/LUSTENAUHARDLAUTERACH/BHf-Lauterach-2023 | c7qD5BP (Luftbild) | hVWgmDM (Luftbild), HKkxBVH, Hb3LCsP, Cgw8ShG, 554KrGF | gebaute Realität 2023 |
+| `bahnhof-lustenau` | /Architecture/Trainstations/LUSTENAUHARDLAUTERACH/BHf-Lustenau-2023 | rcPn9Pt (Luftbild) | sd3cXRV (Luftbild), dkqXhSJ, nn8JmL3, F5FJGXt · Rendering: …/BHF-Lustenau: 3cnN8RZ | Rendering vs. Realität 2023 |
+| `bahnhof-lienz` | /Architecture/Trainstations/BHF-Lienz-Ostirol/BHf-Lienz-Supermarkt | dp85VMm (Vorplatz rev05) | …/BHF-Lienz-rev2: wR4VDXc, BLGHFnc (Unterführung) · …/BHF-Lienz-rev1: csStxsv, T4n6W7v, fwgc7LC | nur 12 Bilder vorhanden |
+| `apg-zentralraum-ooe` | /Architecture/Infrastructure/APG-Oberösterreich | 7XFk3ck (Masten) | hRLrDg5, hFcV6Nc, 5tDC9Dx, bJpfXPp, NdsmqnR | Trassenfotos, nicht gelistet (U) |
+| `oebb-bahnhof-hall` | /Architecture/Trainstations/BHf-Hall-in-Tirol | xmccD2n (Camera 3) | RGbNZZV, 8fqtZvm, Ztv4St9, 5tBQTXL, cfcnqNG | 8 von 22 Vorschauen laden nicht (große Dateien) |
+| `bio-wipptal` | /Südtirol/BioWipptal | g4PXSHL (Talwiese) | jMrhZMw, RNqZpzz, 4zDtgRj · …/Kräuterngärten-Wipptal-Steirer: sTPXVV2 (Innenraum) | U; Galerie enthält auch Handyvideos |
+| `forforest-zeitraffer` | /Architecture/Wörterseestadium-ForForest | KbZJgnQ (Wald im Stadion) | xJZSX6w, Mwd2rmR, NmTq8Qb (Nacht), 4CQ4wbp, kdvBpkh |  |
+| `netz-noe-fotomontagen` | /Infrastructure/Netz-Niederösterreich/ERB-KRB-Fotomontagen | 2HQL9gw (P08 mit Montage) | Rs4hcwJ (P08 ohne) – Vorher/Nachher-Paar; XhvfvcQ / z22WHCP (P16 mit/ohne); 9mZPSgD (P12 ohne) · …/EVN-110Kv-Ltg-Mistelbach-Ernstbrunn: NjrMvHm (Lageplan) | Paare „_ohne“ = Bestand, ohne Zusatz = Montage; U |
+| `athesia-ic-10-award` | /Professional/AthesiaIC-Team-Digital-HUB | K26ZG6k (Team) | X7kNXmg, zPfHSVt, nS62sxH | Workshop-Fotos, U |
+| `ivb-panoramatour` | /Architecture/Trainstations/Bhf-Rum | b6pFZkK (Bahnsteig Rev4) | PZ7rDGz, hM5VDNv, GxK4BcV (Ansicht Ost) | Renderings der Haltestelle, kein Tour-Screenshot |
+| `asfinag-s1-tunnel-donau-lobau` | /Infrastructure/S1-Tunnel-Donau-Lobau | CNssvng (TBM-Animation) | – | nur 1 Bild in SmugMug; Rest aus Film/lokal |
+| `ebenfurth-gaussian-splat` | /Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/ÖBB-Infopoint-Ebenfurth-250902 | 83Tnwst (Infobox innen) | …/ÖBB-Infopoint-Ebenfurth-250709: DL7tZZC, VHPKD5h, dcJ3XNT | Infopoint-Fotos, **kein Splat** – Splat-Bild lokal (G:\ÖBB\Ebenfurth) |
+| `pottendorfer-linie (neu?)` | /Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/OeBB-Pottendorf-Ebenfurth-2026-11 | R7wWB3p (Luftbild 2026-11) | Pr6Vbch, 6QpCFwt (Bauarbeiter), n6fFNxQ · …/Terrestrisch/06-BHf-Ebreichsdorf/06-BHF-Ebreichsdorf-2023-09-Selektion: DcKJKF8 · …/11-BHf-Wampersdorf/11-BHF-Wampersdorf-2024-07-Auswahl: BzVQTDG |  |
+| `asfinag-s10-nord-b (neu?)` | /Infrastructure/Asfinag/Asfinag-S-10-Nord-B-Baustellenbesichtigung-Nord-A | c42kLLT (Tunnel) | TwhRg9v (Gruppe im Tunnel), ZnCj4Tb, tvNfTsv (Little Planet), D2k9mcV · …/S-10-Nord-B-Planausstellung-18112026-Phase-UVP: 2GSXrnQ | U |
+| `kapfenberg (neu?)` | /Architecture/Infrastructure/Kapfenberg/BHF-Kapfenberg-OKT2018 | mT2CKJc (Rendering Scene 4) | vPrSnVV, vSMjBrW · /Infrastructure/VR-Planning-Kapfenberg: 88Bdj2S, SqtZzVn, 9Bkqh2V (VR-Planungsrunde) | U |
+| `liezen (neu?)` | /Architecture/Trainstations/Bhf-Liezen | H8dn3Td (rev3 Cam010) | KKTT6N3, 3m9SPf3 · …/Bhf-Liezen-v4: Drzx5Zs, 9dHKLJJ, dJXr2P8 | Renderings 2015 |
+| `wientalquerung (neu?)` | /Architecture/Infrastructure/OeBB-Wientalquerung-WB | cL3hTSz (Rendering 2020) | …/OeBB-Wientalquerung-Bestand: PztXbgw (Brücke), w6DdSx3, F4FXzK8, 5SszkRf, DcgdRXR | WB-Renderings laden in der Vorschau großteils nicht → in SmugMug nachsehen; U |
 
 ## 3. Offene Punkte, die SmugMug klären soll
 

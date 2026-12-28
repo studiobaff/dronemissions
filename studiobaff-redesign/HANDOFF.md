@@ -145,3 +145,4 @@
 - Damit lassen sich fehlende Jahre (EXIF/Dateidaten) und Bilder für projekte-neu.json lokal nachschlagen.
 - Jahre aus lokalen Dateien/EXIF ausgelesen (Tabelle in `lokale-ablage.md`): IVB = 2016 und Netz NÖ = 2025 in projekte-neu.json eingetragen (bleiben unbestätigt). Hall = 2019 (für setup.php). Abweichungen für Florian: APG Dateien 2019 vs. JSON 2021, Mafraq Dateien 2009 vs. JSON 2011.
 - **Regel (Florian, 17.12.2026): Jahr = Veröffentlichungsjahr**, nicht Entstehungsjahr der Dateien. APG bleibt 2021, Mafraq bleibt 2011. Lokale Dateijahre nur, wenn keine Veröffentlichung bekannt ist (IVB 2016, Netz NÖ 2025, Hall 2019 vorläufig).
+- Bildauswahl aus SmugMug vorgeschlagen (Abschnitt 2 in `smugmug-bestand.md`): 19 Projekte, je Titelbild + bis 5 weitere, mit Bild-Key und Galeriepfad. Noch von Florian zu bestätigen; danach Bilder in passender Größe für Prototyp/WordPress laden.
