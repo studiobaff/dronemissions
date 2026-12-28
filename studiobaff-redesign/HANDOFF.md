@@ -369,3 +369,4 @@
   „freie-zeitraffer“ 3406 + 11 Übersetzungen → Entwurf (404 öffentlich, nicht mehr auf /projekte/). Jetzt 420 veröffentlichte Projektseiten (35 × 12).
   Übersetzungen sind eigene Beiträge ohne REST-Verknüpfung; Zuordnung über featured_media + _sb_jahr. Log: log-videos-zeitraffer-2026-12-28.txt
 - 28.12. abends: Andere Sitzung (beautiful-euler) hat 61815521 (ÖSGI) von embed=private auf embed=whitelist studiobaff.com gestellt – per Vimeo-API bestätigt. 327951876 ist embed=public. Übrige ÖSGI-Videos noch embed=private. Vimeo-401 im Testbrowser = Domain-Freigabe (nur studiobaff.com).
+- 28.12.: ÖSGI-Video wieder entfernt (Florian: „auslassen“ – nur 640×360). _sb_video leer auf allen 12 Sprachfassungen von 3392; Projekt bleibt mit Bild. Vimeo-Freigabe 61815521 (whitelist) ist damit nicht mehr nötig.
