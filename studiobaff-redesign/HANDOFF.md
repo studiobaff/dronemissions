@@ -136,3 +136,10 @@
 - Außerdem: sb_hero-Felder video / video_mobil / poster jetzt auch im WPBakery-Element.
 - Getestet mit PHP-Stubs + Playwright (1440/390): blättern per Klick/Taste, keine JS-Fehler, kein Querscrollen. Nicht in echtem WordPress getestet.
 - Noch nicht auf einer Seite eingesetzt: Bilder (z. B. `reel/galerie/r00–r05.jpg`) in die Mediathek laden, IDs in den Shortcode.
+
+## 28.12.2026 – Galerie unter dem Reel (Plugin studiobaff-startseite 1.3.0)
+- Unter dem Showreel: Abschnitt „Aktuelle Arbeiten“ als Wischleiste mit 10 Bildern (Ebenfurth 2026, VBB 2026, Brückenverschub 2026,
+  Art-O-Mat Plus 2026, Flughafenspange 2023, Ebreichsdorf 2023, Lauterach 2023, Stockerau 2022, APG 2021), Bildunterschrift „Projekt · Jahr“.
+  Bilder in `studiobaff-startseite/assets/galerie/` (max. 1440 px), Liste `$gal` im Plugin. Eigenständig, braucht das Child-Theme nicht.
+- Erster Bildschirm bleibt Headline + Reel (main min-height 100svh − Header), Galerie folgt beim Scrollen, danach Fußzeile.
+- Getestet (PHP-Stubs + Playwright 1440/390): Video läuft, Blättern per Klick/Taste, keine 404/JS-Fehler, kein Querscrollen. ZIP neu.
