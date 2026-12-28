@@ -11,7 +11,12 @@ Typografisches Layout für studiobaff.com auf Basis von Salient. Salient bleibt 
 - **Credit-Feld** in der Mediathek (Bildunterschrift = WordPress-Feld „Beschriftung“).
 - **Bausteine** für Seiten – als Shortcodes und als WPBakery-Elemente (Kategorie „studiobaff“):
   `[sb_hero]`, `[sb_statement]`, `[sb_services]`, `[sb_featured]`, `[sb_index]`, `[sb_clients]`,
-  `[sb_profile]`, `[sb_contact]`, `[sb_head]`, `[sb_teaser]`, `[sb_pagetitle]` – Beispiele in `inc/shortcodes.php`.
+  `[sb_profile]`, `[sb_contact]`, `[sb_head]`, `[sb_teaser]`, `[sb_pagetitle]`, `[sb_galerie]` – Beispiele in `inc/shortcodes.php`.
+- **Showreel im Startbild**: `[sb_hero video="ID/URL 1080p" video_mobil="ID/URL 720p" poster="Bild-ID"]…[/sb_hero]` –
+  stumme Schleife, bei „Bewegung reduzieren“/Datensparmodus nur Standbild, Pause-Knopf.
+- **Galerie (Wischleiste)**: `[sb_galerie ids="12,34,56" titel="Bilder" ton="schwarz"]` (WPBakery: „Galerie (Wischleiste)“,
+  Bilder in der Mediathek auswählen). Seitlich wischen, Pfeile oder Pfeiltasten; Bildunterschrift und Credit aus der Mediathek;
+  Bilder ab dem dritten laden erst beim Blättern. Leichte Alternative zum Showreel (Standbilder: `studiobaff-redesign/reel/galerie/`).
 - **Kapitel als Slides**: `[sb_slide name="Haltung" ton="schwarz"]…[/sb_slide]` (WPBakery: „Kapitel (Slide)“,
   andere Bausteine hineinziehen). Jedes Kapitel füllt den Bildschirm, hat einen eigenen Hintergrund
   (weiß, schwarz, grau, Akzentfarbe), rastet am Desktop beim Scrollen leicht ein, rechts erscheinen Kapitelpunkte.

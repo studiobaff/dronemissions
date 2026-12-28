@@ -85,4 +85,22 @@
 			b.ariaLabel = p ? (en ? 'Pause video' : 'Video anhalten') : (en ? 'Play video' : 'Video abspielen');
 		});
 	});
+
+	// Galerie (Wischleiste): Pfeile und Pfeiltasten blättern um ein Bild.
+	document.querySelectorAll('.sb-gal').forEach(g => {
+		const st = g.querySelector('.sb-strip'), bs = g.querySelectorAll('.sb-gnav button');
+		const smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+		const go = d => st.scrollBy({ left: d * (st.firstElementChild.offsetWidth + 12), behavior: smooth });
+		const upd = () => {
+			bs[0].disabled = st.scrollLeft < 4;
+			bs[1].disabled = st.scrollLeft + st.clientWidth > st.scrollWidth - 4;
+		};
+		bs.forEach(b => b.addEventListener('click', () => go(+b.dataset.d)));
+		st.addEventListener('keydown', e => {
+			if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); e.stopPropagation(); go(e.key === 'ArrowLeft' ? -1 : 1); }
+		});
+		st.addEventListener('scroll', upd, { passive: true });
+		addEventListener('resize', upd);
+		upd();
+	});
 })();

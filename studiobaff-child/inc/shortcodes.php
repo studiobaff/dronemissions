@@ -8,6 +8,8 @@ defined( 'ABSPATH' ) || exit;
  * [sb_hero bild="123" lead="…" info="…"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero]
  *   Showreel statt Bild: video="ID oder URL (MP4, 1080p)" video_mobil="ID oder URL (720p)" poster="Bild-ID oder URL"
  *   (stumme Schleife; bei „Bewegung reduzieren“/Datensparmodus nur Standbild; „bild“ bleibt Rückfall ohne Poster)
+ * [sb_galerie ids="12,34,56" titel="Bilder" rechts="Alle Projekte →" link="/projekte/" ton="schwarz"]
+ *   Wischleiste (seitlich blättern, Pfeile + Pfeiltasten), Bildunterschrift/Credit aus der Mediathek, Bilder laden erst beim Blättern.
  * [sb_statement]Wir schaffen Bilder für <span>Neues, Spezielles …</span> – und machen es verständlich.[/sb_statement]
  * [sb_services titel="Was wir tun"]Titel | Text | Bild-ID (eine Zeile pro Leistung)[/sb_services]
  * [sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="/projekte/"]
@@ -76,6 +78,42 @@ function sb_hero_video( array $a ): string {
 		$a['credit'] !== '' ? '<span class="sb-cr">' . esc_html( $a['credit'] ) . '</span>' : ''
 	);
 }
+
+add_shortcode( 'sb_galerie', function ( $a ) {
+	$a   = shortcode_atts( [ 'ids' => '', 'titel' => '', 'rechts' => '', 'link' => '', 'ton' => 'weiss' ], $a );
+	$ids = array_filter( array_map( 'absint', explode( ',', (string) $a['ids'] ) ) );
+	if ( ! $ids ) {
+		return '';
+	}
+	$en    = sb_is_en();
+	$items = '';
+	foreach ( $ids as $i => $id ) {
+		$img = wp_get_attachment_image( $id, 'sb-wide', false, [ 'loading' => $i < 2 ? 'eager' : 'lazy', 'sizes' => '(max-width: 900px) 84vw, 720px' ] );
+		if ( ! $img ) {
+			continue;
+		}
+		$cr     = sb_credit( $id );
+		$cap    = sb_caption( $id );
+		$items .= sprintf(
+			'<figure class="sb-gi"><div class="sb-pi">%s%s</div>%s</figure>',
+			$img,
+			$cr !== '' ? '<span class="sb-cr">' . esc_html( $cr ) . '</span>' : '',
+			$cap !== '' ? '<figcaption class="sb-cap">' . esc_html( $cap ) . '</figcaption>' : ''
+		);
+	}
+	if ( $items === '' ) {
+		return '';
+	}
+	return sprintf(
+		'<div class="sb sb-gal %s"><div class="sb-w">%s<div class="sb-strip" tabindex="0" role="region" aria-label="%s">%s</div><div class="sb-gnav"><button type="button" data-d="-1" aria-label="%s">←</button><button type="button" data-d="1" aria-label="%s">→</button></div></div></div>',
+		esc_attr( SB_TON[ $a['ton'] ] ?? '' ),
+		sb_head( $a['titel'], $a['rechts'], $a['link'] ),
+		esc_attr( $a['titel'] !== '' ? wp_strip_all_tags( $a['titel'] ) : ( $en ? 'Gallery' : 'Bildergalerie' ) ),
+		$items,
+		esc_attr( $en ? 'Previous' : 'Zurück' ),
+		esc_attr( $en ? 'Next' : 'Weiter' )
+	);
+} );
 
 add_shortcode( 'sb_statement', function ( $a, $c = '' ) {
 	return '<div class="sb sb-dark sb-state"><div class="sb-w"><p>' . sb_inline( $c ) . '</p></div></div>';
@@ -254,7 +292,8 @@ add_action( 'vc_before_init', function () {
 	$cat = 'studiobaff';
 	$f   = fn( $type, $name, $heading, $extra = [] ) => array_merge( [ 'type' => $type, 'param_name' => $name, 'heading' => $heading ], $extra );
 	$els = [
-		'sb_hero'      => [ 'Startbild mit Headline', [ $f( 'textarea_html', 'content', 'Headline (kursiv = <em>)' ), $f( 'textfield', 'lead', 'Einleitung' ), $f( 'textfield', 'info', 'Info rechts (Zeilenumbruch = <br>)' ), $f( 'attach_image', 'bild', 'Bild (Beschriftung + Credit aus Mediathek)' ) ] ],
+		'sb_hero'      => [ 'Startbild mit Headline', [ $f( 'textarea_html', 'content', 'Headline (kursiv = <em>)' ), $f( 'textfield', 'lead', 'Einleitung' ), $f( 'textfield', 'info', 'Info rechts (Zeilenumbruch = <br>)' ), $f( 'attach_image', 'bild', 'Bild (Beschriftung + Credit aus Mediathek)' ), $f( 'textfield', 'video', 'Showreel statt Bild: Video-ID oder URL (MP4 1080p)' ), $f( 'textfield', 'video_mobil', 'Showreel Handy: Video-ID oder URL (MP4 720p)' ), $f( 'attach_image', 'poster', 'Standbild zum Video' ) ] ],
+		'sb_galerie'   => [ 'Galerie (Wischleiste)', [ $f( 'attach_images', 'ids', 'Bilder (Reihenfolge = Anzeige)' ), $f( 'textfield', 'titel', 'Titel' ), $f( 'textfield', 'rechts', 'Text rechts' ), $f( 'textfield', 'link', 'Link rechts' ), $f( 'dropdown', 'ton', 'Hintergrund', [ 'value' => [ 'Weiß' => 'weiss', 'Schwarz' => 'schwarz', 'Grau' => 'grau' ] ] ) ] ],
 		'sb_statement' => [ 'Statement (schwarz)', [ $f( 'textarea_html', 'content', 'Text (grau = <span>)' ) ] ],
 		'sb_head'      => [ 'Abschnittstitel', [ $f( 'textfield', 'titel', 'Titel' ), $f( 'textfield', 'rechts', 'Text rechts' ), $f( 'textfield', 'link', 'Link rechts' ) ] ],
 		'sb_services'  => [ 'Leistungen', [ $f( 'textfield', 'titel', 'Titel', [ 'value' => 'Was wir tun' ] ), $f( 'textarea', 'content', 'Eine Zeile pro Leistung: Titel | Text | Bild-ID' ) ] ],

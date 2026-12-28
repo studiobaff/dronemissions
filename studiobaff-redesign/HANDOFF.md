@@ -127,4 +127,12 @@
   Seite `reel/vorschau.html` (+ Galerie-Alternative als Wischleiste, Bilder in `reel/galerie/`).
 - **Abgenommen**: Reel v1 von Florian freigegeben (Stand im Branch = finale stumme Fassung für die Startseite).
 - Offen: Musikfassung (Track von Florian, lizenziert – nicht Artlist aus den Filmen);
-  Bildschirmaufnahmen Art-O-Mat/Splat für das Reel; Galerie als Shortcode nur, falls gewünscht.
+  Bildschirmaufnahmen Art-O-Mat/Splat für das Reel.
+
+## 28.12.2026 – Galerie als Shortcode (Child-Theme 1.3.0)
+- `[sb_galerie ids="…" titel="…" rechts="…" link="…" ton="weiss|schwarz|grau"]`, WPBakery-Element „Galerie (Wischleiste)“ (attach_images).
+  Wischleiste mit Scroll-Snap, Pfeil-Knöpfe (am Rand deaktiviert) + Pfeiltasten (blockieren dabei die Projekt-Pfeilnavigation nicht global),
+  Bildunterschrift/Credit aus der Mediathek, ab Bild 3 lazy. Ungültige IDs werden übersprungen.
+- Außerdem: sb_hero-Felder video / video_mobil / poster jetzt auch im WPBakery-Element.
+- Getestet mit PHP-Stubs + Playwright (1440/390): blättern per Klick/Taste, keine JS-Fehler, kein Querscrollen. Nicht in echtem WordPress getestet.
+- Noch nicht auf einer Seite eingesetzt: Bilder (z. B. `reel/galerie/r00–r05.jpg`) in die Mediathek laden, IDs in den Shortcode.
