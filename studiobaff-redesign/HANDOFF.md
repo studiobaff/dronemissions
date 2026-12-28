@@ -365,3 +365,6 @@
 - Ohne Video: „Bahnhof Hennersdorf Film“ (3164) und „ÖSGI Jubiläum, Hofburg“ (3392). Kandidaten: 327951876 „BHf Hennersdorf“ (wird schon bei anderem Projekt genutzt),
   ÖSGI-Serie 2011 (z. B. 61815521 Finale, 61874164 „The beginning“). Florian fragen.
 - „freie-zeitraffer“ (Zeitraffer Terenten/Neusiedler See/Peking) ist veröffentlicht + übersetzt, obwohl Florian am 17.12. „freie Zeitraffer weglassen“ sagte → klären.
+- 28.12. erledigt (Florian „Ja“): Video 327951876 auf „Bahnhof Hennersdorf Film“ 3164, Video 61815521 (ÖSGI Finale) auf 3392 – je samt 11 Übersetzungen.
+  „freie-zeitraffer“ 3406 + 11 Übersetzungen → Entwurf (404 öffentlich, nicht mehr auf /projekte/). Jetzt 420 veröffentlichte Projektseiten (35 × 12).
+  Übersetzungen sind eigene Beiträge ohne REST-Verknüpfung; Zuordnung über featured_media + _sb_jahr. Log: log-videos-zeitraffer-2026-12-28.txt
