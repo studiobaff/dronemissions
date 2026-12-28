@@ -355,3 +355,15 @@
   „Submit“ speichert in db-Sammlung `reviews` (nur wer Bearbeiten/Contributor-Recht hat – externe Gegenleser ggf. als Editor einladen),
   sonst „Copy result“ per Mail an office@. Übernahme: `python3 studiobaff-redesign/gegenlesen-formular/anwenden.py ergebnis.json`,
   dann deploy + Abgleich je Sprache. Quellen des Formulars: studiobaff-redesign/gegenlesen-formular/ (data-xx.json neu erzeugen, wenn lang/*.json sich ändert).
+
+## 28.12.2026 – Reel im regulären Layout (Theme 1.3.2), Startseiten-Plugin aus
+- Florian: Startseiten-Plugin ist deaktiviert, Reel gehört ins reguläre Layout. Plugin bleibt inaktiv (live „active:false“).
+- Theme 1.3.1 (Sprachen, beautiful-euler) + Reel/Galerie-Shortcodes zusammengeführt → **Theme 1.3.2 live** (deploy.sh).
+  Parallel hat eine andere Sitzung (amazing-gauss, 14:52) denselben Merge eingespielt; danach mein Stand drüber (identisch + Ergänzungen unten).
+- Mediathek: 4169 = studiobaff-showreel-2026-1080.mp4, 4170 = …-720.mp4, 4171 = …-poster.jpg (Reel v3.1).
+- Alle 12 Startseiten (3356 de, 3524 en, 3613 fr, 3668 nl, 3723 cs, 3778 hu, 3833 it, 3888 sk, 3943 ja, 3998 no, 4053 es, 4108 pt):
+  `[sb_hero bild="3156" video="4169" video_mobil="4170" poster="4171" …]`. Backup vorher: `backup-vor-reel-2026-12-28/`.
+  Ebenso in allen `lang/xx.json` (pages.3356), damit der Polylang-Abgleich das Reel nicht wieder entfernt.
+- Video-Beschriftung (aria) und Credit über sb_t() übersetzbar; EN-Strings in en.json. Andere Sprachen: deutsch, bis Strings ergänzt sind.
+- Live geprüft (1440/390, /, /en/, /ja/): Video spielt (Desktop 1080, Handy 720), keine Fehler, kein waagrechtes Scrollen.
+- Galerie „Aktuelle Arbeiten“ (war im Plugin) ist noch NICHT im regulären Layout – Bilder müssten in die Mediathek, dann [sb_galerie ids=…].

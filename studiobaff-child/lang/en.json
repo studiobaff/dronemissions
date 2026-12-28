@@ -61,7 +61,9 @@
   "Film: studiobaff": "Film: studiobaff",
   "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Product visualisation: studiobaff · Manufacturer: Hussl",
   "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Agency: Jung von Matt",
-  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Double-tracking of the Pottendorf line – Achau station, station optimisation study 2013, lowered forecourt option"
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Double-tracking of the Pottendorf line – Achau station, station optimisation study 2013, lowered forecourt option",
+  "Showreel: Ausschnitte aus aktuellen Projekten": "Showreel: excerpts from current projects",
+  "Video anhalten": "Pause video"
  },
  "footer": "studiobaff.com OG | <a href=\"{imprint}\">Imprint</a> | <a href=\"{privacy}\">Privacy policy (German)</a> | <a href=\"{contact}\">Contact</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Terms and conditions (German)</a>",
  "menu": {
@@ -101,7 +103,7 @@
   "3356": {
    "title": "Home",
    "slug": "home-en",
-   "content": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" lead=\"Photography, 3D, film, spatial capture and digital applications – for projects that need explaining.\" info=\"Infrastructure · Architecture · Culture · Design · Web<br>For more than 25 years, Vienna\"]We make complex things <em>visible.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Approach\" ton=\"schwarz\"][sb_statement]We create images for <em>the new, the special and the hard to grasp</em> – and make it understandable.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Services\"][sb_teaser titel=\"What we do\" link=\"{page:3397}\" rechts=\"All services →\"]\nInfrastructure & public space\nPhotography, video & drone\nSpatial capture & 360°\n3D visualisation & animation\nWeb apps, websites & shops\nGraphic design & typography\nCommunication & concept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Work\" ton=\"grau\"][sb_featured titel=\"Selected work\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Contact\" ton=\"akzent\"][sb_contact titel=\"Want to make your project <em>visible</em>?\" button=\"Get in touch →\" link=\"{page:3400}\" ton=\"akzent\"]We help explain, document, visualise and digitally open up complex projects.[/sb_contact][/sb_slide]"
+   "content": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"Photography, 3D, film, spatial capture and digital applications – for projects that need explaining.\" info=\"Infrastructure · Architecture · Culture · Design · Web<br>For more than 25 years, Vienna\"]We make complex things <em>visible.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Approach\" ton=\"schwarz\"][sb_statement]We create images for <em>the new, the special and the hard to grasp</em> – and make it understandable.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Services\"][sb_teaser titel=\"What we do\" link=\"{page:3397}\" rechts=\"All services →\"]\nInfrastructure & public space\nPhotography, video & drone\nSpatial capture & 360°\n3D visualisation & animation\nWeb apps, websites & shops\nGraphic design & typography\nCommunication & concept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Work\" ton=\"grau\"][sb_featured titel=\"Selected work\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Contact\" ton=\"akzent\"][sb_contact titel=\"Want to make your project <em>visible</em>?\" button=\"Get in touch →\" link=\"{page:3400}\" ton=\"akzent\"]We help explain, document, visualise and digitally open up complex projects.[/sb_contact][/sb_slide]"
   },
   "3397": {
    "title": "Services",

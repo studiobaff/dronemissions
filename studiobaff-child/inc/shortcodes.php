@@ -74,8 +74,8 @@ function sb_hero_video( array $a ): string {
 	return sprintf(
 		'<figure class="sb-fig sb-bleed sb-heroimg sb-reel"><div class="sb-pi"><video muted loop playsinline preload="none" poster="%s" data-src="%s" data-src-mobil="%s" aria-label="%s"></video><button class="sb-pp" type="button" hidden aria-label="%s">❚❚</button>%s</div></figure>',
 		esc_url( $poster ), esc_url( $src ), esc_url( $mobil ),
-		esc_attr__( 'Showreel: Ausschnitte aus aktuellen Projekten', 'studiobaff' ), esc_attr__( 'Video anhalten', 'studiobaff' ),
-		$a['credit'] !== '' ? '<span class="sb-cr">' . esc_html( $a['credit'] ) . '</span>' : ''
+		esc_attr( sb_t( 'Showreel: Ausschnitte aus aktuellen Projekten' ) ), esc_attr( sb_t( 'Video anhalten' ) ),
+		$a['credit'] !== '' ? '<span class="sb-cr">' . esc_html( sb_t( $a['credit'] ) ) . '</span>' : ''
 	);
 }
 
