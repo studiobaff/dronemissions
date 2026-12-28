@@ -205,3 +205,7 @@ html body #boxed #header-outer,html body #boxed #header-space,html body #boxed #
 html:lang(ja) body .sb :is(em,i){font-style:normal}
 html:lang(ja) body .sb :is(h1,h2,h3,p,.sb-serif,li,dd){letter-spacing:normal!important;word-spacing:normal!important;word-break:auto-phrase;line-break:strict}
 html:lang(ja) body .sb :is(h1,h2,h3){line-height:1.2}
+/* Showreel im Startbild: volle 16:9-Höhe statt Bildstreifen */
+.sb-slide-hero .sb-heroimg.sb-reel{flex:none}
+.sb-slide-hero .sb-reel .sb-pi{flex:none;height:auto;aspect-ratio:16/9;max-height:86svh}
+@media(max-width:600px){.sb-slide-hero .sb-reel .sb-pi{aspect-ratio:auto;height:62svh}}

@@ -367,3 +367,81 @@
 - Video-Beschriftung (aria) und Credit über sb_t() übersetzbar; EN-Strings in en.json. Andere Sprachen: deutsch, bis Strings ergänzt sind.
 - Live geprüft (1440/390, /, /en/, /ja/): Video spielt (Desktop 1080, Handy 720), keine Fehler, kein waagrechtes Scrollen.
 - Galerie „Aktuelle Arbeiten“ (war im Plugin) ist noch NICHT im regulären Layout – Bilder müssten in die Mediathek, dann [sb_galerie ids=…].
+## 17.12.2026 – Showreel 2026 (in Arbeit, Branch `claude/adoring-meitner-rqybum`)
+- Florian: „Verbindungsbahn“ = **VBB** (Vimeo-Ordner VBB_2025, Bürgerinfo-Filme 2025/26, privat/unlisted), nicht Wientalquerung 2018.
+  Auswahl „Reel 2026“, 30 s, Video bevorzugt (Galerie evtl. zusätzlich), zusätzlich eine Fassung mit Musik (Musik liefert Florian).
+- Vimeo-Konto hat 280 Videos (viele unlisted): u. a. VBB_2025, Ersatzbrücke Ebenfurth Okt 2026, Ebenfurth Feb 2026, Wunderlgasse W15 (Dez 2026).
+- Arbeitsordner: `studiobaff-redesign/reel/` (Schnittliste `schnitt.json`, Skript `reel.sh`).
+- **v1 fertig**: 30,4 s, 13 Einstellungen à 2,8 s, Überblendung 0,5 s, stumm, ohne Text, kein Rohmaterial.
+  Reihenfolge: Ersatzbrücke Ebenfurth 2026 → VBB → Ebenfurth Nacht → VBB → Brückenverschub 2026 → Zeitraffer Feb 2026 →
+  Wunderlgasse (von Florian freigegeben 17.12.) → Flughafenspange 2023 → Ebreichsdorf FPV 2023 → Lauterach Luft 2023 →
+  Stockerau 2022 (Balken weggeschnitten) → APG 2021 (Footage Collection, ohne Untertitel) → Ebenfurth Abendlicht.
+  Fenster so gelegt, dass keine Einblendungen/harten Schnitte drin sind (scdet geprüft).
+- Dateien: `studiobaff-startseite/assets/reel-1080.mp4` (7,2 MB, 2-pass 1,9 Mbit/s, faststart), `reel-720.mp4` (5,4 MB), `reel-poster.jpg`.
+  Neu bauen: `reel/reel.sh <arbeitsordner> [ohne=6]` (z. B. ohne Wunderlgasse), danach Web-Kodierung wie in `reel/README.md`.
+- Einbettung: Plugin studiobaff-startseite **1.2.0** (Video statt hero.jpg, Quelle per JS: ≤900 px → 720p; bei
+  prefers-reduced-motion/Save-Data nur Poster; Pause-Knopf). Child-Theme **1.2.0**: `[sb_hero video="ID/URL" video_mobil="…" poster="…"]`.
+  ZIPs neu gebaut. Lokal getestet (Playwright 1440/390): Video spielt, keine JS-Fehler, kein Querscrollen.
+- Vorschau-Artifact „studiobaff – Showreel 2026 (Vorschau)“: https://claude.ai/artifact/BYvmxaezmdcfWHZSb7CGGX (privat),
+  Seite `reel/vorschau.html` (+ Galerie-Alternative als Wischleiste, Bilder in `reel/galerie/`).
+- **Abgenommen**: Reel v1 von Florian freigegeben (Stand im Branch = finale stumme Fassung für die Startseite).
+- Offen: Musikfassung (Track von Florian, lizenziert – nicht Artlist aus den Filmen);
+  Bildschirmaufnahmen Art-O-Mat/Splat für das Reel.
+
+## 28.12.2026 – Galerie als Shortcode (Child-Theme 1.3.0)
+- `[sb_galerie ids="…" titel="…" rechts="…" link="…" ton="weiss|schwarz|grau"]`, WPBakery-Element „Galerie (Wischleiste)“ (attach_images).
+  Wischleiste mit Scroll-Snap, Pfeil-Knöpfe (am Rand deaktiviert) + Pfeiltasten (blockieren dabei die Projekt-Pfeilnavigation nicht global),
+  Bildunterschrift/Credit aus der Mediathek, ab Bild 3 lazy. Ungültige IDs werden übersprungen.
+- Außerdem: sb_hero-Felder video / video_mobil / poster jetzt auch im WPBakery-Element.
+- Getestet mit PHP-Stubs + Playwright (1440/390): blättern per Klick/Taste, keine JS-Fehler, kein Querscrollen. Nicht in echtem WordPress getestet.
+- Noch nicht auf einer Seite eingesetzt: Bilder (z. B. `reel/galerie/r00–r05.jpg`) in die Mediathek laden, IDs in den Shortcode.
+
+## 28.12.2026 – Galerie unter dem Reel (Plugin studiobaff-startseite 1.3.0)
+- Unter dem Showreel: Abschnitt „Aktuelle Arbeiten“ als Wischleiste mit 10 Bildern (Ebenfurth 2026, VBB 2026, Brückenverschub 2026,
+  Art-O-Mat Plus 2026, Flughafenspange 2023, Ebreichsdorf 2023, Lauterach 2023, Stockerau 2022, APG 2021), Bildunterschrift „Projekt · Jahr“.
+  Bilder in `studiobaff-startseite/assets/galerie/` (max. 1440 px), Liste `$gal` im Plugin. Eigenständig, braucht das Child-Theme nicht.
+- Erster Bildschirm bleibt Headline + Reel (main min-height 100svh − Header), Galerie folgt beim Scrollen, danach Fußzeile.
+- Getestet (PHP-Stubs + Playwright 1440/390): Video läuft, Blättern per Klick/Taste, keine 404/JS-Fehler, kein Querscrollen. ZIP neu.
+
+## 28.12.2026 – Reel v2 in Vorbereitung (offen)
+- Wünsche Florian: APG andere Einstellungen; Wunderlgasse mehr Details (2–3 Einstellungen); „Park&Ride der Zukunft“ dazu.
+- „Park&Ride der Zukunft“ = 3D-Film im Vimeo-Ordner „stockerau“: 748758884 (Sept. 2022), 768173030 „²“ (Nov. 2022, 6:55),
+  860969942 „P&R Stockerau_2023.1“ (47 s). Gehört zu `anschlussstelle-stockerau-mitte`. Untertitel unten links → nur Stellen ohne Text (z. B. 2:40, 4:30, 6:35 in 768173030).
+- Wunderlgasse: Homepage-Fassung 1251745891 hat „WUNDERDORF“-Logo im Bild (Nacht nur dort) → nicht nehmen ohne logofreie Quelle.
+- Auswahl-Artifact „Showreel – Einstellungen wählen“: https://claude.ai/artifact/MxQy4ajxF6mrHd8GRufRjE (Kürzel P0–P3, A0–A3, W0–W5).
+- Problem 28.12.: api.vimeo.com antwortet 401, obwohl das Network secret in der Umgebung steht → Token neu speichern lassen.
+  Standbilder gehen über den Vimeo-Connector (get_video_frame), Video-Downloads dafür aber nicht.
+- Auswahl Florian 28.12.: P0, P2, P3 · A0, A2, A3 · W0, W2, W3, W5 → `reel/schnitt-v2.json` (20 Einstellungen à 2,0 s, Überblendung 0,4 s ≈ 32 s).
+  W5 (Nacht) nur aus der Homepage-Fassung mit Logo → Bildausschnitt so gewählt, dass das Logo oben links wegfällt (≈ 13 % Zoom); prüfen.
+  Bauen: `SCHNITT=reel/schnitt-v2.json XF=0.4 reel/reel.sh <ordner>`.
+- (erledigt 28.12.) Blocker: Proxy meldet „upstream auth failed: connection Vimeo API Token (mit Edit)“ → gespeicherter Token wird von Vimeo abgelehnt
+  (auch nach Neuspeichern über das Formular). Neuer Token nötig (developer.vimeo.com → App → Token mit Scopes public, private, video_files).
+- **Reel v2 geschnitten** (28.12.): 32,4 s, 20 Einstellungen, alle ohne Einblendung/harten Schnitt geprüft (W5 auf 40,64 s, A3 auf 67,0 s verschoben).
+  Dateien `reel/v2/reel-1080.mp4` (7,6 MB), `reel-720.mp4` (5,8 MB), `reel-poster.jpg`; Vorschau-Artifact aktualisiert (Version „Reel v2“).
+  Plugin enthält noch **v1** – nach Abnahme die drei Dateien nach `studiobaff-startseite/assets/` kopieren, Version 1.3.1, ZIP neu.
+- Vimeo-Token: Florian hat einen Token in den Chat kopiert – nicht verwendet; ihm geraten, ihn zu widerrufen. Danach funktionierte der Zugang über das Formular.
+- **Reel v3** (28.12.): Wünsche Florian umgesetzt – Flughafenspange länger (3,6 s, Grundwasser-Pfeile statt abgebrochener Spundwand-Bewegung),
+  neu P4 Überkopfanzeige (860969942 @22,4 s, „ab 7:02 · 721 Frei · 10 Frei“, A22-Schild weggeschnitten),
+  Schluss = Kran am Abend im Sonnenuntergang (Footage Collection 1246854151 @286,6 s, 3 s). 21 Einstellungen, 37,4 s, 7,9 / 6,6 MB.
+  Dateien in `reel/v2/` (Name bleibt), Schnittliste `reel/schnitt-v2.json`, Vorschau-Artifact Version „Reel v3“. Plugin weiter v1 bis zur Abnahme.
+- Footage Collection Ebenfurth Okt. 2026 (1246854151, 6 min, ohne Texte) ist die beste Quelle für weitere Ebenfurth-Motive (Ballast laden ca. 86–100 s).
+- Material auf Florians Rechner (G:\ÖBB\Ebenfurth\Video\delivery\…) ist aus der Cloud nicht erreichbar; Aufgabe „Ebenfurth-Kranmaterial von G: fürs Showreel aufbereiten“
+  als lokale Sitzung vorgeschlagen (legt Clips in `reel/lokal/`). Nachricht an lokale Sitzung 0e3633c2-… nicht zustellbar (lokale Sitzungen von hier nicht adressierbar).
+- **28.12. Reel v3 abgenommen** (Florian). Plugin `studiobaff-startseite` **1.3.1**: assets/reel-1080.mp4 (7,9 MB), reel-720.mp4 (6,6 MB), reel-poster.jpg = v3;
+  readme ergänzt, ZIP neu (~17 MB). Getestet mit PHP-Stubs + Playwright (1440/390: Video spielt, Galerie direkt darunter, keine Fehler).
+  Installation durch Florian (vorher Backup; Cache leeren – Dateien tragen ?v=1.3.1).
+- Offen: Musikfassung (lizenzierter Track von Florian), Bildschirmaufnahmen Art-O-Mat/Splat, Kranmaterial von G: (lokale Sitzung, `reel/lokal/`),
+  im Chat gezeigten Vimeo-Token widerrufen.
+- **Reel v3.1** (28.12.): neu Einstellung 7 „Kranaufbau“ (Footage Collection 1246854151 @86,4 s, 2,4 s, Eisele-Kran + Ballast-Lkw von oben, ohne Text).
+  22 Einstellungen, 39,4 s, 8,3 / 7,0 MB in `reel/v2/`, Vorschau „Reel v3.1“. → abgenommen, **Plugin 1.3.2** enthält v3.1 (ZIP ~18 MB, getestet 1440/390, keine Fehler). Installation durch Florian, danach Cache leeren.
+- 28.12.: **Plugin 1.3.2 live** auf studiobaff.com (sb-deploy/v1/status), Startseite liefert reel-1080.mp4?v=1.3.2 mit 8 297 680 Bytes = v3.1. Deploy künftig: `./deploy.sh plugin studiobaff-startseite` (Skript auf Branch claude/beautiful-euler-nfjrq2).
+
+## 28.12.2026 – Merge, Reel-Höhe, Projektseiten-Prüfung (Sitzung amazing-gauss)
+- Branches beautiful-euler (Theme 1.3.1) und adoring-meitner (Reel v3.1, Galerie, Plugin 1.3.2) in claude/amazing-gauss-dawesj gemergt → Theme 1.3.2 deployt.
+- Reel v3.1 ist bereits auf Home 3356 (sb_hero video=4169 video_mobil=4170 poster=4171, identisch mit plugin-assets). Meine Doppel-Uploads 4172–4174 wieder gelöscht.
+- Theme 1.3.3: Reel im Startbild volle 16:9-Höhe (max 86svh), Handy 62svh statt flachem Bildstreifen. Geprüft: spielt, 1440 → 774 px hoch, 390 → 523 px.
+- Projektseiten: alle 36 DE geprüft (1440/390): 200, kein Überlauf, keine kaputten Bilder, Schrift Condensed, keine alten Kundennamen.
+  Vimeo-Player meldet im Testbrowser 401 – Videos sind laut API öffentlich + einbettbar → Bot-Sperre der Testumgebung, kein Seitenfehler.
+- Ohne Video: „Bahnhof Hennersdorf Film“ (3164) und „ÖSGI Jubiläum, Hofburg“ (3392). Kandidaten: 327951876 „BHf Hennersdorf“ (wird schon bei anderem Projekt genutzt),
+  ÖSGI-Serie 2011 (z. B. 61815521 Finale, 61874164 „The beginning“). Florian fragen.
+- „freie-zeitraffer“ (Zeitraffer Terenten/Neusiedler See/Peking) ist veröffentlicht + übersetzt, obwohl Florian am 17.12. „freie Zeitraffer weglassen“ sagte → klären.
