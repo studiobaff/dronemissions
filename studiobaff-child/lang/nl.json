@@ -61,7 +61,22 @@
   "Film: studiobaff": "Film: studiobaff",
   "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Productvisualisatie: studiobaff · Fabrikant: Hussl",
   "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Bureau: Jung von Matt",
-  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Verdubbeling van de Pottendorfer Linie – station Achau, studie optimalisatie stations 2013, variant verlaagd stationsplein"
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Verdubbeling van de Pottendorfer Linie – station Achau, studie optimalisatie stations 2013, variant verlaagd stationsplein",
+  "Aktuelle Arbeiten": "Recent werk",
+  "Bildergalerie": "Galerij",
+  "Zurück": "Vorige",
+  "Weiter": "Volgende",
+  "Showreel: Ausschnitte aus aktuellen Projekten": "Showreel: fragmenten uit recente projecten",
+  "Video anhalten": "Video pauzeren",
+  "Ersatzbrücke Ebenfurth · 2026": "Vervangende brug Ebenfurth · 2026",
+  "Ebenfurth Brückenverschub · 2026": "Brugverschuiving Ebenfurth · 2026",
+  "ÖBB Flughafenspange · 2023": "ÖBB Luchthavenverbinding · 2023",
+  "Anschlussstelle Stockerau Mitte · 2022": "Aansluiting Stockerau Mitte · 2022",
+  "Bahnhof Ebreichsdorf · 2023": "Station Ebreichsdorf · 2023",
+  "Haltestelle Lauterach · 2023": "Halte Lauterach · 2023",
+  "Art-O-Mat Plus · 2026": "Art-O-Mat Plus · 2026",
+  "APG Zentralraum Oberösterreich · 2021": "APG centrale regio Opper-Oostenrijk · 2021",
+  "Verbindungsbahn · 2026": "Verbindungsbahn · 2026"
  },
  "footer": "studiobaff.com OG | <a href=\"{imprint}\">Colofon</a> | <a href=\"{privacy}\">Privacyverklaring (in het Duits)</a> | <a href=\"{contact}\">Contact</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Algemene voorwaarden (in het Duits)</a>",
  "menu": {
@@ -101,7 +116,7 @@
   "3356": {
    "title": "Home",
    "slug": "home-nl",
-   "content": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"Fotografie, 3D, film, spatial capture en digitale toepassingen – voor projecten die uitleg nodig hebben.\" info=\"Infrastructuur · Architectuur · Cultuur · Design · Web<br>Al meer dan 25 jaar, Wenen\"]We maken het complexe <em>zichtbaar.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Houding\" ton=\"schwarz\"][sb_statement]We maken beelden voor <em>het nieuwe, het bijzondere en het moeilijk grijpbare</em> – en maken het begrijpelijk.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Diensten\"][sb_teaser titel=\"Wat we doen\" link=\"{page:3397}\" rechts=\"Alle diensten →\"]\nInfrastructuur & openbare ruimte\nFotografie, video & drone\nSpatial capture & 360°\n3D-visualisatie & animatie\nWebapps, websites & webshops\nGrafisch ontwerp & typografie\nCommunicatie & concept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Werk\" ton=\"grau\"][sb_featured titel=\"Geselecteerd werk\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Contact\" ton=\"akzent\"][sb_contact titel=\"Wil je jouw project <em>zichtbaar</em> maken?\" button=\"Neem contact op →\" link=\"{page:3400}\" ton=\"akzent\"]We helpen complexe projecten uit te leggen, te documenteren, te visualiseren en digitaal toegankelijk te maken.[/sb_contact][/sb_slide]"
+   "content": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"Fotografie, 3D, film, spatial capture en digitale toepassingen – voor projecten die uitleg nodig hebben.\" info=\"Infrastructuur · Architectuur · Cultuur · Design · Web<br>Al meer dan 25 jaar, Wenen\"]We maken het complexe <em>zichtbaar.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Galerie\"][sb_galerie ids=\"4187,4188,4189,4190,4191,4192,4193,4194,4195,4196\" titel=\"Recent werk\"][/sb_slide]\n\n[sb_slide name=\"Houding\" ton=\"schwarz\"][sb_statement]We maken beelden voor <em>het nieuwe, het bijzondere en het moeilijk grijpbare</em> – en maken het begrijpelijk.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Diensten\"][sb_teaser titel=\"Wat we doen\" link=\"{page:3397}\" rechts=\"Alle diensten →\"]\nInfrastructuur & openbare ruimte\nFotografie, video & drone\nSpatial capture & 360°\n3D-visualisatie & animatie\nWebapps, websites & webshops\nGrafisch ontwerp & typografie\nCommunicatie & concept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Werk\" ton=\"grau\"][sb_featured titel=\"Geselecteerd werk\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Contact\" ton=\"akzent\"][sb_contact titel=\"Wil je jouw project <em>zichtbaar</em> maken?\" button=\"Neem contact op →\" link=\"{page:3400}\" ton=\"akzent\"]We helpen complexe projecten uit te leggen, te documenteren, te visualiseren en digitaal toegankelijk te maken.[/sb_contact][/sb_slide]"
   },
   "3397": {
    "title": "Diensten",

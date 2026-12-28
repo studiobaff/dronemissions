@@ -85,7 +85,6 @@ add_shortcode( 'sb_galerie', function ( $a ) {
 	if ( ! $ids ) {
 		return '';
 	}
-	$en    = sb_is_en();
 	$items = '';
 	foreach ( $ids as $i => $id ) {
 		$img = wp_get_attachment_image( $id, 'sb-wide', false, [ 'loading' => $i < 2 ? 'eager' : 'lazy', 'sizes' => '(max-width: 900px) 84vw, 720px' ] );
@@ -108,10 +107,10 @@ add_shortcode( 'sb_galerie', function ( $a ) {
 		'<div class="sb sb-gal %s"><div class="sb-w">%s<div class="sb-strip" tabindex="0" role="region" aria-label="%s">%s</div><div class="sb-gnav"><button type="button" data-d="-1" aria-label="%s">←</button><button type="button" data-d="1" aria-label="%s">→</button></div></div></div>',
 		esc_attr( SB_TON[ $a['ton'] ] ?? '' ),
 		sb_head( $a['titel'], $a['rechts'], $a['link'] ),
-		esc_attr( $a['titel'] !== '' ? wp_strip_all_tags( $a['titel'] ) : ( $en ? 'Gallery' : 'Bildergalerie' ) ),
+		esc_attr( $a['titel'] !== '' ? wp_strip_all_tags( $a['titel'] ) : sb_t( 'Bildergalerie' ) ),
 		$items,
-		esc_attr( $en ? 'Previous' : 'Zurück' ),
-		esc_attr( $en ? 'Next' : 'Weiter' )
+		esc_attr( sb_t( 'Zurück' ) ),
+		esc_attr( sb_t( 'Weiter' ) )
 	);
 } );
 

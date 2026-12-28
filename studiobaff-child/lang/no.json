@@ -61,7 +61,22 @@
   "Film: studiobaff": "Film: studiobaff",
   "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Produktvisualisering: studiobaff · Produsent: Hussl",
   "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Byrå: Jung von Matt",
-  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Dobbeltspor på Pottendorf-linjen – Achau stasjon, studie om optimalisering av stasjoner 2013, alternativ med senket forplass"
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Dobbeltspor på Pottendorf-linjen – Achau stasjon, studie om optimalisering av stasjoner 2013, alternativ med senket forplass",
+  "Aktuelle Arbeiten": "Nylige arbeider",
+  "Bildergalerie": "Galleri",
+  "Zurück": "Forrige",
+  "Weiter": "Neste",
+  "Showreel: Ausschnitte aus aktuellen Projekten": "Showreel: utdrag fra aktuelle prosjekter",
+  "Video anhalten": "Sett videoen på pause",
+  "Ersatzbrücke Ebenfurth · 2026": "Erstatningsbrua i Ebenfurth · 2026",
+  "Ebenfurth Brückenverschub · 2026": "Brusskyving i Ebenfurth · 2026",
+  "ÖBB Flughafenspange · 2023": "ÖBB Flyplassforbindelsen · 2023",
+  "Anschlussstelle Stockerau Mitte · 2022": "Kryss Stockerau Mitte · 2022",
+  "Bahnhof Ebreichsdorf · 2023": "Ebreichsdorf stasjon · 2023",
+  "Haltestelle Lauterach · 2023": "Lauterach holdeplass · 2023",
+  "Art-O-Mat Plus · 2026": "Art-O-Mat Plus · 2026",
+  "APG Zentralraum Oberösterreich · 2021": "APG sentralregionen i Oberösterreich · 2021",
+  "Verbindungsbahn · 2026": "Verbindungsbahn · 2026"
  },
  "footer": "studiobaff.com OG | <a href=\"{imprint}\">Juridisk informasjon</a> | <a href=\"{privacy}\">Personvernerklæring (på tysk)</a> | <a href=\"{contact}\">Kontakt</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Forretningsvilkår (på tysk)</a>",
  "menu": {
@@ -101,7 +116,7 @@
   "3356": {
    "title": "Hjem",
    "slug": "home-no",
-   "content": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"Fotografi, 3D, film, spatial capture og digitale løsninger – for prosjekter som trenger å forklares.\" info=\"Infrastruktur · Arkitektur · Kultur · Design · Web<br>I over 25 år, Wien\"]Vi gjør det komplekse <em>synlig.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Holdning\" ton=\"schwarz\"][sb_statement]Vi skaper bilder for <em>det nye, det spesielle og det som er vanskelig å gripe</em> – og gjør det forståelig.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Tjenester\"][sb_teaser titel=\"Hva vi gjør\" link=\"{page:3397}\" rechts=\"Alle tjenester →\"]\nInfrastruktur og offentlige rom\nFotografi, video og drone\nSpatial capture og 360°\n3D-visualisering og animasjon\nWebapper, nettsteder og nettbutikker\nGrafisk design og typografi\nKommunikasjon og konsept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Arbeider\" ton=\"grau\"][sb_featured titel=\"Utvalgte arbeider\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Kontakt\" ton=\"akzent\"][sb_contact titel=\"Vil du gjøre prosjektet ditt <em>synlig</em>?\" button=\"Ta kontakt →\" link=\"{page:3400}\" ton=\"akzent\"]Vi hjelper deg med å forklare, dokumentere, visualisere og gjøre komplekse prosjekter digitalt tilgjengelige.[/sb_contact][/sb_slide]"
+   "content": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"Fotografi, 3D, film, spatial capture og digitale løsninger – for prosjekter som trenger å forklares.\" info=\"Infrastruktur · Arkitektur · Kultur · Design · Web<br>I over 25 år, Wien\"]Vi gjør det komplekse <em>synlig.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Galerie\"][sb_galerie ids=\"4187,4188,4189,4190,4191,4192,4193,4194,4195,4196\" titel=\"Nylige arbeider\"][/sb_slide]\n\n[sb_slide name=\"Holdning\" ton=\"schwarz\"][sb_statement]Vi skaper bilder for <em>det nye, det spesielle og det som er vanskelig å gripe</em> – og gjør det forståelig.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Tjenester\"][sb_teaser titel=\"Hva vi gjør\" link=\"{page:3397}\" rechts=\"Alle tjenester →\"]\nInfrastruktur og offentlige rom\nFotografi, video og drone\nSpatial capture og 360°\n3D-visualisering og animasjon\nWebapper, nettsteder og nettbutikker\nGrafisk design og typografi\nKommunikasjon og konsept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Arbeider\" ton=\"grau\"][sb_featured titel=\"Utvalgte arbeider\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Kontakt\" ton=\"akzent\"][sb_contact titel=\"Vil du gjøre prosjektet ditt <em>synlig</em>?\" button=\"Ta kontakt →\" link=\"{page:3400}\" ton=\"akzent\"]Vi hjelper deg med å forklare, dokumentere, visualisere og gjøre komplekse prosjekter digitalt tilgjengelige.[/sb_contact][/sb_slide]"
   },
   "3397": {
    "title": "Tjenester",

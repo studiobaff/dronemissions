@@ -61,7 +61,22 @@
   "Film: studiobaff": "映像：studiobaff",
   "Produktvisualisierung: studiobaff · Hersteller: Hussl": "製品ビジュアライゼーション：studiobaff · メーカー：Hussl",
   "3D: studiobaff · Agentur: Jung von Matt": "3D：studiobaff · エージェンシー：Jung von Matt",
-  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "ポッテンドルフ線複線化――アッハウ駅、駅最適化検討2013、駅前広場掘り下げ案"
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "ポッテンドルフ線複線化――アッハウ駅、駅最適化検討2013、駅前広場掘り下げ案",
+  "Aktuelle Arbeiten": "最近の仕事",
+  "Bildergalerie": "ギャラリー",
+  "Zurück": "前へ",
+  "Weiter": "次へ",
+  "Showreel: Ausschnitte aus aktuellen Projekten": "ショーリール：最近のプロジェクトから",
+  "Video anhalten": "動画を一時停止",
+  "Ersatzbrücke Ebenfurth · 2026": "エーベンフルト架け替え橋 · 2026",
+  "Ebenfurth Brückenverschub · 2026": "エーベンフルト橋の横移動 · 2026",
+  "ÖBB Flughafenspange · 2023": "ÖBB 空港連絡線 · 2023",
+  "Anschlussstelle Stockerau Mitte · 2022": "シュトッケラウ・ミッテ・インターチェンジ · 2022",
+  "Bahnhof Ebreichsdorf · 2023": "エープライヒスドルフ駅 · 2023",
+  "Haltestelle Lauterach · 2023": "ラウテラッハ駅 · 2023",
+  "Art-O-Mat Plus · 2026": "Art-O-Mat Plus · 2026",
+  "APG Zentralraum Oberösterreich · 2021": "APG オーバーエスターライヒ中央地域 · 2021",
+  "Verbindungsbahn · 2026": "Verbindungsbahn · 2026"
  },
  "footer": "studiobaff.com OG | <a href=\"{imprint}\">運営者情報</a> | <a href=\"{privacy}\">プライバシーポリシー（ドイツ語）</a> | <a href=\"{contact}\">お問い合わせ</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">取引約款（ドイツ語）</a>",
  "menu": {
@@ -101,7 +116,7 @@
   "3356": {
    "title": "ホーム",
    "slug": "home-ja",
-   "content": "[sb_slide name=\"スタート\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"写真、3D、映像、空間キャプチャ、デジタルアプリケーション――説明を必要とするプロジェクトのために。\" info=\"インフラ · 建築 · 文化 · デザイン · Web<br>25年以上の実績、ウィーン\"]複雑なものを<em>見える形に。</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"姿勢\" ton=\"schwarz\"][sb_statement]私たちは<em>新しいもの、特別なもの、捉えにくいもの</em>のためにビジュアルをつくり、わかりやすく伝えます。[/sb_statement][/sb_slide]\n\n[sb_slide name=\"サービス\"][sb_teaser titel=\"私たちの仕事\" link=\"{page:3397}\" rechts=\"サービス一覧 →\"]\nインフラ・公共空間\n写真・映像・ドローン\n空間キャプチャ・360°\n3Dビジュアライゼーション・アニメーション\nWebアプリ・Webサイト・オンラインショップ\nグラフィック・タイポグラフィ\nコミュニケーション・コンセプト\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"実績\" ton=\"grau\"][sb_featured titel=\"主な実績\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"お問い合わせ\" ton=\"akzent\"][sb_contact titel=\"プロジェクトを<em>見える形に</em>しませんか？\" button=\"お問い合わせ →\" link=\"{page:3400}\" ton=\"akzent\"]複雑なプロジェクトの説明、記録、可視化、そしてデジタルでの公開をお手伝いします。[/sb_contact][/sb_slide]"
+   "content": "[sb_slide name=\"スタート\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"写真、3D、映像、空間キャプチャ、デジタルアプリケーション――説明を必要とするプロジェクトのために。\" info=\"インフラ · 建築 · 文化 · デザイン · Web<br>25年以上の実績、ウィーン\"]複雑なものを<em>見える形に。</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Galerie\"][sb_galerie ids=\"4187,4188,4189,4190,4191,4192,4193,4194,4195,4196\" titel=\"最近の仕事\"][/sb_slide]\n\n[sb_slide name=\"姿勢\" ton=\"schwarz\"][sb_statement]私たちは<em>新しいもの、特別なもの、捉えにくいもの</em>のためにビジュアルをつくり、わかりやすく伝えます。[/sb_statement][/sb_slide]\n\n[sb_slide name=\"サービス\"][sb_teaser titel=\"私たちの仕事\" link=\"{page:3397}\" rechts=\"サービス一覧 →\"]\nインフラ・公共空間\n写真・映像・ドローン\n空間キャプチャ・360°\n3Dビジュアライゼーション・アニメーション\nWebアプリ・Webサイト・オンラインショップ\nグラフィック・タイポグラフィ\nコミュニケーション・コンセプト\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"実績\" ton=\"grau\"][sb_featured titel=\"主な実績\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"お問い合わせ\" ton=\"akzent\"][sb_contact titel=\"プロジェクトを<em>見える形に</em>しませんか？\" button=\"お問い合わせ →\" link=\"{page:3400}\" ton=\"akzent\"]複雑なプロジェクトの説明、記録、可視化、そしてデジタルでの公開をお手伝いします。[/sb_contact][/sb_slide]"
   },
   "3397": {
    "title": "サービス",

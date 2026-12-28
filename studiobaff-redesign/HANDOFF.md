@@ -366,7 +366,12 @@
   Ebenso in allen `lang/xx.json` (pages.3356), damit der Polylang-Abgleich das Reel nicht wieder entfernt.
 - Video-Beschriftung (aria) und Credit über sb_t() übersetzbar; EN-Strings in en.json. Andere Sprachen: deutsch, bis Strings ergänzt sind.
 - Live geprüft (1440/390, /, /en/, /ja/): Video spielt (Desktop 1080, Handy 720), keine Fehler, kein waagrechtes Scrollen.
-- Galerie „Aktuelle Arbeiten“ (war im Plugin) ist noch NICHT im regulären Layout – Bilder müssten in die Mediathek, dann [sb_galerie ids=…].
+- **Galerie „Aktuelle Arbeiten“ live (Theme 1.3.4)**: eigenes Kapitel direkt unter dem Startbild auf allen 12 Startseiten,
+  `[sb_slide name="Galerie"][sb_galerie ids="4187,…,4196" titel="…"][/sb_slide]` (Mediathek 4187–4196, Beschriftung „Projekt · Jahr“ deutsch im Medienfeld).
+  Übersetzungen (Titel, Bildunterschriften, Zurück/Weiter, Video-Beschriftung) in lang/xx.json → strings (maschinell, zum Gegenlesen).
+  sb_galerie nutzt jetzt sb_t() statt sb_is_en(). Backups: backup-vor-reel-2026-12-28/home-*-vor-galerie.json.
+  Theme 1.3.3 (andere Sitzung, amazing-gauss: Reel volle Höhe) vorher hereingemergt – nichts überschrieben.
+  Live geprüft (/, /fr/ 1440, / + /ja/ 390): 10 Bilder, Blättern geht, Reel spielt, keine Fehler.
 ## 17.12.2026 – Showreel 2026 (in Arbeit, Branch `claude/adoring-meitner-rqybum`)
 - Florian: „Verbindungsbahn“ = **VBB** (Vimeo-Ordner VBB_2025, Bürgerinfo-Filme 2025/26, privat/unlisted), nicht Wientalquerung 2018.
   Auswahl „Reel 2026“, 30 s, Video bevorzugt (Galerie evtl. zusätzlich), zusätzlich eine Fassung mit Musik (Musik liefert Florian).

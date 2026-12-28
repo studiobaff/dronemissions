@@ -61,7 +61,22 @@
   "Film: studiobaff": "Film: studiobaff",
   "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Visualizzazione prodotto: studiobaff · Produttore: Hussl",
   "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Agenzia: Jung von Matt",
-  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Raddoppio della linea di Pottendorf – stazione di Achau, studio di ottimizzazione delle stazioni 2013, variante con piazzale ribassato"
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Raddoppio della linea di Pottendorf – stazione di Achau, studio di ottimizzazione delle stazioni 2013, variante con piazzale ribassato",
+  "Aktuelle Arbeiten": "Lavori recenti",
+  "Bildergalerie": "Galleria",
+  "Zurück": "Precedente",
+  "Weiter": "Successivo",
+  "Showreel: Ausschnitte aus aktuellen Projekten": "Showreel: estratti da progetti recenti",
+  "Video anhalten": "Metti in pausa il video",
+  "Ersatzbrücke Ebenfurth · 2026": "Ponte sostitutivo di Ebenfurth · 2026",
+  "Ebenfurth Brückenverschub · 2026": "Varo del ponte di Ebenfurth · 2026",
+  "ÖBB Flughafenspange · 2023": "ÖBB Bretella dell’aeroporto · 2023",
+  "Anschlussstelle Stockerau Mitte · 2022": "Svincolo Stockerau Mitte · 2022",
+  "Bahnhof Ebreichsdorf · 2023": "Stazione di Ebreichsdorf · 2023",
+  "Haltestelle Lauterach · 2023": "Fermata di Lauterach · 2023",
+  "Art-O-Mat Plus · 2026": "Art-O-Mat Plus · 2026",
+  "APG Zentralraum Oberösterreich · 2021": "APG – area centrale dell'Alta Austria · 2021",
+  "Verbindungsbahn · 2026": "Verbindungsbahn · 2026"
  },
  "footer": "studiobaff.com OG | <a href=\"{imprint}\">Note legali</a> | <a href=\"{privacy}\">Informativa sulla privacy (in tedesco)</a> | <a href=\"{contact}\">Contatti</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Condizioni generali (in tedesco)</a>",
  "menu": {
@@ -101,7 +116,7 @@
   "3356": {
    "title": "Home",
    "slug": "home-it",
-   "content": "[sb_slide name=\"Inizio\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"Fotografia, 3D, film, spatial capture e applicazioni digitali – per progetti che hanno bisogno di essere spiegati.\" info=\"Infrastrutture · Architettura · Cultura · Design · Web<br>Da oltre 25 anni, Vienna\"]Rendiamo <em>visibile</em> ciò che è complesso.[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Approccio\" ton=\"schwarz\"][sb_statement]Creiamo immagini per <em>il nuovo, il particolare e ciò che è difficile da afferrare</em> – e lo rendiamo comprensibile.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Servizi\"][sb_teaser titel=\"Cosa facciamo\" link=\"{page:3397}\" rechts=\"Tutti i servizi →\"]\nInfrastrutture & spazio pubblico\nFotografia, video & drone\nSpatial capture & 360°\nVisualizzazione 3D & animazione\nWeb app, siti web & shop\nGrafica & tipografia\nComunicazione & concept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Lavori\" ton=\"grau\"][sb_featured titel=\"Lavori selezionati\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Contatti\" ton=\"akzent\"][sb_contact titel=\"Volete rendere <em>visibile</em> il vostro progetto?\" button=\"Contattateci →\" link=\"{page:3400}\" ton=\"akzent\"]Vi aiutiamo a spiegare, documentare, visualizzare e rendere accessibili in digitale progetti complessi.[/sb_contact][/sb_slide]"
+   "content": "[sb_slide name=\"Inizio\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"Fotografia, 3D, film, spatial capture e applicazioni digitali – per progetti che hanno bisogno di essere spiegati.\" info=\"Infrastrutture · Architettura · Cultura · Design · Web<br>Da oltre 25 anni, Vienna\"]Rendiamo <em>visibile</em> ciò che è complesso.[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Galerie\"][sb_galerie ids=\"4187,4188,4189,4190,4191,4192,4193,4194,4195,4196\" titel=\"Lavori recenti\"][/sb_slide]\n\n[sb_slide name=\"Approccio\" ton=\"schwarz\"][sb_statement]Creiamo immagini per <em>il nuovo, il particolare e ciò che è difficile da afferrare</em> – e lo rendiamo comprensibile.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Servizi\"][sb_teaser titel=\"Cosa facciamo\" link=\"{page:3397}\" rechts=\"Tutti i servizi →\"]\nInfrastrutture & spazio pubblico\nFotografia, video & drone\nSpatial capture & 360°\nVisualizzazione 3D & animazione\nWeb app, siti web & shop\nGrafica & tipografia\nComunicazione & concept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Lavori\" ton=\"grau\"][sb_featured titel=\"Lavori selezionati\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Contatti\" ton=\"akzent\"][sb_contact titel=\"Volete rendere <em>visibile</em> il vostro progetto?\" button=\"Contattateci →\" link=\"{page:3400}\" ton=\"akzent\"]Vi aiutiamo a spiegare, documentare, visualizzare e rendere accessibili in digitale progetti complessi.[/sb_contact][/sb_slide]"
   },
   "3397": {
    "title": "Servizi",

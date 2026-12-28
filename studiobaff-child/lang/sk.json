@@ -61,7 +61,22 @@
   "Film: studiobaff": "Film: studiobaff",
   "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Vizualizácia produktu: studiobaff · Výrobca: Hussl",
   "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Agentúra: Jung von Matt",
-  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Zdvojkoľajnenie Pottendorfskej trate – stanica Achau, štúdia optimalizácie staníc 2013, variant so zníženým predpriestorom"
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Zdvojkoľajnenie Pottendorfskej trate – stanica Achau, štúdia optimalizácie staníc 2013, variant so zníženým predpriestorom",
+  "Aktuelle Arbeiten": "Aktuálne práce",
+  "Bildergalerie": "Galéria",
+  "Zurück": "Predchádzajúce",
+  "Weiter": "Ďalšie",
+  "Showreel: Ausschnitte aus aktuellen Projekten": "Showreel: ukážky z aktuálnych projektov",
+  "Video anhalten": "Pozastaviť video",
+  "Ersatzbrücke Ebenfurth · 2026": "Náhradný most Ebenfurth · 2026",
+  "Ebenfurth Brückenverschub · 2026": "Priečny posun mosta Ebenfurth · 2026",
+  "ÖBB Flughafenspange · 2023": "ÖBB Letisková spojka · 2023",
+  "Anschlussstelle Stockerau Mitte · 2022": "Diaľničná križovatka Stockerau Mitte · 2022",
+  "Bahnhof Ebreichsdorf · 2023": "Stanica Ebreichsdorf · 2023",
+  "Haltestelle Lauterach · 2023": "Zastávka Lauterach · 2023",
+  "Art-O-Mat Plus · 2026": "Art-O-Mat Plus · 2026",
+  "APG Zentralraum Oberösterreich · 2021": "APG – centrálny región Horného Rakúska · 2021",
+  "Verbindungsbahn · 2026": "Verbindungsbahn · 2026"
  },
  "footer": "studiobaff.com OG | <a href=\"{imprint}\">Impressum</a> | <a href=\"{privacy}\">Ochrana osobných údajov (v nemčine)</a> | <a href=\"{contact}\">Kontakt</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Obchodné podmienky (v nemčine)</a>",
  "menu": {
@@ -101,7 +116,7 @@
   "3356": {
    "title": "Úvod",
    "slug": "home-sk",
-   "content": "[sb_slide name=\"Úvod\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"Fotografia, 3D, film, spatial capture a digitálne aplikácie – pre projekty, ktoré treba vysvetliť.\" info=\"Infraštruktúra · Architektúra · Kultúra · Dizajn · Web<br>Viac ako 25 rokov, Viedeň\"]Zložité veci robíme <em>viditeľnými.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Prístup\" ton=\"schwarz\"][sb_statement]Tvoríme obrazy pre <em>nové, nezvyčajné a ťažko uchopiteľné</em> – a robíme ich zrozumiteľnými.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Služby\"][sb_teaser titel=\"Čo robíme\" link=\"{page:3397}\" rechts=\"Všetky služby →\"]\nInfraštruktúra & verejný priestor\nFotografia, video & dron\nSpatial capture & 360°\n3D vizualizácia & animácia\nWebové aplikácie, weby & e-shopy\nGrafika & typografia\nKomunikácia & koncept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Práce\" ton=\"grau\"][sb_featured titel=\"Vybrané práce\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Kontakt\" ton=\"akzent\"][sb_contact titel=\"Chcete svoj projekt <em>zviditeľniť</em>?\" button=\"Kontaktujte nás →\" link=\"{page:3400}\" ton=\"akzent\"]Pomáhame zložité projekty vysvetliť, zdokumentovať, vizualizovať a sprístupniť digitálne.[/sb_contact][/sb_slide]"
+   "content": "[sb_slide name=\"Úvod\"][sb_hero bild=\"3156\" video=\"4169\" video_mobil=\"4170\" poster=\"4171\" lead=\"Fotografia, 3D, film, spatial capture a digitálne aplikácie – pre projekty, ktoré treba vysvetliť.\" info=\"Infraštruktúra · Architektúra · Kultúra · Dizajn · Web<br>Viac ako 25 rokov, Viedeň\"]Zložité veci robíme <em>viditeľnými.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Galerie\"][sb_galerie ids=\"4187,4188,4189,4190,4191,4192,4193,4194,4195,4196\" titel=\"Aktuálne práce\"][/sb_slide]\n\n[sb_slide name=\"Prístup\" ton=\"schwarz\"][sb_statement]Tvoríme obrazy pre <em>nové, nezvyčajné a ťažko uchopiteľné</em> – a robíme ich zrozumiteľnými.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Služby\"][sb_teaser titel=\"Čo robíme\" link=\"{page:3397}\" rechts=\"Všetky služby →\"]\nInfraštruktúra & verejný priestor\nFotografia, video & dron\nSpatial capture & 360°\n3D vizualizácia & animácia\nWebové aplikácie, weby & e-shopy\nGrafika & typografia\nKomunikácia & koncept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Práce\" ton=\"grau\"][sb_featured titel=\"Vybrané práce\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Kontakt\" ton=\"akzent\"][sb_contact titel=\"Chcete svoj projekt <em>zviditeľniť</em>?\" button=\"Kontaktujte nás →\" link=\"{page:3400}\" ton=\"akzent\"]Pomáhame zložité projekty vysvetliť, zdokumentovať, vizualizovať a sprístupniť digitálne.[/sb_contact][/sb_slide]"
   },
   "3397": {
    "title": "Služby",
