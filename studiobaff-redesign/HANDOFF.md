@@ -253,3 +253,8 @@
 - Backup vorher: `backup-home-3356-vor-kursiv-2026-12-18.json`. Geprüft live: em kursiv, weiß wie der Rest.
 - Quellen nachgezogen: setup.php (Slide Haltung) und Prototyp index.html nutzen `<em>`.
 - EN (nur Prototyp/Entwurf-Artifact, live gibt es keine englische Seite): Wörterbuch-Eintrag ebenfalls mit `<em>` → „the new, the special and the hard to grasp“ kursiv, weiß. Geprüft mit EN-Umschalter.
+
+## 2026-12-28 – Englische Seite mit Polylang (in Arbeit, Branch claude/beautiful-euler-nfjrq2)
+- Auftrag Florian: „Englische Seite live mit Polylang anlegen“. ANDERE SITZUNG: bitte bis zum Abschluss-Eintrag hier keine Seiten 3356/3397–3401 und kein Hauptmenü 151 ändern.
+- Plan: Polylang (wordpress.org) per REST installieren → Sprachen DE (Standard, ohne /de/) + EN (/en/) → bestehende Inhalte DE zuweisen → EN-Seiten (Home, Services, Projects, Profile, Contact, Clients, Imprint) + EN-Projekte + EN-Kategorien anlegen und verknüpfen → EN-Menü + Sprachumschalter → Theme-Links sprachabhängig.
+- Einrichtung per Theme-Route (admin) `sb/v1/polylang` mit `tools/polylang.php`, Probelauf/`schreiben` wie setup.php.
