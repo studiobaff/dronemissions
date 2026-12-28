@@ -1,0 +1,311 @@
+{
+ "locale": "nl_NL",
+ "name": "Nederlands",
+ "flag": "nl",
+ "order": 9,
+ "short": "NL",
+ "strings": {
+  "Projekte": "projecten",
+  "Projektverzeichnis": "Projectoverzicht",
+  "Alle": "Alle",
+  "Jahr": "Jaar",
+  "Kunde": "Opdrachtgever",
+  "Leistung": "Dienst",
+  "Bereich": "Vakgebied",
+  "Bilder": "Beelden",
+  "← Verzeichnis": "← Overzicht",
+  "Vorheriges": "Vorige",
+  "Nächstes": "Volgende",
+  "Nächstes Projekt": "Volgend project",
+  "Live ansehen ↗": "Live bekijken ↗",
+  "Interaktiv ansehen": "Interactief bekijken",
+  "Alle Projekte →": "Alle projecten →",
+  "Alle Kunden →": "Alle opdrachtgevers →",
+  "Kunden": "opdrachtgevers",
+  "Projekte filtern": "Projecten filteren",
+  "Vorheriges Projekt": "Vorig project",
+  "Nächstes Projekt (Taste)": "Volgend project",
+  "Adresse": "Adres",
+  "Telefon": "Telefoon",
+  "Kapitel": "Hoofdstukken",
+  "Bereiche": "vakgebieden",
+  "Projektnavigation": "Projectnavigatie",
+  "Auswahl": "Selectie",
+  "Film": "Film",
+  "Neuer Bahnsteig mit Holzdach": "Nieuw perron met houten overkapping",
+  "Verkaufsraum als 360°-Panorama": "Winkelruimte als 360°-panorama",
+  "Neues Stationsgebäude": "Nieuw stationsgebouw",
+  "Verlängerte Brücke mit zusätzlichem Gleis": "Verlengde brug met extra spoor",
+  "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft": "Station, busstation en P+R vanuit de lucht",
+  "Neue Brücke, in die Fotografie des Bestands montiert": "Nieuwe brug, gemonteerd in een foto van de bestaande situatie",
+  "Radboxen am Zugang": "Fietskluizen bij de toegang",
+  "Bahnhofsgebäude mit Bahnsteigdach": "Stationsgebouw met perronoverkapping",
+  "Vorplatz und Zugang": "Stationsplein en toegang",
+  "Bahnsteigdach und Vorplatz": "Perronoverkapping en stationsplein",
+  "Webshop auf Desktop und Smartphone": "Webshop op desktop en smartphone",
+  "Standbild aus dem Projektfilm": "Still uit de projectfilm",
+  "Bahnhof Hennersdorf bei Nacht": "Station Hennersdorf bij nacht",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof Achau Studie Optimierung Bahnhöfe 2013 Variante Vorplatz abgesenkt": "Verdubbeling van de Pottendorfer Linie – station Achau, studie optimalisatie stations 2013, variant verlaagd stationsplein",
+  "Planungsvisualisierung": "Ontwerpvisualisatie",
+  "Planungsvisualisierung 2018": "Ontwerpvisualisatie 2018",
+  "Vorplatz": "Stationsplein",
+  "Bahnsteig": "Perron",
+  "ST6N und ST6N junior": "ST6N en ST6N junior",
+  "Motiv der Plakatserie": "Beeld uit de affichereeks",
+  "3D-Visualisierung: studiobaff": "3D-visualisatie: studiobaff",
+  "360°: studiobaff": "360°: studiobaff",
+  "Drohne: studiobaff": "Drone: studiobaff",
+  "Fotomontage: studiobaff": "Fotomontage: studiobaff",
+  "Fotografie: studiobaff": "Fotografie: studiobaff",
+  "Webdesign & Umsetzung: studiobaff": "Webdesign & ontwikkeling: studiobaff",
+  "Film: studiobaff": "Film: studiobaff",
+  "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Productvisualisatie: studiobaff · Fabrikant: Hussl",
+  "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Bureau: Jung von Matt",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Verdubbeling van de Pottendorfer Linie – station Achau, studie optimalisatie stations 2013, variant verlaagd stationsplein"
+ },
+ "footer": "studiobaff.com OG | <a href=\"{imprint}\">Colofon</a> | <a href=\"{privacy}\">Privacyverklaring (in het Duits)</a> | <a href=\"{contact}\">Contact</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">Algemene voorwaarden (in het Duits)</a>",
+ "menu": {
+  "name": "Main menu – NL 2026",
+  "items": [
+   [
+    "Diensten",
+    3397
+   ],
+   [
+    "Projecten",
+    3398
+   ],
+   [
+    "Profiel",
+    3399
+   ],
+   [
+    "Contact",
+    3400
+   ]
+  ]
+ },
+ "terms": {
+  "spatial": "360° & spatial",
+  "3d": "3D & animatie",
+  "architektur": "Architectuur",
+  "event": "Events & livestream",
+  "photo": "Fotografie & drone",
+  "design": "Grafisch ontwerp",
+  "health": "Health",
+  "infrastruktur": "Infrastructuur",
+  "pr": "Public relations",
+  "web": "Web & apps"
+ },
+ "pages": {
+  "3356": {
+   "title": "Home",
+   "slug": "home-nl",
+   "content": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" lead=\"Fotografie, 3D, film, spatial capture en digitale toepassingen – voor projecten die uitleg nodig hebben.\" info=\"Infrastructuur · Architectuur · Cultuur · Design · Web<br>Al meer dan 25 jaar, Wenen\"]We maken het complexe <em>zichtbaar.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Houding\" ton=\"schwarz\"][sb_statement]We maken beelden voor <em>het nieuwe, het bijzondere en het moeilijk grijpbare</em> – en maken het begrijpelijk.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Diensten\"][sb_teaser titel=\"Wat we doen\" link=\"{page:3397}\" rechts=\"Alle diensten →\"]\nInfrastructuur & openbare ruimte\nFotografie, video & drone\nSpatial capture & 360°\n3D-visualisatie & animatie\nWebapps, websites & webshops\nGrafisch ontwerp & typografie\nCommunicatie & concept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Werk\" ton=\"grau\"][sb_featured titel=\"Geselecteerd werk\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"Contact\" ton=\"akzent\"][sb_contact titel=\"Wil je jouw project <em>zichtbaar</em> maken?\" button=\"Neem contact op →\" link=\"{page:3400}\" ton=\"akzent\"]We helpen complexe projecten uit te leggen, te documenteren, te visualiseren en digitaal toegankelijk te maken.[/sb_contact][/sb_slide]"
+  },
+  "3397": {
+   "title": "Diensten",
+   "slug": "diensten-nl",
+   "content": "[sb_pagetitle intro=\"Zeven vakgebieden, één doel: projecten begrijpelijk maken – van de eerste rendering tot de luchtopname van de opening.\"]Diensten[/sb_pagetitle]\n\n[sb_services titel=\"\"]\nInfrastructuur & openbare ruimte | Stations, tracés, bruggen, wegen, hoogspanningsleidingen. We ondersteunen MER-procedures visueel en verzorgen ontwerptentoonstellingen en burgerparticipatie. | 3302\nFotografie, video & drone | Architectuur, bouwplaatsen, producten, luchtopnamen, events en livestreams. | 3298\nSpatial capture & 360° | Panorama’s, ook vanuit de lucht, fotogrammetrie, Gaussian splats, voor-en-navergelijkingen. | 3334\n3D-visualisatie & animatie | Renderings en films van projecten, nog voordat ze gebouwd zijn. | 3348\nWebapps, websites & webshops | Museumtoepassingen, AI-apps, webshops – gebouwd en onderhouden. | 3224\nGrafisch ontwerp & typografie | Affiches, logo’s, huisstijlen. Onze oorsprong. | 756\nCommunicatie & concept | Inhoud ordenen, verhalen vinden, het complexe begrijpelijk maken. | 3097\n[/sb_services]"
+  },
+  "3398": {
+   "title": "Projecten",
+   "slug": "projecten-nl",
+   "content": "[sb_pagetitle]Projecten[/sb_pagetitle]\n\n[sb_index titel=\"Projectoverzicht\"]\n\n[sb_clients titel=\"Voor\" link=\"{page:3401}\"]{clients:3398}[/sb_clients]"
+  },
+  "3399": {
+   "title": "Profiel",
+   "slug": "profiel-nl",
+   "content": "[sb_pagetitle]Profiel[/sb_pagetitle]\n\n[sb_profile titel=\"\" zahl=\"25+\" label=\"jaar projectervaring\"]\nstudiobaff is een kleine studio in Wenen. We komen uit grafisch ontwerp, typografie en architectuurvisualisatie – vandaag begeleiden we vooral infrastructuurprojecten, van de eerste rendering tot de luchtopname van de opening.\n\nDaarnaast fotografie, 360°-ruimtes en digitale toepassingen, recent nog een AI-app voor een museum. Eén team, één aanspreekpunt, van concept tot realisatie.\n[/sb_profile]"
+  },
+  "3400": {
+   "title": "Contact",
+   "slug": "contact-nl",
+   "content": "[sb_contact titel=\"Wil je jouw project <em>zichtbaar</em> maken?\" button=\"\" ton=\"akzent\" adresse=\"ja\" anschrift=\"studiobaff.com OG<br>Gentzgasse 6/17<br>1180 Wenen, Oostenrijk\" telefon=\"+43 699 1760 0606\"]We helpen complexe projecten uit te leggen, te documenteren, te visualiseren en digitaal toegankelijk te maken.[/sb_contact]"
+  },
+  "3401": {
+   "title": "Opdrachtgevers",
+   "slug": "opdrachtgevers-nl",
+   "content": "[sb_clients titel=\"Opdrachtgevers\" alle=\"1\"]{clients:3401}[/sb_clients]\n\n[sb_contact titel=\"Wil je jouw project <em>zichtbaar</em> maken?\" button=\"Neem contact op →\" link=\"{page:3400}\"]We helpen complexe projecten uit te leggen, te documenteren, te visualiseren en digitaal toegankelijk te maken.[/sb_contact]"
+  },
+  "3182": {
+   "title": "Colofon",
+   "slug": "colofon-nl",
+   "content": "Colofon:\n\n<strong>studiobaff.com OG</strong>\nGentzgasse 6/17\n1180 Wenen\nOostenrijk\n\nBtw-nummer: ATU71710446\nHandelsregister: FN461930i\n\n<b>Tel</b>: <a href=\"tel:+4369917600606\">+43 699 1760 0606</a>\n<b>Fax</b>: +43 (1)952 1930 9\n\n<b>E-mail</b>: <a href=\"mailto:office@studiobaff.com\">office@studiobaff.com</a>"
+  }
+ },
+ "projects": {
+  "freie-zeitraffer": {
+   "t": "Timelapse – Terenten, Neusiedler Meer, Peking",
+   "l": "Timelapse, film",
+   "x": "Vrij werk, genoemd naar de plek: zonsopgang in Terenten (Zuid-Tirol), Neusiedler Meer, tai chi in een park in Peking.",
+   "k": "Vrij werk"
+  },
+  "athesia-ic-10-award": {
+   "t": "Athesia Digital Innovation Camp",
+   "l": "Eventfilm",
+   "x": "Impulsworkshop voor Athesia over de stap naar de digitale wereld: uitgenodigde teams werkten hun visies uit. Film van de finale met pitchpresentaties en prijsuitreiking – elf films, van de intro tot de Award Ceremony."
+  },
+  "forforest-zeitraffer": {
+   "t": "For Forest – timelapse dag/nacht",
+   "l": "Timelapse"
+  },
+  "oesgi-feier-hofburg": {
+   "t": "ÖSGI-jubileum, Hofburg",
+   "l": "Eventfilm, multicamera",
+   "x": "‘Every winter turns into spring’ – jubileumviering op 25 juni 2011 in de Weense Hofburg, registratie van het volledige programma."
+  },
+  "mmg-mafraq-ghweifat-motorway": {
+   "t": "MMG Mafraq–Ghweifat Motorway – PPS-voorstel",
+   "l": "3D-animatie",
+   "x": "3D-animatie voor het PPS-bod van STRABAG voor de snelweg Mafraq–Ghweifat (Abu Dhabi), eindklant MMG."
+  },
+  "bio-wipptal": {
+   "t": "Kruidentuinen Bio Wipptal",
+   "l": "Timelapse"
+  },
+  "gueterzentrum-wien-sued": {
+   "t": "Goederencentrum Wenen-Zuid – fase 1",
+   "l": "Interactieve tour, 3D",
+   "x": "Interactieve tour door fase 1 van het Goederencentrum Wenen-Zuid – hier de videoversie (Engels, stand maart 2015)."
+  },
+  "anschlussstelle-stockerau-mitte": {
+   "t": "Aansluiting Stockerau Mitte en P+R",
+   "l": "Locatiebezoek, droneopnamen",
+   "x": "Locatiebezoek bij de aansluiting Stockerau Mitte: luchtopnamen als voorbereiding op het project ‘Park-and-ride van de toekomst’.",
+   "k": "ASFINAG en ÖBB Infra"
+  },
+  "apg-zentralraum-ooe": {
+   "t": "APG centrale regio Opper-Oostenrijk",
+   "l": "Concept, film, videomontage, geanimeerde kaart, timelapse, drone",
+   "x": "Projectfilm over de hoogspanningsleiding in de centrale regio van Opper-Oostenrijk."
+  },
+  "asfinag-s1-tunnel-donau-lobau": {
+   "t": "S1-tunnel Donau-Lobau",
+   "l": "3D-animatie, uitlegfilm, kaartanimatie",
+   "x": "Ligging en bouw van de tunnel: open bouwwijze, schildboren met een tunnelboormachine van 15 m, tunnelringen van segmenten, dwarsverbindingen met bodembevriezing. Daarnaast in 2021 een kaartanimatie van de dwarsverbindingen (nationaal park) en een video over de bouwplaatsinrichting."
+  },
+  "bahnhof-lustenau": {
+   "t": "Het nieuwe station Lustenau",
+   "l": "3D-animatie",
+   "x": "Projectfilm over het nieuwe station, bijgewerkt naar de ontwerpstand van juli 2016."
+  },
+  "bahnhof-lienz": {
+   "t": "Het nieuwe station Lienz",
+   "l": "3D-animatie, film",
+   "x": "Ontwerppresentatie voor de informatieavond voor bewoners op 6 mei 2019 in Lienz."
+  },
+  "haltestelle-lauterach-luft": {
+   "t": "Halte Lauterach – luchtopnamen",
+   "l": "Drone, fotografie",
+   "x": "De voltooide halte Lauterach vanuit de lucht, 2023."
+  },
+  "haltestelle-lauterach": {
+   "t": "Halte Lauterach",
+   "l": "3D-animatie, fotografie",
+   "x": "Eigentijds, klantvriendelijk en toegankelijk: de halte Lauterach kreeg in het kader van het Rheintalkonzept een nieuw gezicht; verbouwing voltooid in 2015. Na oplevering fotografisch gedocumenteerd: 3D-ontwerp en gebouwde realiteit naast elkaar."
+  },
+  "oebb-flughafenspange": {
+   "t": "ÖBB Flughafenspange",
+   "l": "3D-animatie",
+   "x": "Vier scènes van de geplande spoorverbinding naar de luchthaven: open bak, tunnel en station Enzersdorf an der Fischa."
+  },
+  "ebenfurth-gaussian-splat": {
+   "t": "Brug Ebenfurth – Gaussian splat",
+   "l": "Gaussian splat, drone",
+   "x": "Beloopbaar 3D-model op basis van luchtopnamen, direct in de browser.",
+   "c": "Beloopbaar 3D-model op basis van luchtopnamen."
+  },
+  "art-o-mat-plus": {
+   "t": "Art-O-Mat Plus",
+   "l": "AI-webapp",
+   "x": "Bezoekers stellen met AI uit het archief van het museum hun eigen kunstkosmos samen.",
+   "c": "Een museum, een archief en jouw blik."
+  },
+  "weltapotheke-360": {
+   "t": "Weltapotheke 360°",
+   "l": "360°-panorama",
+   "x": "Virtuele rondleiding door de winkelruimte."
+  },
+  "bahnhof-kirchberg": {
+   "t": "ÖBB Kirchberg in Tirol",
+   "l": "3D-visualisatie",
+   "x": "Toegankelijke verbouwing met nieuwe voetgangerstunnel en liften."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet": {
+   "t": "Station Ebreichsdorf 2023",
+   "l": "Visualisatie, drone, bouwdocumentatie",
+   "x": "Nieuw tracé van de Pottendorfer Linie: van de ontwerpbeelden in 2018 tot de fotografische documentatie van de opening in 2023, op de grond en vanuit de lucht."
+  },
+  "bahnhof-ebreichsdorf-eroeffnet-2": {
+   "t": "ÖBB station Hard-Fussach",
+   "l": "3D-visualisatie",
+   "x": "Modernisering tot toegankelijk mobiliteitsknooppunt in Vorarlberg."
+  },
+  "apoauhof": {
+   "t": "Apotheke im Auhofcenter",
+   "l": "Website, webshop, onderhoud",
+   "x": "Webshop, mailings, klantenlijsten, social media – doorlopend verzorgd."
+  },
+  "weltapotheke": {
+   "t": "Weltapotheke",
+   "l": "Website, webshop, onderhoud"
+  },
+  "bahnhof-wampersdorf": {
+   "t": "Station Wampersdorf",
+   "l": "3D-modellering, rendering"
+  },
+  "oswaldschleife": {
+   "t": "ÖBB Wittmayerbrug van de Oswaldschleife",
+   "l": "3D, fotografie",
+   "x": "Verlenging van de brug voor een extra spoor, nieuwe bekleding, gedeeltelijk groen dak."
+  },
+  "oebb-bahnhof-hall": {
+   "t": "ÖBB station Hall in Tirol"
+  },
+  "bahnhof-hennersdorf-movie": {
+   "t": "Station Hennersdorf – film",
+   "l": "Film"
+  },
+  "bahnhof-hennersdorf-finished": {
+   "t": "Station Hennersdorf – voltooid",
+   "l": "3D, fotografie, film",
+   "x": "Uitbreiding van de Pottendorfer Linie: renderings tijdens het ontwerp, film en fotografie na oplevering."
+  },
+  "oebb-wientalquerung": {
+   "t": "ÖBB Infra Wientalkruising van de Verbindungsbahn",
+   "l": "3D, fotografie",
+   "x": "Nieuwe brug van circa 300 meter voor de S80 over het Wiental – visualisatie gemonteerd in echte fotografie."
+  },
+  "bahnhof-muenchendorf": {
+   "t": "Station Münchendorf",
+   "l": "3D-visualisatie"
+  },
+  "bahnhof-ebreichsdorf": {
+   "t": "Station Ebreichsdorf (in ontwerp)",
+   "l": "3D-visualisatie"
+  },
+  "bahnhof-hennersdorf": {
+   "t": "Station Hennersdorf",
+   "l": "3D-visualisatie"
+  },
+  "schauspielhaus-plakatserie": {
+   "t": "Affichereeks Schauspielhaus",
+   "l": "3D, fotografie, affiche"
+  },
+  "bahnhof-achau": {
+   "t": "Station Achau",
+   "l": "3D-visualisatie"
+  },
+  "hussl-st6n": {
+   "t": "Hussl ST6N + ST6N Junior",
+   "l": "Productvisualisatie",
+   "x": "Stoelenfamilie in alle kleur- en rugleuningvarianten."
+  },
+  "2699": {
+   "t": "ATV+",
+   "l": "3D-logo, visual media",
+   "x": "Logo in 3D voor de start van de eerste private landelijke zender in Oostenrijk."
+  }
+ }
+}

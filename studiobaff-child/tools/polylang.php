@@ -221,7 +221,7 @@ foreach ( $langs as $L => $d ) {
 			if ( ! $schreiben ) {
 				continue;
 			}
-			$slug = sanitize_title( $title );
+			$slug = sanitize_title( $e['s'] ?? $title );
 			if ( $slug === $src->post_name || get_page_by_path( $slug, OBJECT, 'portfolio' ) ) {
 				$slug = $src->post_name . '-' . $L;
 			}

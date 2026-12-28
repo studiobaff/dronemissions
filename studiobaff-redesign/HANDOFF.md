@@ -277,3 +277,8 @@
   de, en + cs, hu, it, sk, fr, ja, no (Norwegisch Bokmål nb_NO, Pfad /no/), nl, es, pt. Pro Sprache eine lang/xx.json nach Muster en.json,
   dann `?schreiben=1&sprache=xx`. Übersetzungen vor dem Livegang von Muttersprachlern gegenlesen lassen. Japanisch: Franklin Gothic hat keine
   japanischen Zeichen → Systemschrift als Fallback prüfen.
+- 28.12. **Alle 12 Sprachen live (Theme 1.3.1):** de (/), en, cs, hu, it, sk, fr, ja, no, nl, es, pt – je 7 Seiten, 36 Projekte, Bereiche, Menü, Fußzeile,
+  Umschalter (Dropdown mit Kürzeln). Im Browser geprüft (Startseite, Verzeichnis 36 Zeilen, Projektseite, Fußzeile je Sprache).
+  Übersetzt maschinell (Quelle i18n-de-quelle.json, Regeln i18n-anleitung.md); offene Begriffe für Muttersprachler: i18n-gegenlesen.md.
+  Projekt-Slug optional per Feld "s" (Japanisch). Japanisch-CSS: keine Kursive, normale Laufweite, Umbruch nach Wortgruppen.
+  Hinweis: Der Schreiblauf für eine ganze Sprache dauert lange; bricht die Antwort ab (nginx-Fehlerseite), einfach Probelauf prüfen und ggf. wiederholen.

@@ -1,0 +1,347 @@
+{
+ "locale": "ja",
+ "name": "日本語",
+ "flag": "jp",
+ "order": 7,
+ "short": "JA",
+ "strings": {
+  "Projekte": "プロジェクト",
+  "Projektverzeichnis": "プロジェクト一覧",
+  "Alle": "すべて",
+  "Jahr": "年",
+  "Kunde": "クライアント",
+  "Leistung": "業務内容",
+  "Bereich": "分野",
+  "Bilder": "画像",
+  "← Verzeichnis": "← 一覧",
+  "Vorheriges": "前へ",
+  "Nächstes": "次へ",
+  "Nächstes Projekt": "次のプロジェクト",
+  "Live ansehen ↗": "公開版を見る ↗",
+  "Interaktiv ansehen": "インタラクティブ表示",
+  "Alle Projekte →": "すべてのプロジェクト →",
+  "Alle Kunden →": "すべてのクライアント →",
+  "Kunden": "クライアント",
+  "Projekte filtern": "プロジェクトを絞り込む",
+  "Vorheriges Projekt": "前のプロジェクト",
+  "Nächstes Projekt (Taste)": "次のプロジェクト",
+  "Adresse": "所在地",
+  "Telefon": "電話",
+  "Kapitel": "チャプター",
+  "Bereiche": "分野",
+  "Projektnavigation": "プロジェクトナビゲーション",
+  "Auswahl": "セレクション",
+  "Film": "映像",
+  "Neuer Bahnsteig mit Holzdach": "木造屋根の新しいホーム",
+  "Verkaufsraum als 360°-Panorama": "360°パノラマで見る売り場",
+  "Neues Stationsgebäude": "新しい駅舎",
+  "Verlängerte Brücke mit zusätzlichem Gleis": "線路増設のため延長された橋",
+  "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft": "駅、バスターミナル、パーク・アンド・ライドの空撮",
+  "Neue Brücke, in die Fotografie des Bestands montiert": "現況写真に合成した新しい橋",
+  "Radboxen am Zugang": "入口の駐輪ボックス",
+  "Bahnhofsgebäude mit Bahnsteigdach": "駅舎とホーム屋根",
+  "Vorplatz und Zugang": "駅前広場と入口",
+  "Bahnsteigdach und Vorplatz": "ホーム屋根と駅前広場",
+  "Webshop auf Desktop und Smartphone": "デスクトップとスマートフォンで見るオンラインショップ",
+  "Standbild aus dem Projektfilm": "プロジェクト映像のスチル",
+  "Bahnhof Hennersdorf bei Nacht": "夜のヘナースドルフ駅",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof Achau Studie Optimierung Bahnhöfe 2013 Variante Vorplatz abgesenkt": "ポッテンドルフ線複線化――アッハウ駅、駅最適化検討2013、駅前広場掘り下げ案",
+  "Planungsvisualisierung": "計画段階のビジュアライゼーション",
+  "Planungsvisualisierung 2018": "計画段階のビジュアライゼーション 2018",
+  "Vorplatz": "駅前広場",
+  "Bahnsteig": "ホーム",
+  "ST6N und ST6N junior": "ST6N と ST6N junior",
+  "Motiv der Plakatserie": "ポスターシリーズのビジュアル",
+  "3D-Visualisierung: studiobaff": "3Dビジュアライゼーション：studiobaff",
+  "360°: studiobaff": "360°：studiobaff",
+  "Drohne: studiobaff": "ドローン：studiobaff",
+  "Fotomontage: studiobaff": "フォトモンタージュ：studiobaff",
+  "Fotografie: studiobaff": "写真：studiobaff",
+  "Webdesign & Umsetzung: studiobaff": "Webデザイン・開発：studiobaff",
+  "Film: studiobaff": "映像：studiobaff",
+  "Produktvisualisierung: studiobaff · Hersteller: Hussl": "製品ビジュアライゼーション：studiobaff · メーカー：Hussl",
+  "3D: studiobaff · Agentur: Jung von Matt": "3D：studiobaff · エージェンシー：Jung von Matt",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "ポッテンドルフ線複線化――アッハウ駅、駅最適化検討2013、駅前広場掘り下げ案"
+ },
+ "footer": "studiobaff.com OG | <a href=\"{imprint}\">運営者情報</a> | <a href=\"{privacy}\">プライバシーポリシー（ドイツ語）</a> | <a href=\"{contact}\">お問い合わせ</a> | <a href=\"https://www.studiobaff.com/AGB_studiobaff_com.pdf\">取引約款（ドイツ語）</a>",
+ "menu": {
+  "name": "Main menu – JA 2026",
+  "items": [
+   [
+    "サービス",
+    3397
+   ],
+   [
+    "プロジェクト",
+    3398
+   ],
+   [
+    "プロフィール",
+    3399
+   ],
+   [
+    "お問い合わせ",
+    3400
+   ]
+  ]
+ },
+ "terms": {
+  "spatial": "360°・空間キャプチャ",
+  "3d": "3D・アニメーション",
+  "architektur": "建築",
+  "event": "イベント・ライブ配信",
+  "photo": "写真・ドローン",
+  "design": "グラフィックデザイン",
+  "health": "ヘルスケア",
+  "infrastruktur": "インフラ",
+  "pr": "広報・PR",
+  "web": "Web・アプリ"
+ },
+ "pages": {
+  "3356": {
+   "title": "ホーム",
+   "slug": "home-ja",
+   "content": "[sb_slide name=\"スタート\"][sb_hero bild=\"3156\" lead=\"写真、3D、映像、空間キャプチャ、デジタルアプリケーション――説明を必要とするプロジェクトのために。\" info=\"インフラ · 建築 · 文化 · デザイン · Web<br>25年以上の実績、ウィーン\"]複雑なものを<em>見える形に。</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"姿勢\" ton=\"schwarz\"][sb_statement]私たちは<em>新しいもの、特別なもの、捉えにくいもの</em>のためにビジュアルをつくり、わかりやすく伝えます。[/sb_statement][/sb_slide]\n\n[sb_slide name=\"サービス\"][sb_teaser titel=\"私たちの仕事\" link=\"{page:3397}\" rechts=\"サービス一覧 →\"]\nインフラ・公共空間\n写真・映像・ドローン\n空間キャプチャ・360°\n3Dビジュアライゼーション・アニメーション\nWebアプリ・Webサイト・オンラインショップ\nグラフィック・タイポグラフィ\nコミュニケーション・コンセプト\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"実績\" ton=\"grau\"][sb_featured titel=\"主な実績\" anzahl=\"4\" link=\"{page:3398}\"][/sb_slide]\n\n[sb_slide name=\"お問い合わせ\" ton=\"akzent\"][sb_contact titel=\"プロジェクトを<em>見える形に</em>しませんか？\" button=\"お問い合わせ →\" link=\"{page:3400}\" ton=\"akzent\"]複雑なプロジェクトの説明、記録、可視化、そしてデジタルでの公開をお手伝いします。[/sb_contact][/sb_slide]"
+  },
+  "3397": {
+   "title": "サービス",
+   "slug": "services-ja",
+   "content": "[sb_pagetitle intro=\"7つの分野、ひとつの目標：プロジェクトをわかりやすく伝えること。最初のレンダリングから開業時の空撮まで。\"]サービス[/sb_pagetitle]\n\n[sb_services titel=\"\"]\nインフラ・公共空間 | 駅、路線、橋梁、道路、送電線。環境影響評価（UVP）の手続きをビジュアル面から支援し、計画展示や住民参加の場をデザインします。 | 3302\n写真・映像・ドローン | 建築、工事現場、製品、空撮、イベント、ライブ配信。 | 3298\n空間キャプチャ・360° | 空からのパノラマ、フォトグラメトリ、ガウシアンスプラット、ビフォー・アフター比較。 | 3334\n3Dビジュアライゼーション・アニメーション | 建設前のプロジェクトのためのレンダリングと映像。 | 3348\nWebアプリ・Webサイト・オンラインショップ | ミュージアム向けアプリ、AIアプリ、オンラインショップ――制作から運用まで。 | 3224\nグラフィック・タイポグラフィ | ポスター、ロゴ、ビジュアルアイデンティティ。私たちの原点です。 | 756\nコミュニケーション・コンセプト | 内容を整理し、ストーリーを見つけ、複雑なことをわかりやすく。 | 3097\n[/sb_services]"
+  },
+  "3398": {
+   "title": "プロジェクト",
+   "slug": "projects-ja",
+   "content": "[sb_pagetitle]プロジェクト[/sb_pagetitle]\n\n[sb_index titel=\"プロジェクト一覧\"]\n\n[sb_clients titel=\"主なクライアント\" link=\"{page:3401}\"]{clients:3398}[/sb_clients]"
+  },
+  "3399": {
+   "title": "プロフィール",
+   "slug": "profile-ja",
+   "content": "[sb_pagetitle]プロフィール[/sb_pagetitle]\n\n[sb_profile titel=\"\" zahl=\"25+\" label=\"年のプロジェクト実績\"]\nstudiobaffはウィーンの小さなスタジオです。グラフィック、タイポグラフィ、建築ビジュアライゼーションを原点とし、現在は主にインフラプロジェクトに携わっています。最初のレンダリングから開業時の空撮まで。\n\nさらに写真、360°空間、デジタルアプリケーションも手がけ、最近ではミュージアム向けのAIアプリを制作しました。ひとつのチーム、ひとりの担当者が、コンセプトから実現まで対応します。\n[/sb_profile]"
+  },
+  "3400": {
+   "title": "お問い合わせ",
+   "slug": "contact-ja",
+   "content": "[sb_contact titel=\"プロジェクトを<em>見える形に</em>しませんか？\" button=\"\" ton=\"akzent\" adresse=\"ja\" anschrift=\"studiobaff.com OG<br>Gentzgasse 6/17<br>1180 ウィーン、オーストリア\" telefon=\"+43 699 1760 0606\"]複雑なプロジェクトの説明、記録、可視化、そしてデジタルでの公開をお手伝いします。[/sb_contact]"
+  },
+  "3401": {
+   "title": "クライアント",
+   "slug": "clients-ja",
+   "content": "[sb_clients titel=\"クライアント\" alle=\"1\"]{clients:3401}[/sb_clients]\n\n[sb_contact titel=\"プロジェクトを<em>見える形に</em>しませんか？\" button=\"お問い合わせ →\" link=\"{page:3400}\"]複雑なプロジェクトの説明、記録、可視化、そしてデジタルでの公開をお手伝いします。[/sb_contact]"
+  },
+  "3182": {
+   "title": "運営者情報",
+   "slug": "imprint-ja",
+   "content": "運営者情報:\n\n<strong>studiobaff.com OG</strong>\nGentzgasse 6/17\n1180 ウィーン\nオーストリア\n\nVAT ID（付加価値税番号）: ATU71710446\n商業登記番号: FN461930i\n\n<b>電話</b>: <a href=\"tel:+4369917600606\">+43 699 1760 0606</a>\n<b>FAX</b>: +43 (1)952 1930 9\n\n<b>メール</b>: <a href=\"mailto:office@studiobaff.com\">office@studiobaff.com</a>"
+  }
+ },
+ "projects": {
+  "freie-zeitraffer": {
+   "t": "タイムラプス――テレンテン、ノイジードル湖、北京",
+   "l": "タイムラプス、映像",
+   "x": "撮影地にちなんで名付けた自主制作作品：テレンテン（南チロル）の日の出、ノイジードル湖、北京の公園での太極拳。",
+   "k": "自主制作",
+   "s": "time-lapse-terenten-neusiedl-beijing-ja"
+  },
+  "athesia-ic-10-award": {
+   "t": "Athesia Digital Innovation Camp",
+   "l": "イベント映像",
+   "x": "Athesiaのデジタル分野への参入に向けたキックオフワークショップ。招待されたチームがそれぞれのビジョンを練り上げました。ピッチプレゼンテーションと表彰式を含むファイナルの映像――イントロからアワードセレモニーまで全11本。",
+   "s": "athesia-digital-innovation-camp-ja"
+  },
+  "forforest-zeitraffer": {
+   "t": "For Forest――昼から夜へのタイムラプス",
+   "l": "タイムラプス",
+   "s": "for-forest-time-lapse-ja"
+  },
+  "oesgi-feier-hofburg": {
+   "t": "ÖSGI 記念式典、ホーフブルク宮殿",
+   "l": "イベント映像、マルチカメラ",
+   "x": "「Every winter turns into spring」――2011年6月25日にウィーンのホーフブルク宮殿で開催された記念式典。全プログラムを収録。",
+   "s": "oesgi-anniversary-hofburg-ja"
+  },
+  "mmg-mafraq-ghweifat-motorway": {
+   "t": "MMG Mafraq–Ghweifat Motorway――PPP提案",
+   "l": "3Dアニメーション",
+   "x": "STRABAGによるマフラク–グワイファト高速道路（アブダビ）のPPP入札のための3Dアニメーション。最終顧客はMMG。",
+   "s": "mafraq-ghweifat-motorway-ja"
+  },
+  "bio-wipptal": {
+   "t": "Bio Wipptal ハーブガーデン",
+   "l": "タイムラプス",
+   "s": "bio-wipptal-herb-gardens-ja"
+  },
+  "gueterzentrum-wien-sued": {
+   "t": "ウィーン南貨物センター――第1期",
+   "l": "インタラクティブツアー、3D",
+   "x": "ウィーン南貨物センター第1期のインタラクティブツアー。こちらは映像版です（英語、2015年3月時点）。",
+   "s": "freight-centre-vienna-south-ja"
+  },
+  "anschlussstelle-stockerau-mitte": {
+   "t": "シュトッケラウ・ミッテ・インターチェンジとパーク・アンド・ライド",
+   "l": "現地視察、ドローン撮影",
+   "x": "シュトッケラウ・ミッテ・インターチェンジでの現地視察：プロジェクト「未来のパーク・アンド・ライド」の事前作業として空撮を実施。",
+   "k": "ASFINAG・ÖBB Infra",
+   "s": "stockerau-mitte-junction-park-and-ride-ja"
+  },
+  "apg-zentralraum-ooe": {
+   "t": "APG オーバーエスターライヒ中央地域",
+   "l": "コンセプト、映像、編集、アニメーションマップ、タイムラプス、ドローン",
+   "x": "オーバーエスターライヒ州中央地域の送電線に関するプロジェクト映像。",
+   "s": "apg-upper-austria-central-region-ja"
+  },
+  "asfinag-s1-tunnel-donau-lobau": {
+   "t": "S1 ドナウ–ロバウ・トンネル",
+   "l": "3Dアニメーション、解説映像、マップアニメーション",
+   "x": "トンネルの位置と施工：開削工法、直径15mのトンネルボーリングマシンによるシールド工法、セグメントリング、凍結工法による連絡坑。さらに2021年には連絡坑（国立公園区域）のマップアニメーションと、工事ヤード設営に関する映像を制作。",
+   "s": "s1-tunnel-danube-lobau-ja"
+  },
+  "bahnhof-lustenau": {
+   "t": "新しいルステナウ駅",
+   "l": "3Dアニメーション",
+   "x": "新駅のプロジェクト映像。2016年7月時点の計画内容に更新。",
+   "s": "lustenau-station-ja"
+  },
+  "bahnhof-lienz": {
+   "t": "新しいリエンツ駅",
+   "l": "3Dアニメーション、映像",
+   "x": "2019年5月6日にリエンツで開催された住民説明会のための設計プレゼンテーション。",
+   "s": "lienz-station-ja"
+  },
+  "haltestelle-lauterach-luft": {
+   "t": "ラウテラッハ駅――空撮",
+   "l": "ドローン、写真",
+   "x": "完成したラウテラッハ駅を空から。2023年。",
+   "s": "lauterach-station-aerial-ja"
+  },
+  "haltestelle-lauterach": {
+   "t": "ラウテラッハ駅",
+   "l": "3Dアニメーション、写真",
+   "x": "現代的で利用しやすく、バリアフリー：ラインタール・コンセプトの一環として、ラウテラッハ駅は新たな姿に生まれ変わりました。改修は2015年に完了。完成後に写真で記録し、3Dによる計画と完成した姿を比較しています。",
+   "s": "lauterach-station-ja"
+  },
+  "oebb-flughafenspange": {
+   "t": "ÖBB 空港連絡線",
+   "l": "3Dアニメーション",
+   "x": "計画中の空港連絡線を4つのシーンで紹介：U型擁壁の掘割区間、トンネル、エンツァースドルフ・アン・デア・フィッシャ駅。",
+   "s": "oebb-airport-link-ja"
+  },
+  "ebenfurth-gaussian-splat": {
+   "t": "エーベンフルト橋――ガウシアンスプラット",
+   "l": "ガウシアンスプラット、ドローン",
+   "x": "空撮から生成した、自由に歩き回れる3Dモデル。ブラウザ上で直接ご覧いただけます。",
+   "c": "空撮から生成した、自由に歩き回れる3Dモデル。",
+   "s": "ebenfurth-bridge-gaussian-splat-ja"
+  },
+  "art-o-mat-plus": {
+   "t": "Art-O-Mat Plus",
+   "l": "AI Webアプリ",
+   "x": "来館者がAIを使い、美術館のアーカイブから自分だけのアートコスモスを編み上げます。",
+   "c": "ひとつの美術館、ひとつのアーカイブ、そしてあなたの視点。",
+   "s": "art-o-mat-plus-ja"
+  },
+  "weltapotheke-360": {
+   "t": "Weltapotheke 360°",
+   "l": "360°パノラマ",
+   "x": "売り場のバーチャルツアー。",
+   "s": "weltapotheke-360-ja"
+  },
+  "bahnhof-kirchberg": {
+   "t": "ÖBB キルヒベルク・イン・チロル",
+   "l": "3Dビジュアライゼーション",
+   "x": "新しい旅客用地下通路とエレベーターを備えたバリアフリー改修。",
+   "s": "kirchberg-in-tirol-ja"
+  },
+  "bahnhof-ebreichsdorf-eroeffnet": {
+   "t": "エープライヒスドルフ駅 2023",
+   "l": "ビジュアライゼーション、ドローン、工事記録",
+   "x": "ポッテンドルフ線の新ルート：2018年の計画イメージから2023年の開業の写真記録まで、地上と空から。",
+   "s": "ebreichsdorf-station-2023-ja"
+  },
+  "bahnhof-ebreichsdorf-eroeffnet-2": {
+   "t": "ÖBB ハルト・フサッハ駅",
+   "l": "3Dビジュアライゼーション",
+   "x": "フォアアールベルク州におけるバリアフリーのモビリティハブへの近代化。",
+   "s": "hard-fussach-station-ja"
+  },
+  "apoauhof": {
+   "t": "Apotheke im Auhofcenter",
+   "l": "Webサイト、オンラインショップ、運用サポート",
+   "x": "オンラインショップ、メール配信、顧客リスト、ソーシャルメディア――継続的にサポートしています。",
+   "s": "apotheke-im-auhofcenter-ja"
+  },
+  "weltapotheke": {
+   "t": "Weltapotheke",
+   "l": "Webサイト、オンラインショップ、運用サポート",
+   "s": "weltapotheke-ja"
+  },
+  "bahnhof-wampersdorf": {
+   "t": "ヴァンパースドルフ駅",
+   "l": "3Dモデリング、レンダリング",
+   "s": "wampersdorf-station-ja"
+  },
+  "oswaldschleife": {
+   "t": "ÖBB オスヴァルトシュライフェのヴィットマイヤー橋",
+   "l": "3D、写真",
+   "x": "線路1本の増設に伴う橋の延長、新しい外装、一部屋上緑化。",
+   "s": "wittmayer-bridge-oswald-loop-ja"
+  },
+  "oebb-bahnhof-hall": {
+   "t": "ÖBB ハル・イン・チロル駅",
+   "s": "hall-in-tirol-station-ja"
+  },
+  "bahnhof-hennersdorf-movie": {
+   "t": "ヘナースドルフ駅――映像",
+   "l": "映像",
+   "s": "hennersdorf-station-film-ja"
+  },
+  "bahnhof-hennersdorf-finished": {
+   "t": "ヘナースドルフ駅――完成",
+   "l": "3D、写真、映像",
+   "x": "ポッテンドルフ線の改良：計画段階ではレンダリング、完成後は映像と写真。",
+   "s": "hennersdorf-station-completed-ja"
+  },
+  "oebb-wientalquerung": {
+   "t": "ÖBB Infra 連絡線のウィーン川渓谷横断",
+   "l": "3D、写真",
+   "x": "S80がウィーン川の谷を渡る全長約300メートルの新しい橋――ビジュアライゼーションを実際の写真に合成。",
+   "s": "wien-valley-crossing-verbindungsbahn-ja"
+  },
+  "bahnhof-muenchendorf": {
+   "t": "ミュンヘンドルフ駅",
+   "l": "3Dビジュアライゼーション",
+   "s": "muenchendorf-station-ja"
+  },
+  "bahnhof-ebreichsdorf": {
+   "t": "エープライヒスドルフ駅（計画段階）",
+   "l": "3Dビジュアライゼーション",
+   "s": "ebreichsdorf-station-planning-ja"
+  },
+  "bahnhof-hennersdorf": {
+   "t": "ヘナースドルフ駅",
+   "l": "3Dビジュアライゼーション",
+   "s": "hennersdorf-station-ja"
+  },
+  "schauspielhaus-plakatserie": {
+   "t": "Schauspielhaus ポスターシリーズ",
+   "l": "3D、写真、ポスター",
+   "s": "schauspielhaus-poster-series-ja"
+  },
+  "bahnhof-achau": {
+   "t": "アッハウ駅",
+   "l": "3Dビジュアライゼーション",
+   "s": "achau-station-ja"
+  },
+  "hussl-st6n": {
+   "t": "Hussl ST6N + ST6N Junior",
+   "l": "製品ビジュアライゼーション",
+   "x": "すべてのカラー・背もたれバリエーションを揃えたチェアファミリー。",
+   "s": "hussl-st6n-ja"
+  },
+  "2699": {
+   "t": "ATV+",
+   "l": "3Dロゴ、ビジュアルメディア",
+   "x": "オーストリア初の全国規模の民間放送局の開局に向けた3Dロゴ。",
+   "s": "atv-plus-ja"
+  }
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "_hinweis": "Deutsche Quelltexte. Seiten-Inhalte: live-Stand; in der Zielsprache dieselben Shortcodes/Platzhalter wie in en.json verwenden.",
+ "strings": {
+  "Projekte": "Projekte",
+  "Projektverzeichnis": "Projektverzeichnis",
+  "Alle": "Alle",
+  "Jahr": "Jahr",
+  "Kunde": "Kunde",
+  "Leistung": "Leistung",
+  "Bereich": "Bereich",
+  "Bilder": "Bilder",
+  "← Verzeichnis": "← Verzeichnis",
+  "Vorheriges": "Vorheriges",
+  "Nächstes": "Nächstes",
+  "Nächstes Projekt": "Nächstes Projekt",
+  "Live ansehen ↗": "Live ansehen ↗",
+  "Interaktiv ansehen": "Interaktiv ansehen",
+  "Alle Projekte →": "Alle Projekte →",
+  "Alle Kunden →": "Alle Kunden →",
+  "Kunden": "Kunden",
+  "Projekte filtern": "Projekte filtern",
+  "Vorheriges Projekt": "Vorheriges Projekt",
+  "Nächstes Projekt (Taste)": "Nächstes Projekt (Taste)",
+  "Adresse": "Adresse",
+  "Telefon": "Telefon",
+  "Kapitel": "Kapitel",
+  "Bereiche": "Bereiche",
+  "Projektnavigation": "Projektnavigation",
+  "Auswahl": "Auswahl",
+  "Film": "Film",
+  "Neuer Bahnsteig mit Holzdach": "Neuer Bahnsteig mit Holzdach",
+  "Verkaufsraum als 360°-Panorama": "Verkaufsraum als 360°-Panorama",
+  "Neues Stationsgebäude": "Neues Stationsgebäude",
+  "Verlängerte Brücke mit zusätzlichem Gleis": "Verlängerte Brücke mit zusätzlichem Gleis",
+  "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft": "Bahnhof, Busbahnhof und Park-and-Ride aus der Luft",
+  "Neue Brücke, in die Fotografie des Bestands montiert": "Neue Brücke, in die Fotografie des Bestands montiert",
+  "Radboxen am Zugang": "Radboxen am Zugang",
+  "Bahnhofsgebäude mit Bahnsteigdach": "Bahnhofsgebäude mit Bahnsteigdach",
+  "Vorplatz und Zugang": "Vorplatz und Zugang",
+  "Bahnsteigdach und Vorplatz": "Bahnsteigdach und Vorplatz",
+  "Webshop auf Desktop und Smartphone": "Webshop auf Desktop und Smartphone",
+  "Standbild aus dem Projektfilm": "Standbild aus dem Projektfilm",
+  "Bahnhof Hennersdorf bei Nacht": "Bahnhof Hennersdorf bei Nacht",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof Achau Studie Optimierung Bahnhöfe 2013 Variante Vorplatz abgesenkt": "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof Achau Studie Optimierung Bahnhöfe 2013 Variante Vorplatz abgesenkt",
+  "Planungsvisualisierung": "Planungsvisualisierung",
+  "Planungsvisualisierung 2018": "Planungsvisualisierung 2018",
+  "Vorplatz": "Vorplatz",
+  "Bahnsteig": "Bahnsteig",
+  "ST6N und ST6N junior": "ST6N und ST6N junior",
+  "Motiv der Plakatserie": "Motiv der Plakatserie",
+  "3D-Visualisierung: studiobaff": "3D-Visualisierung: studiobaff",
+  "360°: studiobaff": "360°: studiobaff",
+  "Drohne: studiobaff": "Drohne: studiobaff",
+  "Fotomontage: studiobaff": "Fotomontage: studiobaff",
+  "Fotografie: studiobaff": "Fotografie: studiobaff",
+  "Webdesign & Umsetzung: studiobaff": "Webdesign & Umsetzung: studiobaff",
+  "Film: studiobaff": "Film: studiobaff",
+  "Produktvisualisierung: studiobaff · Hersteller: Hussl": "Produktvisualisierung: studiobaff · Hersteller: Hussl",
+  "3D: studiobaff · Agentur: Jung von Matt": "3D: studiobaff · Agentur: Jung von Matt",
+  "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt": "Zweigleisiger Ausbau der Pottendorfer Linie - Bahnhof AchauStudie Optimierung Bahnhöfe 2013Variante Vorplatz abgesenkt"
+ },
+ "pages": {
+  "3356": "[sb_slide name=\"Start\"][sb_hero bild=\"3156\" lead=\"Fotografie, 3D, Film, Spatial Capture und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.\" info=\"Infrastruktur · Architektur · Kultur · Design · Web<br>Seit über 25 Jahren, Wien\"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero][/sb_slide]\n\n[sb_slide name=\"Haltung\" ton=\"schwarz\"][sb_statement]Wir schaffen Bilder für <em>Neues, Spezielles und schwer Fassbares</em> – und machen es verständlich.[/sb_statement][/sb_slide]\n\n[sb_slide name=\"Leistungen\"][sb_teaser titel=\"Was wir tun\" link=\"/leistungen/\" rechts=\"Alle Leistungen →\"]\nInfrastruktur & öffentlicher Raum\nFotografie, Video & Drohne\nSpatial Capture & 360°\n3D-Visualisierung & Animation\nWeb-Apps, Websites & Shops\nGrafik & Typografie\nKommunikation & Konzept\n[/sb_teaser][/sb_slide]\n\n[sb_slide name=\"Arbeiten\" ton=\"grau\"][sb_featured titel=\"Ausgewählte Arbeiten\" anzahl=\"4\" link=\"/projekte/\"][/sb_slide]\n\n[sb_slide name=\"Kontakt\" ton=\"akzent\"][sb_contact titel=\"Sie wollen Ihr Projekt <em>sichtbar</em> machen?\" button=\"Kontakt aufnehmen →\" link=\"/contact/\" ton=\"akzent\"]Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.[/sb_contact][/sb_slide]",
+  "3397": "[sb_pagetitle intro=\"Sieben Bereiche, ein Ziel: Vorhaben verständlich machen – vom ersten Rendering bis zur Luftaufnahme der Eröffnung.\"]Leistungen[/sb_pagetitle]\n\n[sb_services titel=\"\"]\nInfrastruktur & öffentlicher Raum | Bahnhöfe, Trassen, Brücken, Straßen, Leitungen. Wir betreuen UVP-Verfahren visuell und gestalten Planausstellungen und Bürgerbeteiligung. | 3302\nFotografie, Video & Drohne | Architektur, Baustellen, Produkte, Luftaufnahmen, Events und Livestreams. | 3298\nSpatial Capture & 360° | Panoramen auch aus der Luft, Photogrammetrie, Gaussian Splats, Vorher-nachher-Vergleiche. | 3334\n3D-Visualisierung & Animation | Renderings und Filme für Projekte, bevor sie gebaut sind. | 3348\nWeb-Apps, Websites & Shops | Museumsanwendungen, KI-Apps, Onlineshops – gebaut und betreut. | 3224\nGrafik & Typografie | Plakate, Logos, Erscheinungsbilder. Unser Ursprung. | 756\nKommunikation & Konzept | Inhalte ordnen, Geschichten finden, Komplexes verständlich machen. | 3097\n[/sb_services]",
+  "3398": "[sb_pagetitle]Projekte[/sb_pagetitle]\n\n[sb_index titel=\"Projektverzeichnis\"]\n\n[sb_clients titel=\"Für\" link=\"/kunden/\"]ÖBB Infra, ASFINAG, APG Austrian Power Grid, Netz Niederösterreich, IVB Innsbrucker Verkehrsbetriebe, Geoconsult, ostertag ARCHITECTS, STRABAG, Museum der Moderne Salzburg, Weltapotheke Wien, Apotheke im Auhofcenter, Hussl, Jung von Matt, Günther Eder Grafisches Büro, ATV+[/sb_clients]",
+  "3399": "[sb_pagetitle]Profil[/sb_pagetitle]\n\n[sb_profile titel=\"\" zahl=\"25+\" label=\"Jahre Projekterfahrung\"]\nstudiobaff ist ein kleines Studio in Wien. Wir kommen aus Grafik, Typografie und Architekturvisualisierung – heute begleiten wir vor allem Infrastrukturvorhaben, vom ersten Rendering bis zur Luftaufnahme der Eröffnung.\n\nDazu kommen Fotografie, 360°-Räume und digitale Anwendungen, zuletzt eine KI-App für ein Museum. Ein Team, ein Ansprechpartner, vom Konzept bis zur Umsetzung.\n[/sb_profile]",
+  "3400": "[sb_contact titel=\"Sie wollen Ihr Projekt <em>sichtbar</em> machen?\" button=\"\" ton=\"akzent\" adresse=\"ja\" telefon=\"+43 699 1760 0606\"]Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.[/sb_contact]",
+  "3401": "[sb_clients titel=\"Kunden\" alle=\"1\"]AIT, APG Austrian Power Grid, Apotheke im Auhofcenter, Arch. Albert Wimmer, Arch. ETH/SIA Jost Kutter, Arch. Frank & Partner, Arch. Regine Freimüller, Armani Cosmetics, Artemide, ARWAG, ASFINAG, austrianfashion.net, Außenwirtschaft Österreich, AWO, aws Design, Baduscho, Bauart Architecture, Baumschlager Eberle, Bayer Austria, Bio Wipptal, Blachère Illumination, Blaich & Delugan Architekten, BMW Wien, Bon Ton, Büro X, Christian Harant Design, Cinecraft, Continental Reifen, COR Interlübke, Creativwirtschaft Austria, Delta Projektconsult, Detzlhofer, DMC01, Dorfilm, Duschek & Duschek, EBG, EOOS, EOS, Erich Jakob, Erste Bank, ETL Bestattungen, Eva Blut Accessories, FCP, Flughafen Wien, Frener & Reifer, GC Vision, Geoconsult, gregerpauschitz, Günther Eder Grafisches Büro, Holodeck Architects, Hussl, IAKW-AG, ILF Engineers, Ina Peichl, Ingeborg Kumpfmüller, ITSN, IVB Innsbrucker Verkehrsbetriebe, Jabornegg & Pálffy Architekten, Jung von Matt/Donau, Lilli Hollein Design, List Tour Consult, Lucy.D, L’Oréal Paris/Italy, Migra, Mobilis Collection, Mocca Communication Services, Moser Architekten, Museum der Moderne Salzburg, Mutual Loop, Netz Niederösterreich, Neues Leben, Neusiedler Papierwerke, Nippon Express, Ö3, ÖBB Infra, ÖBV, ORF ON, ORF TV, ÖSGI Soka Gakkai International Österreich, ostertag ARCHITECTS, PARC, Platou, Plattform für Tourismus und Architektur, Polka Produktdesign, Prisma Holding, Prodomo, Prof. Boris Podrecca, Prof. Paolo Piva, Raiffeisen evolution, Rebecca International, Riepl Kaufmann Bammer Architecture, Roman Bönsch, Roshbina Real Estate, Sabina Hörtner, Scandia Austria Holding, Schäfer Design, Schauspielhaus Wien, Schiedel, Schnittbogen, Schreiner & Kastler, Shopping City Süd, Smart Living, Söhne & Partner Architekten, Sonia Gangl, Stefan Mussil, STRABAG, Tempore, Theater Foxfire, Themata Kommunikation, Tritthart Architekten, Trodat, TU Wien, TVT, Unique, Universität für angewandte Kunst Wien, Urban Zesch, Urbanspeed, Villeroy & Boch, Weltapotheke Wien, Wiener Klappe, Wiener Konzerthaus, Wiener Tafel, Wirtschaftskammer Wien Creative Space[/sb_clients]\n\n[sb_contact titel=\"Sie wollen Ihr Projekt <em>sichtbar</em> machen?\" button=\"Kontakt aufnehmen →\" link=\"/contact/\"]Wir helfen dabei, komplexe Vorhaben zu erklären, zu dokumentieren, zu visualisieren und digital zugänglich zu machen.[/sb_contact]",
+  "3182": "Impressum:\r\n\r\n<strong>studiobaff.com OG</strong>\r\nGentzgasse 6/17\r\n1180 Wien\r\nÖsterreich\r\n\r\nVAT-ID: ATU71710446\r\nFirmenbuch: FN461930i\r\n\r\n<b>Tel</b>: <a href=\"tel:+4369917600606\">+43 699 1760 0606</a>\r\n<b>Fax</b>: +43 (1)952 1930 9\r\n\r\n<b>Email</b>: <a href=\"mailto:office@studiobaff.com\">office@studiobaff.com</a>"
+ },
+ "page_titles": {
+  "3356": "Home",
+  "3397": "Leistungen",
+  "3398": "Projekte",
+  "3399": "Profil",
+  "3400": "Kontakt",
+  "3401": "Kunden",
+  "3182": "Impressum"
+ },
+ "terms": {
+  "spatial": "360° & Spatial",
+  "3d": "3D & Animation",
+  "architektur": "Architektur",
+  "event": "Event & Livestream",
+  "photo": "Fotografie & Drohne",
+  "design": "Grafik & Design",
+  "health": "Health",
+  "infrastruktur": "Infrastruktur",
+  "pr": "Public Relations",
+  "web": "Web & Apps"
+ },
+ "projects": {
+  "freie-zeitraffer": {
+   "t": "Zeitraffer – Terenten, Neusiedler See, Peking",
+   "l": "Zeitraffer, Film",
+   "x": "Freie Arbeiten, benannt nach dem Ort: Sonnenaufgang in Terenten (Südtirol), Neusiedler See, Tai Chi in einem Pekinger Park.",
+   "k": "frei"
+  },
+  "athesia-ic-10-award": {
+   "t": "Athesia Digital Innovation Camp",
+   "l": "Eventfilm",
+   "x": "Impulsworkshop für Athesia zum Einstieg in die digitale Welt: Eingeladene Teams entwickelten ihre Visionen. Film vom Finale mit Pitch-Präsentationen und Preisverleihung – elf Filme vom Intro bis zur Award Ceremony.",
+   "k": "Athesia"
+  },
+  "forforest-zeitraffer": {
+   "t": "For Forest – Zeitraffer Tag/Nacht",
+   "l": "Zeitraffer",
+   "k": "For Forest"
+  },
+  "oesgi-feier-hofburg": {
+   "t": "ÖSGI Jubiläum, Hofburg",
+   "l": "Eventfilm, Mehrkamera",
+   "x": "„Every winter turns into spring“ – Jubiläumsfeier am 25. Juni 2011 in der Wiener Hofburg, Mitschnitt aller Programmpunkte.",
+   "k": "ÖSGI"
+  },
+  "mmg-mafraq-ghweifat-motorway": {
+   "t": "MMG Mafraq–Ghweifat Motorway – PPP Proposal",
+   "l": "3D-Animation",
+   "x": "3D-Animation für das PPP-Angebot der STRABAG zur Autobahn Mafraq–Ghweifat (Abu Dhabi), Endkunde MMG.",
+   "k": "STRABAG"
+  },
+  "bio-wipptal": {
+   "t": "Bio Wipptal Kräutergärten",
+   "l": "Zeitraffer",
+   "k": "Bio Wipptal"
+  },
+  "gueterzentrum-wien-sued": {
+   "t": "Güterzentrum Wien Süd – Ausbaustufe 1",
+   "l": "Interaktive Tour, 3D",
+   "x": "Interaktive Tour durch die Ausbaustufe 1 des Güterzentrums Wien Süd – hier die Videofassung (englisch, Stand März 2015).",
+   "k": "ÖBB Infra / Geoconsult"
+  },
+  "anschlussstelle-stockerau-mitte": {
+   "t": "Anschlussstelle Stockerau Mitte und Park-and-Ride",
+   "l": "Lokalaugenschein, Drohnenaufnahmen",
+   "x": "Lokalaugenschein an der Anschlussstelle Stockerau Mitte: Luftaufnahmen als Vorleistung für das Projekt „Park-and-Ride der Zukunft“.",
+   "k": "ASFINAG und ÖBB Infra"
+  },
+  "apg-zentralraum-ooe": {
+   "t": "APG Zentralraum Oberösterreich",
+   "l": "Konzept, Film, Videoschnitt, animierte Karte, Zeitraffer, Drohne",
+   "x": "Projektfilm zur Stromleitung im Zentralraum Oberösterreich.",
+   "k": "APG Austrian Power Grid / Geoconsult"
+  },
+  "asfinag-s1-tunnel-donau-lobau": {
+   "t": "S1 Tunnel Donau-Lobau",
+   "l": "3D-Animation, Erklärfilm, Kartenanimation",
+   "x": "Lage und Bau des Tunnels: offene Bauweise, Schildvortrieb mit 15-m-Tunnelbohrmaschine, Tübbingringe, Querschläge durch Vereisung. Dazu 2021 Kartenanimation der Querschläge (Nationalpark) und ein Video zur Baustelleneinrichtung.",
+   "k": "ASFINAG / Geoconsult"
+  },
+  "bahnhof-lustenau": {
+   "t": "Der neue Bahnhof Lustenau",
+   "l": "3D-Animation",
+   "x": "Projektfilm zum neuen Bahnhof, aktualisiert auf den Planungsstand Juli 2016.",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "bahnhof-lienz": {
+   "t": "Der neue Bahnhof Lienz",
+   "l": "3D-Animation, Film",
+   "x": "Entwurfspräsentation für die Bürgerinformationsveranstaltung am 6. Mai 2019 in Lienz.",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "haltestelle-lauterach-luft": {
+   "t": "Haltestelle Lauterach – Luftaufnahmen",
+   "l": "Drohne, Fotografie",
+   "x": "Die fertige Haltestelle Lauterach aus der Luft, 2023.",
+   "k": "ÖBB Infra"
+  },
+  "haltestelle-lauterach": {
+   "t": "Haltestelle Lauterach",
+   "l": "3D-Animation, Fotografie",
+   "x": "Zeitgemäß, kundenfreundlich und barrierefrei: Die Haltestelle Lauterach erhielt im Zuge des Rheintalkonzepts ein neues Gesicht; Umbau 2015 fertiggestellt. Nach der Fertigstellung fotografisch dokumentiert: 3D-Planung und gebaute Realität im Vergleich.",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "oebb-flughafenspange": {
+   "t": "ÖBB Flughafenspange",
+   "l": "3D-Animation",
+   "x": "Vier Szenen zur geplanten Flughafenspange: offene Wanne, Tunnel und Bahnhof Enzersdorf an der Fischa.",
+   "k": "ÖBB Infra"
+  },
+  "ebenfurth-gaussian-splat": {
+   "t": "Brücke Ebenfurth – Gaussian Splat",
+   "l": "Gaussian Splat, Drohne",
+   "x": "Begehbares 3D-Modell aus Luftaufnahmen, direkt im Browser.",
+   "c": "Begehbares 3D-Modell aus Luftaufnahmen.",
+   "k": "ÖBB Infra"
+  },
+  "art-o-mat-plus": {
+   "t": "Art-O-Mat Plus",
+   "l": "KI-Web-App",
+   "x": "Besucherinnen und Besucher stellen mit KI aus dem Archiv des Museums ihren eigenen Kunstkosmos zusammen.",
+   "c": "Ein Museum, ein Archiv und dein Blick.",
+   "k": "Museum der Moderne Salzburg"
+  },
+  "weltapotheke-360": {
+   "t": "Weltapotheke 360°",
+   "l": "360°-Panorama",
+   "x": "Virtueller Rundgang durch den Verkaufsraum.",
+   "k": "Weltapotheke Wien"
+  },
+  "bahnhof-kirchberg": {
+   "t": "ÖBB Kirchberg in Tirol",
+   "l": "3D-Visualisierung",
+   "x": "Barrierefreier Umbau mit neuem Personentunnel und Liften.",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "bahnhof-ebreichsdorf-eroeffnet": {
+   "t": "Bahnhof Ebreichsdorf 2023",
+   "l": "Visualisierung, Drohne, Baudoku",
+   "x": "Neue Trasse der Pottendorfer Linie: von den Planungsbildern 2018 bis zur fotografischen Dokumentation der Eröffnung 2023, am Boden und aus der Luft.",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "bahnhof-ebreichsdorf-eroeffnet-2": {
+   "t": "ÖBB Bahnhof Hard Fussach",
+   "l": "3D-Visualisierung",
+   "x": "Modernisierung zur barrierefreien Mobilitätsdrehscheibe in Vorarlberg.",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "apoauhof": {
+   "t": "Apotheke im Auhofcenter",
+   "l": "Website, Webshop, Betreuung",
+   "x": "Onlineshop, Mailing, Kundenlisten, Social Media – laufend betreut.",
+   "k": "Apotheke im Auhofcenter"
+  },
+  "weltapotheke": {
+   "t": "Weltapotheke",
+   "l": "Website, Webshop, Betreuung",
+   "k": "Weltapotheke Wien"
+  },
+  "bahnhof-wampersdorf": {
+   "t": "Bahnhof Wampersdorf",
+   "l": "3D-Modelling, Rendering",
+   "k": "ostertag ARCHITECTS"
+  },
+  "oswaldschleife": {
+   "t": "ÖBB Wittmayerbrücke der Oswaldschleife",
+   "l": "3D, Fotografie",
+   "x": "Verlängerung der Brücke für ein zusätzliches Gleis, neue Verkleidung, teilweise Gründach.",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "oebb-bahnhof-hall": {
+   "t": "ÖBB Bahnhof Hall in Tirol",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "bahnhof-hennersdorf-movie": {
+   "t": "Bahnhof Hennersdorf Film",
+   "l": "Film",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "bahnhof-hennersdorf-finished": {
+   "t": "Bahnhof Hennersdorf-Fertiggestellt",
+   "l": "3D, Fotografie, Film",
+   "x": "Ausbau der Pottendorfer Linie: Renderings in der Planung, Film und Fotografie nach Fertigstellung.",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "oebb-wientalquerung": {
+   "t": "ÖBB Infra Wientalquerung der Verbindungsbahn",
+   "l": "3D, Fotografie",
+   "x": "Rund 300 Meter lange neue Brücke der S80 über das Wiental – Visualisierung in reale Fotografie montiert.",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "bahnhof-muenchendorf": {
+   "t": "Bahnhof Münchendorf",
+   "l": "3D-Visualisierung",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "bahnhof-ebreichsdorf": {
+   "t": "Bahnhof Ebreichsdorf (in Planung)",
+   "l": "3D-Visualisierung",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "bahnhof-hennersdorf": {
+   "t": "Bahnhof Hennersdorf",
+   "l": "3D-Visualisierung",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "schauspielhaus-plakatserie": {
+   "t": "Schauspielhaus Plakatserie",
+   "l": "3D, Fotografie, Plakat",
+   "k": "Günther Eder Grafisches Büro / Jung von Matt"
+  },
+  "bahnhof-achau": {
+   "t": "Bahnhof Achau",
+   "l": "3D-Visualisierung",
+   "k": "ÖBB Infra / ostertag ARCHITECTS"
+  },
+  "hussl-st6n": {
+   "t": "Hussl ST6N + ST6N Junior",
+   "l": "Produktvisualisierung",
+   "x": "Stuhlfamilie in allen Farb- und Lehnenvarianten.",
+   "k": "Hussl"
+  },
+  "2699": {
+   "t": "ATV +",
+   "l": "3D-Logo, Visual Media",
+   "x": "Logo in 3D für den Start des ersten privaten österreichweiten Senders.",
+   "k": "ATV+ / Dirnberger Felice"
+  }
+ }
+}

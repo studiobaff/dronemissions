@@ -187,3 +187,7 @@ html body :is(.sb,.sb-slide,.sb-hero,.sb-pg,.sb-ctpage,.sb-teaser) :is(em,i){fon
 html body.sb-page,html body:has(.sb){background:var(--sb-bg)!important}
 html body #boxed{width:100%!important;max-width:none!important;margin:0!important;box-shadow:none!important;background:var(--sb-bg)!important}
 html body #boxed #header-outer,html body #boxed #header-space,html body #boxed #footer-outer{width:100%!important;max-width:none!important;left:0!important;margin-left:0!important;margin-right:0!important}
+/* Japanisch: keine falsche Kursive, normale Lauf- und Wortweite, Umbruch nach Wortgruppen (Japanisch kommt aus system-ui/sans-serif) */
+html:lang(ja) body .sb :is(em,i){font-style:normal}
+html:lang(ja) body .sb :is(h1,h2,h3,p,.sb-serif,li,dd){letter-spacing:normal!important;word-spacing:normal!important;word-break:auto-phrase;line-break:strict}
+html:lang(ja) body .sb :is(h1,h2,h3){line-height:1.2}
