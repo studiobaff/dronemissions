@@ -125,5 +125,6 @@
   ZIPs neu gebaut. Lokal getestet (Playwright 1440/390): Video spielt, keine JS-Fehler, kein Querscrollen.
 - Vorschau-Artifact „studiobaff – Showreel 2026 (Vorschau)“: https://claude.ai/artifact/BYvmxaezmdcfWHZSb7CGGX (privat),
   Seite `reel/vorschau.html` (+ Galerie-Alternative als Wischleiste, Bilder in `reel/galerie/`).
-- Offen: Abnahme durch Florian; Musikfassung (Track von Florian, lizenziert – nicht Artlist aus den Filmen);
+- **Abgenommen**: Reel v1 von Florian freigegeben (Stand im Branch = finale stumme Fassung für die Startseite).
+- Offen: Musikfassung (Track von Florian, lizenziert – nicht Artlist aus den Filmen);
   Bildschirmaufnahmen Art-O-Mat/Splat für das Reel; Galerie als Shortcode nur, falls gewünscht.
