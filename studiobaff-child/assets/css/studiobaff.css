@@ -110,7 +110,9 @@ html body .sb-reel button.sb-pp{border-radius:50%!important;padding:0;display:gr
 .sb-y,.sb-k,.sb-l{font-size:15px}.sb-y{font-variant-numeric:tabular-nums;color:var(--sb-mute)}.sb-l{color:var(--sb-mute)}
 .sb-pl{font-size:24px;transition:transform .25s;justify-self:end}
 .sb-row>a:hover .sb-t{color:var(--sb-hl)}.sb-row>a:hover .sb-pl{transform:translateX(4px)}
-.sb-pv{position:fixed;z-index:30;width:300px;aspect-ratio:3/2;pointer-events:none;opacity:0;transition:opacity .2s;overflow:hidden;left:0;top:0}
+.sb-pv{position:fixed;z-index:30;width:300px;aspect-ratio:3/2;pointer-events:none;opacity:0;scale:.92;transition:opacity .25s,scale .4s cubic-bezier(.2,.7,.2,1);overflow:hidden;left:0;top:0;background:#222}
+.sb-pv.sb-on{opacity:1;scale:1}
+.sb-pv img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:0;transition:opacity .3s}.sb-pv img.on{opacity:1}
 
 /* Kunden / Profil */
 .sb-cl p{font-family:var(--sb-serif);hyphens:auto;overflow-wrap:break-word;font-size:clamp(26px,4.2vw,64px);line-height:1.12}
@@ -219,3 +221,15 @@ html:lang(ja) body .sb :is(h1,h2,h3){line-height:1.2}
 /* width:100% – sonst überträgt max-height die Höhe über das Seitenverhältnis auf die Breite und das Video klebt links; so bleibt es randlos und wird oben/unten beschnitten */
 .sb-slide-hero .sb-reel .sb-pi{flex:none;width:100%;height:auto;aspect-ratio:16/9;max-height:86svh}
 @media(max-width:600px){.sb-slide-hero .sb-reel .sb-pi{aspect-ratio:auto;height:62svh}}
+
+/* Einblenden: Kapitel und Bausteine erscheinen gestaffelt, sobald sie ins Bild kommen (studiobaff.js setzt .sb-in).
+   html.sb-anim setzt ein Inline-Skript im <head> nur ohne „Bewegung reduzieren“; ohne JS bleibt alles sichtbar.
+   Die Liste muss mit SB_RV in studiobaff.js übereinstimmen. */
+html.sb-anim :is(.sb-hero h1,.sb-lead>p,.sb-sh,.sb-state p,.sb-tsvc li,.sb-card,.sb-gi,.sb-gnav,.sb-ct h2,.sb-ct p,.sb-ct .sb-btn,.sb-pg h1,.sb-intro,.sb-svc li,.sb-row,.sb-cl p,.sb-filters){opacity:0;transform:translate3d(0,28px,0)}
+html.sb-anim :is(.sb-hero h1,.sb-lead>p,.sb-sh,.sb-state p,.sb-tsvc li,.sb-card,.sb-gi,.sb-gnav,.sb-ct h2,.sb-ct p,.sb-ct .sb-btn,.sb-pg h1,.sb-intro,.sb-svc li,.sb-row,.sb-cl p,.sb-filters).sb-in{opacity:1;transform:none;transition:opacity .8s cubic-bezier(.2,.65,.2,1),transform 1s cubic-bezier(.2,.65,.2,1);transition-delay:var(--sb-d,0ms)}
+@media(max-width:900px){html.sb-anim :is(.sb-hero h1,.sb-lead>p,.sb-sh,.sb-state p,.sb-tsvc li,.sb-card,.sb-gi,.sb-gnav,.sb-ct h2,.sb-ct p,.sb-ct .sb-btn,.sb-pg h1,.sb-intro,.sb-svc li,.sb-row,.sb-cl p,.sb-filters):not(.sb-in){transform:translate3d(0,16px,0)}}
+/* Galeriebilder nur weich einblenden: eine Verschiebung ließe die Wischleiste senkrecht überlaufen, sie würde dann das Mausrad fressen */
+html.sb-anim .sb-strip .sb-gi:not(.sb-in){transform:none}
+.sb-strip{overflow-y:hidden}
+/* Parallax im Startbild: Video etwas größer, studiobaff.js verschiebt es beim Scrollen langsamer als die Seite */
+.sb-reel.sb-px video{transform:scale(1.12);will-change:transform}

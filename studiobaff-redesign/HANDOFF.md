@@ -474,3 +474,10 @@
   die Kapitel gehören nicht mehr zum Fenster, `html{scroll-snap-type}` griff nie (auch nicht mit mandatory). Fix: auf Seiten mit Kapiteln (`html.sb-snap`) beide `overflow:clip`.
   Desktop ab 901 px jetzt `mandatory` (vorher proximity), Handy `proximity` (vorher gar nicht). Live per eingespieltem CSS getestet: Desktop springt kapitelweise,
   Kapitelpunkte und fester Header ok, kein waagrechtes Scrollen; 375 px rastet nahe Kapitelanfängen ein. Safari nicht getestet. **Noch nicht deployt** (1.3.5–1.3.7 offen).
+- **Theme 1.3.8** (30.12.): Effekte nach Reel-Vorlage (tame.creative.ai „7 details“):
+  - Einblenden: Kapitel und Bausteine (Liste SB_RV in studiobaff.js = CSS `html.sb-anim :is(…)`) erscheinen gestaffelt (80 ms), sobald sie ins Bild kommen; ein eingerastetes Kapitel baut sich so nacheinander auf.
+    `html.sb-anim` setzt ein Inline-Skript im <head> (nicht bei „Bewegung reduzieren“); Sicherung: ohne `sb-ready` nach 3 s wieder alles sichtbar.
+    Galeriebilder nur Opacity (Verschiebung ließ die Wischleiste senkrecht überlaufen → sie fraß das Mausrad); `.sb-strip{overflow-y:hidden}`.
+  - Parallax: Startbild-Video scale 1.12, verschiebt sich beim Scrollen um bis zu ±5 % (nur ≥ 901 px, nicht bei reduzierter Bewegung).
+  - Projektverzeichnis-Vorschau: folgt weich (lerp), Bilder überblenden (zwei img), Einblenden mit scale, weicht am rechten/unteren Rand aus, Vorladen beim Überfahren, versteckt beim Scrollen.
+  Live per eingespieltem Code getestet (Desktop 1186 px, Handy 375 px): alles wird sichtbar, kein waagrechtes Scrollen, Kapitel-Einrasten unverändert. **Noch nicht deployt.**

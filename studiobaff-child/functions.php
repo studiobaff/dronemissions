@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SB_VERSION', '1.3.7' );
+define( 'SB_VERSION', '1.3.8' );
 define( 'SB_DIR', get_stylesheet_directory() );
 define( 'SB_URI', get_stylesheet_directory_uri() );
 
@@ -42,6 +42,12 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_script( 'sb', SB_URI . '/assets/js/studiobaff.js', [], SB_VERSION, [ 'in_footer' => true, 'strategy' => 'defer' ] );
 	wp_add_inline_script( 'sb', 'window.sbI18n=' . wp_json_encode( [ 'chapters' => sb_t( 'Kapitel' ) ] ) . ';', 'before' );
 }, 100 );
+
+/* Einblenden vorbereiten, bevor etwas gezeichnet wird (sonst blitzt Inhalt kurz auf). Ohne „Bewegung reduzieren“.
+   Sicherung: Läuft studiobaff.js nicht binnen 3 s (Fehler, verzögertes JS), wird alles wieder sichtbar. */
+add_action( 'wp_head', function () {
+	echo "<script>(function(d){if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('sb-anim');setTimeout(function(){if(!d.classList.contains('sb-ready'))d.classList.remove('sb-anim')},3000)}})(document.documentElement)</script>\n";
+}, 1 );
 
 /* Schriften früh laden (selbst gehostet, keine Google-Verbindung). */
 add_action( 'wp_head', function () {
