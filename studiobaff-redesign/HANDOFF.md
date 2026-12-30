@@ -147,3 +147,4 @@
 - **Regel (Florian, 17.12.2026): Jahr = Veröffentlichungsjahr**, nicht Entstehungsjahr der Dateien. APG bleibt 2021, Mafraq bleibt 2011. Lokale Dateijahre nur, wenn keine Veröffentlichung bekannt ist (IVB 2016, Netz NÖ 2025, Hall 2019 vorläufig).
 - Bildauswahl aus SmugMug vorgeschlagen (Abschnitt 2 in `smugmug-bestand.md`): 19 Projekte, je Titelbild + bis 5 weitere, mit Bild-Key und Galeriepfad. Noch von Florian zu bestätigen; danach Bilder in passender Größe für Prototyp/WordPress laden.
 - Kontaktbögen der SmugMug-Auswahl: `auswahl/smugmug/<slug>.jpg` (18 Projekte, 400-px-Vorschauen; For Forest fehlt, Galerie gesperrt). Größere Bildgrößen gibt SmugMug nur angemeldet heraus.
+- 30.12.2026: SmugMug-Auswahl überarbeitet. Netz NÖ jetzt mit EVN-Fotopaaren statt Google-Earth-Bildern; Wientalquerung mit Vorher/Nachher-Paaren; „Bhf Rum“ gehört zu ostertag ARCHITECTS, nicht zur IVB-Tour. Bestätigung durch Florian steht aus.

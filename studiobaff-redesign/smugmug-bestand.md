@@ -561,29 +561,32 @@ Stand 17.12.2026, lokale Sitzung auf SAPO, nur gelesen. **Vorschlag von Claude n
 Bild-Link = `https://photoservice.studiobaff.com` + Galeriepfad + `/i-<Key>` (z. B. `https://photoservice.studiobaff.com/Architecture/Infrastructure/PR-Stockeau-/P-R-Stockerau-Still-Frames/i-sXhPM7r`). „…/“ = gleicher Elternordner wie der Galeriepfad davor.
 Keine SmugMug-Bilder für: oebb-flughafenspange, gueterzentrum-wien-sued, mmg-mafraq-ghweifat-motorway, oesgi-feier-hofburg (nur Gruppenfotos), freie-zeitraffer → Bilder lokal bzw. aus den Filmen.
 
+Überarbeitet 30.12.2026 nach Durchsicht aller Bögen (Dubletten, fehlerhafte Renderings und Fremdmaterial entfernt).
+
 Kontaktbögen: `auswahl/smugmug/<slug>.jpg` (400-px-Vorschauen, Rahmen = Titelbild). For Forest fehlt: SmugMug gibt diese Galerie ohne Anmeldung nicht heraus.
 
 | Projekt (slug) | Galerie (Pfad) | Titelbild | weitere | Notiz |
 |---|---|---|---|---|
-| `anschlussstelle-stockerau-mitte` | /Architecture/Infrastructure/PR-Stockeau-/P-R-Stockerau-Still-Frames | sXhPM7r (Still, Überkopf-Wegweiser) | vp96Hkv (Still Einfahrt) · /Architecture/Infrastructure/PR-Stockeau-/PR-Stockeau-Mitte: bTBJbw5 (Parkdeck), kxcQPmM (Parkplatz), dKQvzkw (Gleise), 8MW3RgJ (Bahnsteig) | Stills = Wegeleit-Visualisierung, Rest = Lokalaugenschein 2022 |
-| `haltestelle-lauterach` | /Architecture/Trainstations/Bahnhof-Lauterach | 8Hq989h (Galerie …-2014, rev6) | ZgJQBZt, 4NrVR3w, g5nPN8Q, Zb3XMtQ (Vorplatz Ost), pgzCSPq (rev5) | Renderings |
+| `anschlussstelle-stockerau-mitte` | /Architecture/Infrastructure/PR-Stockeau-/P-R-Stockerau-Still-Frames | sXhPM7r (Still, Überkopf-Wegweiser) | vp96Hkv (Still Einfahrt) · /Architecture/Infrastructure/PR-Stockeau-/PR-Stockeau-Mitte: kxcQPmM (Parkplatz), dKQvzkw (Gleise), 8MW3RgJ (Bahnsteig) | bTBJbw5 gestrichen: Street-View-Bildschirmfoto |
+| `haltestelle-lauterach` | /Architecture/Trainstations/Bahnhof-Lauterach | 8Hq989h (Galerie …-2014, rev6) | pgzCSPq, RddJkBK, JkWjNXL (rev5), ZgJQBZt | Renderings; fehlerhaftes Rendering Zb3XMtQ und Drahtgitter g5nPN8Q gestrichen |
 | `haltestelle-lauterach-luft` | /Architecture/Trainstations/LUSTENAUHARDLAUTERACH/BHf-Lauterach-2023 | c7qD5BP (Luftbild) | hVWgmDM (Luftbild), HKkxBVH, Hb3LCsP, Cgw8ShG, 554KrGF | gebaute Realität 2023 |
 | `bahnhof-lustenau` | /Architecture/Trainstations/LUSTENAUHARDLAUTERACH/BHf-Lustenau-2023 | rcPn9Pt (Luftbild) | sd3cXRV (Luftbild), dkqXhSJ, nn8JmL3, F5FJGXt · Rendering: …/BHF-Lustenau: 3cnN8RZ | Rendering vs. Realität 2023 |
-| `bahnhof-lienz` | /Architecture/Trainstations/BHF-Lienz-Ostirol/BHf-Lienz-Supermarkt | dp85VMm (Vorplatz rev05) | …/BHF-Lienz-rev2: wR4VDXc, BLGHFnc (Unterführung) · …/BHF-Lienz-rev1: csStxsv, T4n6W7v, fwgc7LC | nur 12 Bilder vorhanden |
-| `apg-zentralraum-ooe` | /Architecture/Infrastructure/APG-Oberösterreich | 7XFk3ck (Masten) | hRLrDg5, hFcV6Nc, 5tDC9Dx, bJpfXPp, NdsmqnR | Trassenfotos, nicht gelistet (U) |
-| `oebb-bahnhof-hall` | /Architecture/Trainstations/BHf-Hall-in-Tirol | xmccD2n (Camera 3) | RGbNZZV, 8fqtZvm, Ztv4St9, 5tBQTXL, cfcnqNG | 8 von 22 Vorschauen laden nicht (große Dateien) |
+| `bahnhof-lienz` | /Architecture/Trainstations/BHF-Lienz-Ostirol/BHF-Lienz-rev1 | T4n6W7v (Gesamtansicht) | …/BHf-Lienz-Supermarkt: dp85VMm · …/BHF-Lienz-rev2: BLGHFnc (Unterführung) | fast gleiche Varianten gestrichen |
+| `apg-zentralraum-ooe` | /Architecture/Infrastructure/APG-Oberösterreich | 7XFk3ck (Masten) | NdsmqnR, bJpfXPp | Trassenfotos, U; Bilder ohne Leitungsbezug gestrichen |
+| `oebb-bahnhof-hall` | /Architecture/Trainstations/BHf-Hall-in-Tirol | xmccD2n (Camera 3) | cfcnqNG (Vorplatz), 5tBQTXL (Bahnsteig) | fast gleiche Varianten gestrichen; 8 von 22 Vorschauen laden nicht |
 | `bio-wipptal` | /Südtirol/BioWipptal | g4PXSHL (Talwiese) | jMrhZMw, RNqZpzz, 4zDtgRj · …/Kräuterngärten-Wipptal-Steirer: sTPXVV2 (Innenraum) | U; Galerie enthält auch Handyvideos |
 | `forforest-zeitraffer` | /Architecture/Wörterseestadium-ForForest | KbZJgnQ (Wald im Stadion) | xJZSX6w, Mwd2rmR, NmTq8Qb (Nacht), 4CQ4wbp, kdvBpkh |  |
-| `netz-noe-fotomontagen` | /Infrastructure/Netz-Niederösterreich/ERB-KRB-Fotomontagen | 2HQL9gw (P08 mit Montage) | Rs4hcwJ (P08 ohne) – Vorher/Nachher-Paar; XhvfvcQ / z22WHCP (P16 mit/ohne); 9mZPSgD (P12 ohne) · …/EVN-110Kv-Ltg-Mistelbach-Ernstbrunn: NjrMvHm (Lageplan) | Paare „_ohne“ = Bestand, ohne Zusatz = Montage; U |
+| `netz-noe-fotomontagen` | /Infrastructure/Netz-Niederösterreich/EVN-110Kv-Ltg-Mistelbach-Ernstbrunn | cLHv2Vr (Punkt 1963, Montage) | vWjVLLS (1963, Bestand); d6kg4Ck / ZCW2672 (1971, Montage / Bestand) | Vorher/Nachher auf Fotobasis, U. Dateien „_Rot“ = Masten rot markiert. EDL-KRB gestrichen: Untergrund ist Google Earth (Wasserzeichen, Nutzungsrechte) |
 | `athesia-ic-10-award` | /Professional/AthesiaIC-Team-Digital-HUB | K26ZG6k (Team) | X7kNXmg, zPfHSVt, nS62sxH | Workshop-Fotos, U |
-| `ivb-panoramatour` | /Architecture/Trainstations/Bhf-Rum | b6pFZkK (Bahnsteig Rev4) | PZ7rDGz, hM5VDNv, GxK4BcV (Ansicht Ost) | Renderings der Haltestelle, kein Tour-Screenshot |
+| `ivb-panoramatour` | – | – | – | kein passendes SmugMug-Bild: „Bhf Rum“ ist ein Bahnhofs-Rendering von ostertag ARCHITECTS, nicht die Panoramatour → lokal Y:\001 Geoconsult\IVB |
 | `asfinag-s1-tunnel-donau-lobau` | /Infrastructure/S1-Tunnel-Donau-Lobau | CNssvng (TBM-Animation) | – | nur 1 Bild in SmugMug; Rest aus Film/lokal |
 | `ebenfurth-gaussian-splat` | /Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/ÖBB-Infopoint-Ebenfurth-250902 | 83Tnwst (Infobox innen) | …/ÖBB-Infopoint-Ebenfurth-250709: DL7tZZC, VHPKD5h, dcJ3XNT | Infopoint-Fotos, **kein Splat** – Splat-Bild lokal (G:\ÖBB\Ebenfurth) |
-| `pottendorfer-linie (neu?)` | /Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/OeBB-Pottendorf-Ebenfurth-2026-11 | R7wWB3p (Luftbild 2026-11) | Pr6Vbch, 6QpCFwt (Bauarbeiter), n6fFNxQ · …/Terrestrisch/06-BHf-Ebreichsdorf/06-BHF-Ebreichsdorf-2023-09-Selektion: DcKJKF8 · …/11-BHf-Wampersdorf/11-BHF-Wampersdorf-2024-07-Auswahl: BzVQTDG |  |
+| `pottendorfer-linie (neu?)` | /Architecture/Pottendorferlinie-Baudokumentation/Terrestrisch/06-BHf-Ebreichsdorf/06-BHF-Ebreichsdorf-2023-09-Selektion | DcKJKF8 (Luftbild Bahnhof Ebreichsdorf) | /Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/OeBB-Pottendorf-Ebenfurth-2026-11: Pr6Vbch, 6QpCFwt (Bauarbeiter), n6fFNxQ · /Architecture/Pottendorferlinie-Baudokumentation/Terrestrisch/11-BHf-Wampersdorf/11-BHF-Wampersdorf-2024-07-Auswahl: BzVQTDG | R7wWB3p gestrichen: zeigt Wald und Kläranlage, keine Bahn |
 | `asfinag-s10-nord-b (neu?)` | /Infrastructure/Asfinag/Asfinag-S-10-Nord-B-Baustellenbesichtigung-Nord-A | c42kLLT (Tunnel) | TwhRg9v (Gruppe im Tunnel), ZnCj4Tb, tvNfTsv (Little Planet), D2k9mcV · …/S-10-Nord-B-Planausstellung-18112026-Phase-UVP: 2GSXrnQ | U |
-| `kapfenberg (neu?)` | /Architecture/Infrastructure/Kapfenberg/BHF-Kapfenberg-OKT2018 | mT2CKJc (Rendering Scene 4) | vPrSnVV, vSMjBrW · /Infrastructure/VR-Planning-Kapfenberg: 88Bdj2S, SqtZzVn, 9Bkqh2V (VR-Planungsrunde) | U |
-| `liezen (neu?)` | /Architecture/Trainstations/Bhf-Liezen | H8dn3Td (rev3 Cam010) | KKTT6N3, 3m9SPf3 · …/Bhf-Liezen-v4: Drzx5Zs, 9dHKLJJ, dJXr2P8 | Renderings 2015 |
-| `wientalquerung (neu?)` | /Architecture/Infrastructure/OeBB-Wientalquerung-WB | cL3hTSz (Rendering 2020) | …/OeBB-Wientalquerung-Bestand: PztXbgw (Brücke), w6DdSx3, F4FXzK8, 5SszkRf, DcgdRXR | WB-Renderings laden in der Vorschau großteils nicht → in SmugMug nachsehen; U |
+| `kapfenberg (neu?)` | /Architecture/Infrastructure/Kapfenberg/BHF-Kapfenberg-OKT2018 | mT2CKJc (Rendering Scene 4) | vPrSnVV, vSMjBrW · /Infrastructure/VR-Planning-Kapfenberg: 88Bdj2S, 9Bkqh2V (VR-Planungsrunde) | U |
+| `liezen (neu?)` | /Architecture/Trainstations/Bhf-Liezen | H8dn3Td (rev3 Cam010) | …/Bhf-Liezen-v4: Drzx5Zs, 9dHKLJJ, dJXr2P8 | Renderings 2015 |
+| `wientalquerung (neu?)` | /Architecture/Infrastructure/OeBB-Wientalquerung-WB | Gx46dtz (Rendering 2020, Kamera 013) | 5ZHqGWz (013, Bestand); tx4jK3V / 7RC6QL5 (038, Rendering / Bestand) · …/OeBB-Wientalquerung-Bestand: PztXbgw | Vorher/Nachher-Paare, U; weitere WB-Fassungen v1–v4.1 laden in der Vorschau nicht |
+| `bahnhof-rum (neu?)` | /Architecture/Trainstations/Bhf-Rum | b6pFZkK (Bahnsteig) | hM5VDNv | Rendering für ostertag ARCHITECTS, bisher fälschlich bei IVB |
 
 ## 3. Offene Punkte, die SmugMug klären soll
 
