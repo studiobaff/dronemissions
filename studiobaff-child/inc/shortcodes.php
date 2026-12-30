@@ -216,7 +216,7 @@ add_shortcode( 'sb_clients', function ( $a, $c = '' ) {
 	$names = array_values( array_filter( array_map( 'trim', preg_split( '/[,\n]/', implode( "\n", sb_lines( $c ) ) ) ) ) );
 	$all   = $a['alle'] !== '';
 	if ( $all ) { // vollständige Liste: alphabetisch, Anzahl rechts
-		usort( $names, fn( $x, $y ) => strcmp( remove_accents( mb_strtolower( $x ) ), remove_accents( mb_strtolower( $y ) ) ) );
+		usort( $names, fn( $x, $y ) => strcmp( strtolower( remove_accents( $x ) ), strtolower( remove_accents( $y ) ) ) );
 		$a['rechts'] = count( $names ) . ' ' . sb_t( 'Kunden' );
 	}
 	$right = $a['link'] !== '' ? sb_t( 'Alle Kunden →' ) : $a['rechts'];

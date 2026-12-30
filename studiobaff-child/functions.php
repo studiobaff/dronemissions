@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SB_VERSION', '1.3.9' );
+define( 'SB_VERSION', '1.4.1' );
 define( 'SB_DIR', get_stylesheet_directory() );
 define( 'SB_URI', get_stylesheet_directory_uri() );
 
@@ -19,6 +19,7 @@ require SB_DIR . '/inc/helpers.php';
 require SB_DIR . '/inc/fields.php';
 require SB_DIR . '/inc/shortcodes.php';
 require SB_DIR . '/inc/polylang.php';
+require SB_DIR . '/inc/consent.php';
 
 /* Styles und Scripts: Salient bleibt geladen, unser CSS kommt danach. */
 add_action( 'wp_enqueue_scripts', function () {
