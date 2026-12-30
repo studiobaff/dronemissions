@@ -84,7 +84,7 @@
   "schieber": []
  },
  "asfinag-s1-tunnel-donau-lobau": {
-  "status": "Titelbild bestätigt; Galerie ist Vorschlag von Claude (Standbilder aus dem ASFINAG-Film, lokal)",
+  "status": "Titelbild bestätigt; Galerie und Making-of sind Vorschlag von Claude (Original-Renderings vom NAS, ohne Logo)",
   "titel": {
    "key": "CNssvng",
    "datei": "007_TBM_v3_0002_Anim_001_MM_baked_188_188_0188.jpg",
@@ -94,47 +94,64 @@
   },
   "galerie": [
    {
-    "datei": "Donau-Lobautunnel-S10022.jpg",
+    "datei": "s1-tbm-im-untergrund.jpg",
     "groesse": "1920x1080",
     "typ": "bild",
-    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10022.jpg",
-    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10022.jpg",
+    "quelle": "Z:\\projekte_f\\Geoconsult\\2510 S1\\0031 Projekt 3D\\500_Render_PRE_FINAL\\008_Zusammenbau_TBM_v3\\Kamera_v2_Baked__Kopie__v2_0219.tif",
+    "repo": "auswahl/smugmug/s1-stills/s1-tbm-im-untergrund.jpg",
+    "inhalt": "Bohrmaschine im Untergrund"
+   },
+   {
+    "datei": "s1-baustelle.jpg",
+    "groesse": "1920x1080",
+    "typ": "bild",
+    "quelle": "Z:\\projekte_f\\Geoconsult\\2510 S1\\0031 Projekt 3D\\500_Render_PRE_FINAL\\005_Einrichtung_Baustelle_Sued\\Einrichtung_Baustelle_Sued_0700.tif",
+    "repo": "auswahl/smugmug/s1-stills/s1-baustelle.jpg",
     "inhalt": "Baustelle von oben"
    },
    {
-    "datei": "Donau-Lobautunnel-S10034.jpg",
+    "datei": "s1-tuebbinge.jpg",
     "groesse": "1920x1080",
     "typ": "bild",
-    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10034.jpg",
-    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10034.jpg",
+    "quelle": "Z:\\projekte_f\\Geoconsult\\2510 S1\\0031 Projekt 3D\\500_Render_PRE_FINAL\\010_Tuebbing\\Tuebbing_0219.tif",
+    "repo": "auswahl/smugmug/s1-stills/s1-tuebbinge.jpg",
     "inhalt": "Tunnelröhren mit Tübbingen"
    },
    {
-    "datei": "Donau-Lobautunnel-S10046.jpg",
+    "datei": "s1-tunnelfahrt.jpg",
     "groesse": "1920x1080",
     "typ": "bild",
-    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10046.jpg",
-    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10046.jpg",
+    "quelle": "Z:\\projekte_f\\Geoconsult\\2510 S1\\0031 Projekt 3D\\500_Render_PRE_FINAL\\015_Fertiges_Projekt_Tunnel_Kran_neu\\Fertiges_Projekt_Tunnel_Kran_neu_0176.tif",
+    "repo": "auswahl/smugmug/s1-stills/s1-tunnelfahrt.jpg",
     "inhalt": "Fahrt im fertigen Tunnel"
    },
    {
-    "datei": "Donau-Lobautunnel-S10047.jpg",
+    "datei": "s1-knoten-ueberblick.jpg",
     "groesse": "1920x1080",
     "typ": "bild",
-    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10047.jpg",
-    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10047.jpg",
-    "inhalt": "Einfahrt Tunnelportal"
-   },
-   {
-    "datei": "Donau-Lobautunnel-S10049.jpg",
-    "groesse": "1920x1080",
-    "typ": "bild",
-    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10049.jpg",
-    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10049.jpg",
-    "inhalt": "Knoten Schwechat"
+    "quelle": "Z:\\projekte_f\\Geoconsult\\2510 S1\\0031 Projekt 3D\\500_Render_PRE_FINAL\\015_Fertiges_Projekt\\015_Fertiges_Projekt_KAM_Ende_Frames\\2.1\\015_Fertiges_Projekt_KAM_Ende_Frames_10-310_V2_1_0110.tif",
+    "repo": "auswahl/smugmug/s1-stills/s1-knoten-ueberblick.jpg",
+    "inhalt": "Fertiger Knoten mit Lobau"
    }
   ],
-  "making_of": [],
+  "making_of": [
+   {
+    "datei": "s1-making-of-bohrung.jpg",
+    "groesse": "1920x1080",
+    "typ": "bild",
+    "quelle": "Z:\\projekte_f\\Geoconsult\\2510 S1\\0031 Projekt 3D\\500_Render_PRE_FINAL\\004_Exploration_Schnitt_v3\\004_Exploration_Schnitt_v3_0001_0050.tif",
+    "repo": "auswahl/smugmug/s1-stills/s1-making-of-bohrung.jpg",
+    "inhalt": "Erkundungsbohrung, weißes Modell"
+   },
+   {
+    "datei": "s1-making-of-bohrpunkte.jpg",
+    "groesse": "1920x1080",
+    "typ": "bild",
+    "quelle": "Z:\\projekte_f\\Geoconsult\\2510 S1\\0031 Projekt 3D\\500_Render_PRE_FINAL\\004_Exploration_Bohrungen_V3\\Exploration_Bohrungen_V3_0063.tif",
+    "repo": "auswahl/smugmug/s1-stills/s1-making-of-bohrpunkte.jpg",
+    "inhalt": "Bohrpunkte im Geländemodell"
+   }
+  ],
   "schieber": []
  },
  "asfinag-s10-nord-b": {
