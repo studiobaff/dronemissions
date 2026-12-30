@@ -645,7 +645,8 @@
     "groesse": "640x360",
     "typ": "video",
     "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-Mxm25Zz",
-    "lokal": "haltestelle-lauterach/07-galerie-Mxm25Zz.mp4"
+    "lokal": "haltestelle-lauterach/07-galerie-Mxm25Zz.mp4",
+    "standbild": "haltestelle-lauterach/07-galerie-Mxm25Zz-standbild.jpg"
    },
    {
     "key": "zkfXNRr",
@@ -653,7 +654,8 @@
     "groesse": "1920x1080",
     "typ": "video",
     "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-zkfXNRr",
-    "lokal": "haltestelle-lauterach/08-galerie-zkfXNRr.mp4"
+    "lokal": "haltestelle-lauterach/08-galerie-zkfXNRr.mp4",
+    "standbild": "haltestelle-lauterach/08-galerie-zkfXNRr-standbild.jpg"
    }
   ],
   "making_of": [
