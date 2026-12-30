@@ -458,3 +458,11 @@
 - Rohmaterial Oktober liegt unter `G:\ÖBB\Ebenfurth\input` (nicht unter `Video`). Der Ballast-9:16-Clip hat durchgehend eine Terminal-Einblendung.
   Seine 16:9-Quelle ohne Text ist der Osmo-Zeitraffer `OsmoAction6A\DJI_002_A01\DJI_20261009153441_0004_D_A001.MP4`.
 - Bestandsliste `reel/lokal/bestand.md`, Kontaktbögen `reel/lokal/ks_*.jpg`. In `schnitt-v2.json` ist noch nichts eingebaut.
+
+## 30.12.2026 – Theme 1.3.5: Reel-Breite und Startknopf (lokale Sitzung)
+- Florian: am Handy lädt das Video nicht, auf breiten Bildschirmen ist es links abgeschnitten/endet vor dem rechten Rand.
+- Breite: `.sb-slide-hero .sb-reel .sb-pi` hatte `aspect-ratio:16/9; max-height:86svh` ohne Breite. Safari/Firefox übertragen max-height über das Seitenverhältnis
+  auf die Breite → Video schmaler als der Bildschirm, klebt links. Chrome zeigt das nicht (dort live bei 2000/2560 px voll breit). Fix: `width:100%`, Video wird oben/unten beschnitten.
+- Handy: Datei/Server geprüft (Range 206, moov vorn, H.264 High 3.1) – in Ordnung. Wahrscheinlich blockiertes Autoplay (iPhone-Stromsparmodus) bzw. „Bewegung reduzieren“:
+  bisher blieb dann nur das Standbild ohne Knopf. Jetzt erscheint ▶ (auch bei reduzierter Bewegung/Datensparmodus, Video lädt erst beim Tippen). Live per eingespieltem Skript getestet.
+- Nicht deployt aus der lokalen Sitzung (deploy.sh braucht den Auth-Header der Cloud-Umgebung): `./deploy.sh theme` aus der Cloud oder ZIP über WP hochladen.

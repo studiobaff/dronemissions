@@ -70,20 +70,28 @@
 		});
 	}
 
-	// Showreel im Hero: Quelle erst jetzt setzen; bei reduzierter Bewegung/Datensparmodus nur Standbild.
+	// Showreel im Hero: Quelle erst jetzt setzen; bei reduzierter Bewegung/Datensparmodus Standbild mit Startknopf.
 	const still = matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
 	document.querySelectorAll('.sb-reel').forEach(f => {
 		const v = f.querySelector('video'), b = f.querySelector('.sb-pp');
-		if (!v || still) return;
+		if (!v || !b) return;
 		const en = document.documentElement.lang.startsWith('en');
-		v.src = matchMedia('(max-width: 900px)').matches ? v.dataset.srcMobil : v.dataset.src;
-		v.play().then(() => { b.hidden = false; }).catch(() => {});
-		b.addEventListener('click', () => {
-			const p = v.paused;
-			p ? v.play() : v.pause();
-			b.textContent = p ? '❚❚' : '▶';
-			b.ariaLabel = p ? (en ? 'Pause video' : 'Video anhalten') : (en ? 'Play video' : 'Video abspielen');
-		});
+		const show = playing => {
+			b.hidden = false;
+			b.textContent = playing ? '❚❚' : '▶';
+			b.ariaLabel = playing ? (en ? 'Pause video' : 'Video anhalten') : (en ? 'Play video' : 'Video abspielen');
+		};
+		const start = () => {
+			if (!v.getAttribute('src')) v.src = matchMedia('(max-width: 900px)').matches ? v.dataset.srcMobil : v.dataset.src;
+			return v.play();
+		};
+		v.addEventListener('play', () => show(true));
+		v.addEventListener('pause', () => show(false));
+		b.addEventListener('click', () => { v.paused ? start().catch(() => {}) : v.pause(); });
+		// Reduzierte Bewegung/Datensparmodus: Standbild mit Startknopf. Sonst Autoplay; ist es blockiert
+		// (iPhone-Stromsparmodus, Browser-Einstellung), bleibt der Startknopf statt einer stummen Fläche.
+		if (still) show(false);
+		else start().then(() => show(true)).catch(() => show(false));
 	});
 
 	// Galerie (Wischleiste): Pfeile und Pfeiltasten blättern um ein Bild.
