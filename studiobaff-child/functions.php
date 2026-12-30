@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SB_VERSION', '1.3.8' );
+define( 'SB_VERSION', '1.3.9' );
 define( 'SB_DIR', get_stylesheet_directory() );
 define( 'SB_URI', get_stylesheet_directory_uri() );
 
@@ -44,10 +44,11 @@ add_action( 'wp_enqueue_scripts', function () {
 }, 100 );
 
 /* Einblenden vorbereiten, bevor etwas gezeichnet wird (sonst blitzt Inhalt kurz auf). Ohne „Bewegung reduzieren“.
-   Sicherung: Läuft studiobaff.js nicht binnen 3 s (Fehler, verzögertes JS), wird alles wieder sichtbar. */
+   Sicherung: Läuft studiobaff.js nicht binnen 3 s (Fehler, verzögertes JS), wird alles wieder sichtbar.
+   Ganz am Ende des <head>: Salient setzt dort vorher die Klassenliste von <html> fest auf „js“ und würde sb-anim löschen. */
 add_action( 'wp_head', function () {
 	echo "<script>(function(d){if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('sb-anim');setTimeout(function(){if(!d.classList.contains('sb-ready'))d.classList.remove('sb-anim')},3000)}})(document.documentElement)</script>\n";
-}, 1 );
+}, PHP_INT_MAX );
 
 /* Schriften früh laden (selbst gehostet, keine Google-Verbindung). */
 add_action( 'wp_head', function () {

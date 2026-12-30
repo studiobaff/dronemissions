@@ -481,3 +481,4 @@
   - Parallax: Startbild-Video scale 1.12, verschiebt sich beim Scrollen um bis zu ±5 % (nur ≥ 901 px, nicht bei reduzierter Bewegung).
   - Projektverzeichnis-Vorschau: folgt weich (lerp), Bilder überblenden (zwei img), Einblenden mit scale, weicht am rechten/unteren Rand aus, Vorladen beim Überfahren, versteckt beim Scrollen.
   Live per eingespieltem Code getestet (Desktop 1186 px, Handy 375 px): alles wird sichtbar, kein waagrechtes Scrollen, Kapitel-Einrasten unverändert. **Noch nicht deployt.**
+- **Theme 1.3.9** (30.12.): 1.3.8 ist live (per wp-admin hochgeladen), aber das Einblenden griff nicht: Salient/ein Plugin setzt im <head> `root.setAttribute("class","js")` und löschte `sb-anim`. Das Inline-Skript läuft jetzt mit Priorität PHP_INT_MAX ganz am Ende des <head>. In der Simulation geprüft: sb-anim bleibt, gestaffeltes Einblenden und Parallax laufen.
