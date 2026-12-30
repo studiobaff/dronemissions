@@ -78,6 +78,7 @@
 		const en = document.documentElement.lang.startsWith('en');
 		const show = playing => {
 			b.hidden = false;
+			f.classList.toggle('sb-still', !playing);
 			b.textContent = playing ? '❚❚' : '▶';
 			b.ariaLabel = playing ? (en ? 'Pause video' : 'Video anhalten') : (en ? 'Play video' : 'Video abspielen');
 		};
@@ -88,6 +89,8 @@
 		v.addEventListener('play', () => show(true));
 		v.addEventListener('pause', () => show(false));
 		b.addEventListener('click', () => { v.paused ? start().catch(() => {}) : v.pause(); });
+		// Steht das Video, startet ein Tipp irgendwo auf die Fläche (Anhalten nur über den Knopf, damit Tippen beim Scrollen nicht stoppt).
+		v.addEventListener('click', () => { if (v.paused) start().catch(() => {}); });
 		// Reduzierte Bewegung/Datensparmodus: Standbild mit Startknopf. Sonst Autoplay; ist es blockiert
 		// (iPhone-Stromsparmodus, Browser-Einstellung), bleibt der Startknopf statt einer stummen Fläche.
 		if (still) show(false);

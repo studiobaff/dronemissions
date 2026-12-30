@@ -7,7 +7,8 @@ defined( 'ABSPATH' ) || exit;
  *
  * [sb_hero bild="123" lead="…" info="…"]Wir machen Komplexes <em>sichtbar.</em>[/sb_hero]
  *   Showreel statt Bild: video="ID oder URL (MP4, 1080p)" video_mobil="ID oder URL (720p)" poster="Bild-ID oder URL"
- *   (stumme Schleife; bei „Bewegung reduzieren“/Datensparmodus nur Standbild; „bild“ bleibt Rückfall ohne Poster)
+ *   (stumme Schleife; bei „Bewegung reduzieren“/Datensparmodus/blockiertem Autoplay Standbild mit Startknopf; „bild“ bleibt Rückfall ohne Poster)
+ *   Liegt im Theme assets/img/reel-poster.jpg, hat diese Datei Vorrang vor „poster“ (Standbild, das man sieht, wenn das Video nicht von selbst startet).
  * [sb_galerie ids="12,34,56" titel="Bilder" rechts="Alle Projekte →" link="/projekte/" ton="schwarz"]
  *   Wischleiste (seitlich blättern, Pfeile + Pfeiltasten), Bildunterschrift/Credit aus der Mediathek, Bilder laden erst beim Blättern.
  * [sb_statement]Wir schaffen Bilder für <span>Neues, Spezielles …</span> – und machen es verständlich.[/sb_statement]
@@ -71,6 +72,9 @@ function sb_hero_video( array $a ): string {
 	$src    = sb_media_url( $a['video'] );
 	$mobil  = $a['video_mobil'] ? sb_media_url( $a['video_mobil'] ) : $src;
 	$poster = $a['poster'] ? sb_media_url( $a['poster'], true ) : ( $a['bild'] ? (string) wp_get_attachment_image_url( (int) $a['bild'], 'sb-wide' ) : '' );
+	if ( is_readable( SB_DIR . '/assets/img/reel-poster.jpg' ) ) {
+		$poster = SB_URI . '/assets/img/reel-poster.jpg?v=' . SB_VERSION;
+	}
 	return sprintf(
 		'<figure class="sb-fig sb-bleed sb-heroimg sb-reel"><div class="sb-pi"><video muted loop playsinline preload="none" poster="%s" data-src="%s" data-src-mobil="%s" aria-label="%s"></video><button class="sb-pp" type="button" hidden aria-label="%s">❚❚</button>%s</div></figure>',
 		esc_url( $poster ), esc_url( $src ), esc_url( $mobil ),

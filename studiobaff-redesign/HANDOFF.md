@@ -466,3 +466,7 @@
 - Handy: Datei/Server geprüft (Range 206, moov vorn, H.264 High 3.1) – in Ordnung. Wahrscheinlich blockiertes Autoplay (iPhone-Stromsparmodus) bzw. „Bewegung reduzieren“:
   bisher blieb dann nur das Standbild ohne Knopf. Jetzt erscheint ▶ (auch bei reduzierter Bewegung/Datensparmodus, Video lädt erst beim Tippen). Live per eingespieltem Skript getestet.
 - Nicht deployt aus der lokalen Sitzung (deploy.sh braucht den Auth-Header der Cloud-Umgebung): `./deploy.sh theme` aus der Cloud oder ZIP über WP hochladen.
+- **Theme 1.3.6** (30.12., gleiche Sitzung): Steht das Video (Autoplay blockiert, reduzierte Bewegung, angehalten), Klasse `sb-still` am Reel: großer runder ▶ in der Mitte,
+  Tipp irgendwo auf die Fläche startet (Anhalten nur über den Knopf). Salient setzte Buttons per !important auf 4 px Radius → überschrieben.
+  Neues Poster `studiobaff-child/assets/img/reel-poster.jpg` (Kran im Abendlicht, Osmo-Zeitraffer 9.10. @89,5 s, 1920×1080, 167 kB); hat Vorrang vor poster="4171".
+  Live per eingespieltem CSS/JS getestet (375 px, blockiertes Autoplay → ▶ → Tipp spielt → Knopf hält an). **Noch nicht deployt.**

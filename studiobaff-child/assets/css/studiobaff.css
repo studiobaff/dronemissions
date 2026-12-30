@@ -42,6 +42,11 @@ html body :is(.sb,.sb-slide,.sb-hero,.sb-pg,.sb-ctpage,.sb-teaser) :is(em,i){fon
 .sb-reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#222}
 .sb-pp{position:absolute;left:clamp(16px,4vw,48px);bottom:14px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font-size:14px;line-height:1;cursor:pointer}
 .sb-pp:hover{background:rgba(0,0,0,.7)}.sb-pp[hidden]{display:none}
+/* Video steht (Autoplay blockiert, reduzierte Bewegung, angehalten): ganze Fläche antippbar, großer Knopf in der Mitte */
+/* Salient setzt Buttons per !important auf 4px Radius und eigenes Padding */
+html body .sb-reel button.sb-pp{border-radius:50%!important;padding:0;display:grid;place-items:center}html body .sb-reel button.sb-pp[hidden]{display:none}
+.sb-reel.sb-still video{cursor:pointer}
+.sb-reel.sb-still .sb-pp{left:50%;top:50%;bottom:auto;transform:translate(-50%,-50%);width:76px;height:76px;padding:0 0 0 5px;font-size:26px;background:rgba(0,0,0,.5);box-shadow:0 0 0 2px rgba(255,255,255,.85)}
 .sb-gal{padding-block:clamp(48px,7vw,96px)}
 .sb-strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .sb-strip::-webkit-scrollbar{display:none}
