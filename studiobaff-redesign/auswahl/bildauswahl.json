@@ -1,0 +1,952 @@
+{
+ "anschlussstelle-stockerau-mitte": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "sXhPM7r",
+   "datei": "Park&Ride_Stockerau_0027_Still_Camera_6_DeMain_0643.jpg",
+   "groesse": "6144x3456",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/PR-Stockeau-/n-mPDkj9/P-R-Stockerau-Still-Frames/i-sXhPM7r"
+  },
+  "galerie": [
+   {
+    "key": "vp96Hkv",
+    "datei": "Park&Ride_Stockerau_0027_Still_Camera_1_DeMain_0311.jpg",
+    "groesse": "6144x3456",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/PR-Stockeau-/n-mPDkj9/P-R-Stockerau-Still-Frames/i-vp96Hkv"
+   },
+   {
+    "key": "kxcQPmM",
+    "datei": "FJF_8150.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/PR-Stockeau-/n-mPDkj9/PR-Stockeau-Mitte/i-kxcQPmM"
+   },
+   {
+    "key": "dKQvzkw",
+    "datei": "FJF_8144.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/PR-Stockeau-/n-mPDkj9/PR-Stockeau-Mitte/i-dKQvzkw"
+   },
+   {
+    "key": "8MW3RgJ",
+    "datei": "FJF_8168.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/PR-Stockeau-/n-mPDkj9/PR-Stockeau-Mitte/i-8MW3RgJ"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "apg-zentralraum-ooe": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "7XFk3ck",
+   "datei": "APG_Oberösterreich-301.JPG",
+   "groesse": "8256x5504",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/APG-Ober%C3%B6sterreich/n-s5WCCb/i-7XFk3ck"
+  },
+  "galerie": [
+   {
+    "key": "NdsmqnR",
+    "datei": "APG_Oberösterreich-080.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/APG-Ober%C3%B6sterreich/n-s5WCCb/i-NdsmqnR"
+   },
+   {
+    "key": "bJpfXPp",
+    "datei": "APG_Oberösterreich-338.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/APG-Ober%C3%B6sterreich/n-s5WCCb/i-bJpfXPp"
+   },
+   {
+    "key": "hRLrDg5",
+    "datei": "APG_Oberösterreich-304.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/APG-Ober%C3%B6sterreich/n-s5WCCb/i-hRLrDg5"
+   },
+   {
+    "key": "9FrqLzg",
+    "datei": "APG_Oberösterreich-072.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/APG-Ober%C3%B6sterreich/n-s5WCCb/i-9FrqLzg"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "asfinag-s1-tunnel-donau-lobau": {
+  "status": "Titelbild bestätigt; Galerie ist Vorschlag von Claude (Standbilder aus dem ASFINAG-Film, lokal)",
+  "titel": {
+   "key": "CNssvng",
+   "datei": "007_TBM_v3_0002_Anim_001_MM_baked_188_188_0188.jpg",
+   "groesse": "6000x3375",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Infrastructure/S1-Tunnel-Donau-Lobau/n-V2Q5jf/i-CNssvng"
+  },
+  "galerie": [
+   {
+    "datei": "Donau-Lobautunnel-S10022.jpg",
+    "groesse": "1920x1080",
+    "typ": "bild",
+    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10022.jpg",
+    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10022.jpg",
+    "inhalt": "Baustelle von oben"
+   },
+   {
+    "datei": "Donau-Lobautunnel-S10034.jpg",
+    "groesse": "1920x1080",
+    "typ": "bild",
+    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10034.jpg",
+    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10034.jpg",
+    "inhalt": "Tunnelröhren mit Tübbingen"
+   },
+   {
+    "datei": "Donau-Lobautunnel-S10046.jpg",
+    "groesse": "1920x1080",
+    "typ": "bild",
+    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10046.jpg",
+    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10046.jpg",
+    "inhalt": "Fahrt im fertigen Tunnel"
+   },
+   {
+    "datei": "Donau-Lobautunnel-S10047.jpg",
+    "groesse": "1920x1080",
+    "typ": "bild",
+    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10047.jpg",
+    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10047.jpg",
+    "inhalt": "Einfahrt Tunnelportal"
+   },
+   {
+    "datei": "Donau-Lobautunnel-S10049.jpg",
+    "groesse": "1920x1080",
+    "typ": "bild",
+    "quelle": "X:/Asfinag/S1 Baukongress/stills/Donau-Lobautunnel-S10049.jpg",
+    "repo": "auswahl/smugmug/s1-stills/Donau-Lobautunnel-S10049.jpg",
+    "inhalt": "Knoten Schwechat"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "asfinag-s10-nord-b": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "c42kLLT",
+   "datei": "S10NB_Asfinag_Baustellenbegehung_S_10_Nord_A-1982.JPG",
+   "groesse": "8256x5504",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Infrastructure/Asfinag/Asfinag-S-10-Nord-B-Baustellenbesichtigung-Nord-A/n-C8c7bg/i-c42kLLT"
+  },
+  "galerie": [
+   {
+    "key": "TwhRg9v",
+    "datei": "S10NB_Asfinag_Baustellenbegehung_S_10_Nord_A-1991.JPG",
+    "groesse": "6796x4531",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/Asfinag/Asfinag-S-10-Nord-B-Baustellenbesichtigung-Nord-A/n-C8c7bg/i-TwhRg9v"
+   },
+   {
+    "key": "ZnCj4Tb",
+    "datei": "S10NB_Asfinag_Baustellenbegehung_S_10_Nord_A-2014.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/Asfinag/Asfinag-S-10-Nord-B-Baustellenbesichtigung-Nord-A/n-C8c7bg/i-ZnCj4Tb"
+   },
+   {
+    "key": "2GSXrnQ",
+    "datei": "FJF_5705.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/Asfinag/S-10-Nord-B-Planausstellung-18112026-Phase-UVP/n-mnR4c2/i-2GSXrnQ"
+   },
+   {
+    "key": "D2k9mcV",
+    "datei": "S10NB_Asfinag_Baustellenbegehung_S_10_Nord_A-1990.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/Asfinag/Asfinag-S-10-Nord-B-Baustellenbesichtigung-Nord-A/n-C8c7bg/i-D2k9mcV"
+   },
+   {
+    "key": "NC8GhhF",
+    "datei": "S10NB_Asfinag_Baustellenbegehung_S_10_Nord_A-2007.JPG",
+    "groesse": "5504x8256",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/Asfinag/Asfinag-S-10-Nord-B-Baustellenbesichtigung-Nord-A/n-C8c7bg/i-NC8GhhF"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "athesia-ic-10-award": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "K26ZG6k",
+   "datei": "Athesia-IC-Team-Digital Hub_02.jpg",
+   "groesse": "7360x4912",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Professional/AthesiaIC-Team-Digital-HUB/n-jMRzzJ/i-K26ZG6k"
+  },
+  "galerie": [
+   {
+    "key": "X7kNXmg",
+    "datei": "Athesia-IC-Team-Digital Hub_03.jpg",
+    "groesse": "4389x2040",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Professional/AthesiaIC-Team-Digital-HUB/n-jMRzzJ/i-X7kNXmg"
+   },
+   {
+    "key": "zPfHSVt",
+    "datei": "Athesia-IC-Team-Digital Hub_05.jpg",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Professional/AthesiaIC-Team-Digital-HUB/n-jMRzzJ/i-zPfHSVt"
+   },
+   {
+    "key": "nS62sxH",
+    "datei": "Athesia-IC-Team-Digital Hub_07.jpg",
+    "groesse": "4912x5513",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Professional/AthesiaIC-Team-Digital-HUB/n-jMRzzJ/i-nS62sxH"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "bahnhof-lienz": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "T4n6W7v",
+   "datei": "BHf_Lienz_VR_rev03_Kamera_Vorschlag__Comp01.jpg",
+   "groesse": "4025x2300",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/BHF-Lienz-Ostirol/n-Xzs8fj/BHF-Lienz-rev1/i-T4n6W7v"
+  },
+  "galerie": [
+   {
+    "key": "dp85VMm",
+    "datei": "BHf_Lienz_VR_rev05_0_Kamera_Vorplatz_5_Vorplatz_Anlieferung0300_comp.jpg",
+    "groesse": "4375x2500",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/BHF-Lienz-Ostirol/n-Xzs8fj/BHf-Lienz-Supermarkt/i-dp85VMm"
+   },
+   {
+    "key": "BLGHFnc",
+    "datei": "BHf_Lienz_VR_rev04_1_Kamera_Unterführung_Unterführung_Comp.jpg",
+    "groesse": "4375x2500",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/BHF-Lienz-Ostirol/n-Xzs8fj/BHF-Lienz-rev2/i-BLGHFnc"
+   },
+   {
+    "key": "wR4VDXc",
+    "datei": "BHf_Lienz_VR_rev04_1_Kamera_Vorplatz_Vorplatz_Comp.jpg",
+    "groesse": "4375x2500",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/BHF-Lienz-Ostirol/n-Xzs8fj/BHF-Lienz-rev2/i-wR4VDXc"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "bahnhof-lustenau": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "rcPn9Pt",
+   "datei": "unbenannte Fotosession-0383.jpg",
+   "groesse": "5272x3948",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lustenau-2023/i-rcPn9Pt"
+  },
+  "galerie": [
+   {
+    "key": "3cnN8RZ",
+    "datei": "Lustenau_rev7_1_Kamera_01_MP.jpg",
+    "groesse": "6500x3250",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHF-Lustenau/i-3cnN8RZ"
+   },
+   {
+    "key": "sd3cXRV",
+    "datei": "unbenannte Fotosession-0387.jpg",
+    "groesse": "5272x3948",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lustenau-2023/i-sd3cXRV"
+   },
+   {
+    "key": "dkqXhSJ",
+    "datei": "BHfLustenau_202303-9230.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lustenau-2023/i-dkqXhSJ"
+   },
+   {
+    "key": "nn8JmL3",
+    "datei": "BHfLustenau_202303-9202.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lustenau-2023/i-nn8JmL3"
+   },
+   {
+    "key": "F5FJGXt",
+    "datei": "BHfLustenau_202303-9186.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lustenau-2023/i-F5FJGXt"
+   },
+   {
+    "key": "Fft6WqR",
+    "datei": "Lustenau_rev7_1_Kamera_04_MP.jpg",
+    "groesse": "6500x3250",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHF-Lustenau/i-Fft6WqR"
+   },
+   {
+    "key": "s78T6N4",
+    "datei": "BHfLustenau_202303-9250.jpg",
+    "groesse": "5504x8256",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lustenau-2023/i-s78T6N4"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "bahnhof-rum": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "b6pFZkK",
+   "datei": "Bhf_Rum_Rev4_1_rev4FMPa_Kamera_8_Rev4_8_.jpg",
+   "groesse": "5511x2795",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Rum/i-b6pFZkK"
+  },
+  "galerie": [
+   {
+    "key": "hM5VDNv",
+    "datei": "Bhf_Rum_Rev4.1_rev4FCMPa_Kamera_3_Rev4_3_.jpg",
+    "groesse": "5511x2795",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Rum/i-hM5VDNv"
+   },
+   {
+    "key": "PZ7rDGz",
+    "datei": "Bhf_Rum_Rev4_rev4FCMPa_Kamera_3_Rev4_3_.jpg",
+    "groesse": "5511x2795",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Rum/i-PZ7rDGz"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "bio-wipptal": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "g4PXSHL",
+   "datei": "BioWipptal_12.jpg",
+   "groesse": "7360x4912",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/S%C3%BCdtirol/BioWipptal/n-gtzFtb/i-g4PXSHL"
+  },
+  "galerie": [
+   {
+    "key": "sTPXVV2",
+    "datei": "SteirerHof-159.jpg",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/S%C3%BCdtirol/Kr%C3%A4uterng%C3%A4rten-Wipptal-Steirer/n-NgFVgG/i-sTPXVV2"
+   },
+   {
+    "key": "jMrhZMw",
+    "datei": "IMG_7403.JPG",
+    "groesse": "3264x2448",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/S%C3%BCdtirol/BioWipptal/n-gtzFtb/i-jMrhZMw"
+   },
+   {
+    "key": "RNqZpzz",
+    "datei": "BioWipptal_41.jpg",
+    "groesse": "4912x7360",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/S%C3%BCdtirol/BioWipptal/n-gtzFtb/i-RNqZpzz"
+   },
+   {
+    "key": "4zDtgRj",
+    "datei": "BioWipptal_75.jpg",
+    "groesse": "4669x6996",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/S%C3%BCdtirol/BioWipptal/n-gtzFtb/i-4zDtgRj"
+   },
+   {
+    "key": "WbThLMz",
+    "datei": "BioWipptal_63.jpg",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/S%C3%BCdtirol/BioWipptal/n-gtzFtb/i-WbThLMz"
+   },
+   {
+    "key": "pqjGKs3",
+    "datei": "BioWipptal_37.jpg",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/S%C3%BCdtirol/BioWipptal/n-gtzFtb/i-pqjGKs3"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "ebenfurth": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "83Tnwst",
+   "datei": "OeBB_Infobox_Ebenfurth_Innen_03.jpg",
+   "groesse": "3840x2160",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/%C3%96BB-Infopoint-Ebenfurth-250902/i-83Tnwst"
+  },
+  "galerie": [
+   {
+    "key": "DL7tZZC",
+    "datei": "PODONOE-EF-20250709-FJF_1314.JPG",
+    "groesse": "7494x4996",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/%C3%96BB-Infopoint-Ebenfurth-250709/i-DL7tZZC"
+   },
+   {
+    "key": "VHPKD5h",
+    "datei": "PODONOE-EF-20250709-FJF_1322.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/%C3%96BB-Infopoint-Ebenfurth-250709/i-VHPKD5h"
+   },
+   {
+    "key": "dcJ3XNT",
+    "datei": "PODONOE-EF-20250709-FJF_1301.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/%C3%96BB-Infopoint-Ebenfurth-250709/i-dcJ3XNT"
+   },
+   {
+    "key": "cB92QxL",
+    "datei": "OeBB_Infobox_Ebenfurth_Innen_06.jpg",
+    "groesse": "2534x1433",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/%C3%96BB-Infopoint-Ebenfurth-250902/i-cB92QxL"
+   },
+   {
+    "key": "PbpjDWp",
+    "datei": "OeBB_Infobox_Ebenfurth_Innen_02.jpg",
+    "groesse": "3840x2160",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/%C3%96BB-Infopoint-Ebenfurth-250902/i-PbpjDWp"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "haltestelle-lauterach-luft": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "c7qD5BP",
+   "datei": "unbenannte Fotosession-0389.jpg",
+   "groesse": "5272x3948",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lauterach-2023/i-c7qD5BP"
+  },
+  "galerie": [
+   {
+    "key": "hVWgmDM",
+    "datei": "unbenannte Fotosession-0391.jpg",
+    "groesse": "5272x3948",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lauterach-2023/i-hVWgmDM"
+   },
+   {
+    "key": "HKkxBVH",
+    "datei": "BHfLauterach_202303-9310.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lauterach-2023/i-HKkxBVH"
+   },
+   {
+    "key": "Hb3LCsP",
+    "datei": "BHfLauterach_202303-9319.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lauterach-2023/i-Hb3LCsP"
+   },
+   {
+    "key": "Cgw8ShG",
+    "datei": "BHfLauterach_202303-9331.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lauterach-2023/i-Cgw8ShG"
+   },
+   {
+    "key": "554KrGF",
+    "datei": "BHfLauterach_202303-9323.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lauterach-2023/i-554KrGF"
+   },
+   {
+    "key": "WhTqfDM",
+    "datei": "BHfLauterach_202303-9321.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/LUSTENAUHARDLAUTERACH/n-SfFQ3R/BHf-Lauterach-2023/i-WhTqfDM"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "haltestelle-lauterach": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "8Hq989h",
+   "datei": "Bahnhof Lauterach rev6_2014_C_MP0003.jpg",
+   "groesse": "5061x2366",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach-2014/i-8Hq989h"
+  },
+  "galerie": [
+   {
+    "key": "pgzCSPq",
+    "datei": "Bahnhof Lauterach rev5_MPC_1_0000.jpg",
+    "groesse": "5061x2366",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-pgzCSPq"
+   },
+   {
+    "key": "RddJkBK",
+    "datei": "Bahnhof Lauterach rev5_MPC_1_0001.jpg",
+    "groesse": "5061x2366",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-RddJkBK"
+   },
+   {
+    "key": "JkWjNXL",
+    "datei": "Bahnhof Lauterach rev5_MCP_1_0002.jpg",
+    "groesse": "5061x2366",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-JkWjNXL"
+   },
+   {
+    "key": "ZgJQBZt",
+    "datei": "Vorplatz Ost01.jpg",
+    "groesse": "1131x527",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-ZgJQBZt"
+   },
+   {
+    "key": "F6V6vrW",
+    "datei": "Lauterach_Bahnhof_Rev1_0000.jpg",
+    "groesse": "1214x567",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-F6V6vrW"
+   },
+   {
+    "key": "Mxm25Zz",
+    "datei": "Lauterach 01.mp4",
+    "groesse": "640x360",
+    "typ": "video",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-Mxm25Zz"
+   },
+   {
+    "key": "zkfXNRr",
+    "datei": "LauterachClips.mp4",
+    "groesse": "1920x1080",
+    "typ": "video",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-zkfXNRr"
+   }
+  ],
+  "making_of": [
+   {
+    "key": "ZdgNqxC",
+    "datei": "Lauterach_Bahnhof_Rev1_0003.jpg",
+    "groesse": "1214x567",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-ZdgNqxC"
+   },
+   {
+    "key": "g5nPN8Q",
+    "datei": "Vorplatz Ost03.jpg",
+    "groesse": "1268x588",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-g5nPN8Q"
+   }
+  ],
+  "schieber": [
+   {
+    "vorher": {
+     "key": "g5nPN8Q",
+     "datei": "Vorplatz Ost03.jpg",
+     "groesse": "1268x588",
+     "typ": "bild",
+     "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-g5nPN8Q"
+    },
+    "nachher": {
+     "key": "pgzCSPq",
+     "datei": "Bahnhof Lauterach rev5_MPC_1_0000.jpg",
+     "groesse": "5061x2366",
+     "typ": "bild",
+     "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bahnhof-Lauterach/i-pgzCSPq"
+    }
+   }
+  ]
+ },
+ "kapfenberg": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "mT2CKJc",
+   "datei": "Bahnhof_Kapfenberg_Main_VIS_rev6_3_2018_10_08__comp_I_Scene4.jpg",
+   "groesse": "5334x3000",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/Kapfenberg/BHF-Kapfenberg-OKT2018/n-fgMsh6/i-mT2CKJc"
+  },
+  "galerie": [
+   {
+    "key": "vPrSnVV",
+    "datei": "Bahnhof_Kapfenberg_Main_VIS_rev6_3_2018_10_08__comp_IV_Scene2.jpg",
+    "groesse": "5334x3000",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/Kapfenberg/BHF-Kapfenberg-OKT2018/n-fgMsh6/i-vPrSnVV"
+   },
+   {
+    "key": "vSMjBrW",
+    "datei": "Bahnhof_Kapfenberg_Main_VIS_rev6_3_2018_10_08__comp_II_Scene3.jpg",
+    "groesse": "5334x3000",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/Kapfenberg/BHF-Kapfenberg-OKT2018/n-fgMsh6/i-vSMjBrW"
+   },
+   {
+    "key": "88Bdj2S",
+    "datei": "VR Planning Kapfenberg_020.JPG",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/VR-Planning-Kapfenberg/n-Fxvfbv/i-88Bdj2S"
+   },
+   {
+    "key": "9Bkqh2V",
+    "datei": "VR Planning Kapfenberg_031.JPG",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/VR-Planning-Kapfenberg/n-Fxvfbv/i-9Bkqh2V"
+   },
+   {
+    "key": "df49m56",
+    "datei": "Bahnhof_Kapfenberg_Main_VIS_rev6_3_2018_10_08__comp_VII_Scene2.jpg",
+    "groesse": "5334x3000",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/Kapfenberg/BHF-Kapfenberg-OKT2018/n-fgMsh6/i-df49m56"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "liezen": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "H8dn3Td",
+   "datei": "Liezen2015_rev3_CMP_Cam010.jpg",
+   "groesse": "5000x2272",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Liezen/i-H8dn3Td"
+  },
+  "galerie": [
+   {
+    "key": "Drzx5Zs",
+    "datei": "Liezen2015_rev4b_Cam0_0009_Comp_oTXT.jpg",
+    "groesse": "5000x2272",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Liezen-v4/i-Drzx5Zs"
+   },
+   {
+    "key": "9dHKLJJ",
+    "datei": "Liezen2015_rev4b_Cam0_0012_Comp_oTXT.jpg",
+    "groesse": "5000x2272",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Liezen-v4/i-9dHKLJJ"
+   },
+   {
+    "key": "dJXr2P8",
+    "datei": "Liezen2015_rev4b_Cam0_0013_Comp.jpg",
+    "groesse": "5000x2272",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Liezen-v4/i-dJXr2P8"
+   }
+  ],
+  "making_of": [
+   {
+    "key": "3m9SPf3",
+    "datei": "Liezen03.jpg",
+    "groesse": "1475x979",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Liezen/i-3m9SPf3"
+   },
+   {
+    "key": "Cg56D5D",
+    "datei": "Liezen2015_rev3b_CMPCam009.jpg",
+    "groesse": "5000x2272",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Liezen/i-Cg56D5D"
+   },
+   {
+    "key": "fVmS2Zq",
+    "datei": "Liezen2015_rev3b_CMP_Cam0010.jpg",
+    "groesse": "5000x2272",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/Bhf-Liezen/i-fVmS2Zq"
+   }
+  ],
+  "schieber": []
+ },
+ "netz-noe-fotomontagen": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "cLHv2Vr",
+   "datei": "EVN_110kv_MIS-EBN_1963_Feldweg1_Sued_Montage.jpg",
+   "groesse": "8256x5504",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Infrastructure/Netz-Nieder%C3%B6sterreich/EVN-110Kv-Ltg-Mistelbach-Ernstbrunn/n-WDfBR9/i-cLHv2Vr"
+  },
+  "galerie": [
+   {
+    "key": "vWjVLLS",
+    "datei": "EVN_110kvLtg._Mistelbach-Ernstbrunn-1963.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/Netz-Nieder%C3%B6sterreich/EVN-110Kv-Ltg-Mistelbach-Ernstbrunn/n-WDfBR9/i-vWjVLLS"
+   },
+   {
+    "key": "d6kg4Ck",
+    "datei": "EVN_110kv_MIS-EBN_1971_Feldweg3_West_Montage.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/Netz-Nieder%C3%B6sterreich/EVN-110Kv-Ltg-Mistelbach-Ernstbrunn/n-WDfBR9/i-d6kg4Ck"
+   },
+   {
+    "key": "ZCW2672",
+    "datei": "EVN_110kvLtg._Mistelbach-Ernstbrunn-1971.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Infrastructure/Netz-Nieder%C3%B6sterreich/EVN-110Kv-Ltg-Mistelbach-Ernstbrunn/n-WDfBR9/i-ZCW2672"
+   }
+  ],
+  "making_of": [],
+  "schieber": [
+   {
+    "vorher": {
+     "key": "vWjVLLS",
+     "datei": "EVN_110kvLtg._Mistelbach-Ernstbrunn-1963.jpg",
+     "groesse": "8256x5504",
+     "typ": "bild",
+     "link": "https://photoservice.studiobaff.com/Infrastructure/Netz-Nieder%C3%B6sterreich/EVN-110Kv-Ltg-Mistelbach-Ernstbrunn/n-WDfBR9/i-vWjVLLS"
+    },
+    "nachher": {
+     "key": "cLHv2Vr",
+     "datei": "EVN_110kv_MIS-EBN_1963_Feldweg1_Sued_Montage.jpg",
+     "groesse": "8256x5504",
+     "typ": "bild",
+     "link": "https://photoservice.studiobaff.com/Infrastructure/Netz-Nieder%C3%B6sterreich/EVN-110Kv-Ltg-Mistelbach-Ernstbrunn/n-WDfBR9/i-cLHv2Vr"
+    }
+   }
+  ]
+ },
+ "oebb-bahnhof-hall": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "xmccD2n",
+   "datei": "Bahnhof_Hall_rev3__pre_Camera_3_Take_03_1_CMP.jpg",
+   "groesse": "4000x2250",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/BHf-Hall-in-Tirol/i-xmccD2n"
+  },
+  "galerie": [
+   {
+    "key": "cfcnqNG",
+    "datei": "Bahnhof_Hall_rev3__pre_Camera_1_Take_01_1_CMP.jpg",
+    "groesse": "4000x2250",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/BHf-Hall-in-Tirol/i-cfcnqNG"
+   },
+   {
+    "key": "5tBQTXL",
+    "datei": "Bahnhof_Hall_rev3__pre_Camera_4_Take_04_1_CMPb.jpg",
+    "groesse": "4000x2250",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Trainstations/BHf-Hall-in-Tirol/i-5tBQTXL"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "pottendorfer-linie": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "DcKJKF8",
+   "datei": "06_BHF_Ebreichsdorf_202309_0856-Bearbeitet_f1x.jpg",
+   "groesse": "5272x3948",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/Terrestrisch/06-BHf-Ebreichsdorf/06-BHF-Ebreichsdorf-2023-09-Selektion/i-DcKJKF8"
+  },
+  "galerie": [
+   {
+    "key": "Pr6Vbch",
+    "datei": "OeBB_Ebenfurth_2026.11_-56.JPG",
+    "groesse": "6144x4096",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/OeBB-Pottendorf-Ebenfurth-2026-11/i-Pr6Vbch"
+   },
+   {
+    "key": "6QpCFwt",
+    "datei": "OeBB_Ebenfurth_2026.11_5764.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/OeBB-Pottendorf-Ebenfurth-2026-11/i-6QpCFwt"
+   },
+   {
+    "key": "n6fFNxQ",
+    "datei": "OeBB_Ebenfurth_2026.11_5782.JPG",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/OeBB-Pottendorf-Ebenfurth-2026-11/i-n6fFNxQ"
+   },
+   {
+    "key": "BzVQTDG",
+    "datei": "Bhf_Wampersdorf_2024-07-0429.jpg",
+    "groesse": "5272x3948",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/Terrestrisch/11-BHf-Wampersdorf/11-BHF-Wampersdorf-2024-07-Auswahl/i-BzVQTDG"
+   },
+   {
+    "key": "NWNtj4r",
+    "datei": "Bhf_Wampersdorf_2024-07-2855.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/Terrestrisch/11-BHf-Wampersdorf/11-BHF-Wampersdorf-2024-07-Auswahl/i-NWNtj4r"
+   },
+   {
+    "key": "r9gRgBd",
+    "datei": "Bhf_Wampersdorf_2024-07-2843.jpg",
+    "groesse": "8256x5504",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/Terrestrisch/11-BHf-Wampersdorf/11-BHF-Wampersdorf-2024-07-Auswahl/i-r9gRgBd"
+   },
+   {
+    "key": "D42tPqQ",
+    "datei": "OeBB_Ebenfurth_2026.11_-90.JPG",
+    "groesse": "6144x4096",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/OeBB-Pottendorf-Ebenfurth-2026-11/i-D42tPqQ"
+   },
+   {
+    "key": "xxLqVFd",
+    "datei": "OeBB_Ebenfurth_2026.11_-71.JPG",
+    "groesse": "6144x4096",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Pottendorferlinie-Baudokumentation/OeBB-Pottendorf-Ebenfurth/OeBB-Pottendorf-Ebenfurth-2026-11/i-xxLqVFd"
+   }
+  ],
+  "making_of": [],
+  "schieber": []
+ },
+ "wientalquerung": {
+  "status": "von Florian bestätigt 30.12.2026",
+  "titel": {
+   "key": "Gx46dtz",
+   "datei": "VVB_Wientalquerung_2020_v8_1_OeBB_Verbindungsbahn-Brücke-013c_CMP.jpg",
+   "groesse": "7360x4912",
+   "typ": "bild",
+   "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-Gx46dtz"
+  },
+  "galerie": [
+   {
+    "key": "5ZHqGWz",
+    "datei": "OeBB_Verbindungsbahn-Brücke-013.JPG",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-5ZHqGWz"
+   },
+   {
+    "key": "tx4jK3V",
+    "datei": "VBB_corona_OeBB_Verbindungsbahn-Brücke-038_CMP.jpg",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-tx4jK3V"
+   },
+   {
+    "key": "7RC6QL5",
+    "datei": "OeBB_Verbindungsbahn-Brücke-038.JPG",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-7RC6QL5"
+   },
+   {
+    "key": "PztXbgw",
+    "datei": "OeBB_Verbindungsbahn-Brücke-087.JPG",
+    "groesse": "4912x7360",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-Bestand/n-XsNwCQ/i-PztXbgw"
+   }
+  ],
+  "making_of": [
+   {
+    "key": "cL3hTSz",
+    "datei": "VVB_Wientalquerung_2020_v8_1_OeBB_Verbindungsbahn-Brücke-013c2_CMP.jpg",
+    "groesse": "7360x4912",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-cL3hTSz"
+   },
+   {
+    "key": "qFRwGTs",
+    "datei": "VVB_Wientalquerung_2020_v8_1_OeBB_Verbindungsbahn-Brücke-038_2Crop_CMP.jpg",
+    "groesse": "7360x4171",
+    "typ": "bild",
+    "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-qFRwGTs"
+   }
+  ],
+  "schieber": [
+   {
+    "vorher": {
+     "key": "5ZHqGWz",
+     "datei": "OeBB_Verbindungsbahn-Brücke-013.JPG",
+     "groesse": "7360x4912",
+     "typ": "bild",
+     "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-5ZHqGWz"
+    },
+    "nachher": {
+     "key": "Gx46dtz",
+     "datei": "VVB_Wientalquerung_2020_v8_1_OeBB_Verbindungsbahn-Brücke-013c_CMP.jpg",
+     "groesse": "7360x4912",
+     "typ": "bild",
+     "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-Gx46dtz"
+    }
+   },
+   {
+    "vorher": {
+     "key": "7RC6QL5",
+     "datei": "OeBB_Verbindungsbahn-Brücke-038.JPG",
+     "groesse": "7360x4912",
+     "typ": "bild",
+     "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-7RC6QL5"
+    },
+    "nachher": {
+     "key": "tx4jK3V",
+     "datei": "VBB_corona_OeBB_Verbindungsbahn-Brücke-038_CMP.jpg",
+     "groesse": "7360x4912",
+     "typ": "bild",
+     "link": "https://photoservice.studiobaff.com/Architecture/Infrastructure/OeBB-Wientalquerung-WB/n-JhKHqq/i-tx4jK3V"
+    }
+   }
+  ]
+ }
+}

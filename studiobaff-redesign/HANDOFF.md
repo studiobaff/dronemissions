@@ -148,3 +148,6 @@
 - Bildauswahl aus SmugMug vorgeschlagen (Abschnitt 2 in `smugmug-bestand.md`): 19 Projekte, je Titelbild + bis 5 weitere, mit Bild-Key und Galeriepfad. Noch von Florian zu bestätigen; danach Bilder in passender Größe für Prototyp/WordPress laden.
 - Kontaktbögen der SmugMug-Auswahl: `auswahl/smugmug/<slug>.jpg` (18 Projekte, 400-px-Vorschauen; For Forest fehlt, Galerie gesperrt). Größere Bildgrößen gibt SmugMug nur angemeldet heraus.
 - 30.12.2026: SmugMug-Auswahl überarbeitet. Netz NÖ jetzt mit EVN-Fotopaaren statt Google-Earth-Bildern; Wientalquerung mit Vorher/Nachher-Paaren; „Bhf Rum“ gehört zu ostertag ARCHITECTS, nicht zur IVB-Tour. Bestätigung durch Florian steht aus.
+- 30.12.2026: **Florian hat die Bilder ausgewählt** (18 Projekte). Maßgeblich ist `auswahl/bildauswahl.json`: Titelbild, Galerie, Making-of, Schieber (Vorher/Nachher-Paare), je mit SmugMug-Link, Dateiname und Größe. Bögen in `auswahl/smugmug/` neu erzeugt.
+- S1 Tunnel: SmugMug hat nur 1 Bild. 5 Standbilder aus dem Film (1920×1080, mit ASFINAG-Logo) liegen in `auswahl/smugmug/s1-stills/`, Vorschlag, Florian bestätigt noch.
+- Fürs Theme offen: Galerie, Making-of und Vorher-Nachher-Schieber auf der Projektseite einbauen; Originale lädt nur ein angemeldeter Browser. Einige Projekte haben mehr als 6 Bilder, von Florian so gewählt.
