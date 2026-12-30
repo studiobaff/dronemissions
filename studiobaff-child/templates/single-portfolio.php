@@ -58,11 +58,11 @@ while ( have_posts() ) :
 		</div>
 
 		<?php if ( $p['video'] ) : ?>
-			<div class="sb-video sb-bleed"><iframe src="<?php echo esc_url( $p['video'] ); ?>" title="<?php echo esc_attr( 'Film: ' . $p['titel'] ); ?>" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+			<div class="sb-video sb-bleed"><?php echo sb_consent_embed( $p['video'], 'Film: ' . $p['titel'] ); // Klick lädt den Anbieter ?></div>
 		<?php endif; ?>
 
 		<?php if ( $p['embed'] ) : ?>
-			<div class="sb-embed sb-bleed"><iframe src="<?php echo esc_url( $p['embed'] ); ?>" title="<?php echo esc_attr( sb_t( 'Interaktiv ansehen' ) . ': ' . $p['titel'] ); ?>" loading="lazy" allow="fullscreen; xr-spatial-tracking" allowfullscreen></iframe></div>
+			<div class="sb-embed sb-bleed"><?php echo sb_consent_embed( $p['embed'], sb_t( 'Interaktiv ansehen' ) . ': ' . $p['titel'] ); // Klick lädt den Anbieter ?></div>
 		<?php endif; ?>
 
 		<?php if ( $has_fields ) : ?>
