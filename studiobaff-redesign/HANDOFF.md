@@ -470,3 +470,7 @@
   Tipp irgendwo auf die Fläche startet (Anhalten nur über den Knopf). Salient setzte Buttons per !important auf 4 px Radius → überschrieben.
   Neues Poster `studiobaff-child/assets/img/reel-poster.jpg` (Kran im Abendlicht, Osmo-Zeitraffer 9.10. @89,5 s, 1920×1080, 167 kB); hat Vorrang vor poster="4171".
   Live per eingespieltem CSS/JS getestet (375 px, blockiertes Autoplay → ▶ → Tipp spielt → Knopf hält an). **Noch nicht deployt.**
+- **Theme 1.3.7** (30.12.): Kapitel rasten wieder ein. Ursache: Salient setzt `body` und `#ajax-content-wrap` auf `overflow:hidden` → beide werden Scroll-Container,
+  die Kapitel gehören nicht mehr zum Fenster, `html{scroll-snap-type}` griff nie (auch nicht mit mandatory). Fix: auf Seiten mit Kapiteln (`html.sb-snap`) beide `overflow:clip`.
+  Desktop ab 901 px jetzt `mandatory` (vorher proximity), Handy `proximity` (vorher gar nicht). Live per eingespieltem CSS getestet: Desktop springt kapitelweise,
+  Kapitelpunkte und fester Header ok, kein waagrechtes Scrollen; 375 px rastet nahe Kapitelanfängen ein. Safari nicht getestet. **Noch nicht deployt** (1.3.5–1.3.7 offen).

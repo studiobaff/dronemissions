@@ -175,7 +175,11 @@ html body .sb-reel button.sb-pp{border-radius:50%!important;padding:0;display:gr
 .sb-dots a:hover span,.sb-dots a:focus-visible span{opacity:1}
 .sb-dots i{width:9px;height:9px;border-radius:50%;border:1.5px solid #8a8a8a;display:block;background:rgba(255,255,255,.6)}
 .sb-dots a[aria-current=true] i{background:var(--sb-acc);border-color:var(--sb-acc);box-shadow:0 0 0 2px #fff}
-@media(min-width:901px) and (prefers-reduced-motion:no-preference){html.sb-snap{scroll-snap-type:y proximity;scroll-padding-top:var(--sb-header,0px)}}
+/* Kapitel einrasten. Salient setzt body und #ajax-content-wrap auf overflow:hidden – das macht sie zu Scroll-Containern, die Kapitel gehören dann nicht
+   zum Fenster und html{scroll-snap-type} greift nie. clip schneidet genauso ab, ohne Scroll-Container (visible = Rückfall für alte Browser). */
+html.sb-snap body,html.sb-snap #ajax-content-wrap{overflow:visible!important;overflow:clip!important}
+@media(min-width:901px) and (prefers-reduced-motion:no-preference){html.sb-snap{scroll-snap-type:y mandatory;scroll-padding-top:var(--sb-header,0px)}}
+@media(max-width:900px) and (prefers-reduced-motion:no-preference){html.sb-snap{scroll-snap-type:y proximity;scroll-padding-top:var(--sb-header,0px)}}
 
 /* Unterseiten */
 .sb-pg h1{font-size:clamp(64px,12vw,200px);padding:clamp(40px,8vw,112px) 0 clamp(24px,4vw,56px)}
