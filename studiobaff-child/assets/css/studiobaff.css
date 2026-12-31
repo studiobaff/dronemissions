@@ -187,7 +187,7 @@ html body .sb-reel button.sb-pp{border-radius:50%!important;padding:0;display:gr
    zum Fenster und html{scroll-snap-type} greift nie. clip schneidet genauso ab, ohne Scroll-Container (visible = Rückfall für alte Browser). */
 html.sb-snap body,html.sb-snap #ajax-content-wrap{overflow:visible!important;overflow:clip!important}
 @media(min-width:901px) and (prefers-reduced-motion:no-preference){html.sb-snap{scroll-snap-type:y mandatory;scroll-padding-top:var(--sb-header,0px)}}
-@media(max-width:900px) and (prefers-reduced-motion:no-preference){html.sb-snap{scroll-snap-type:y proximity;scroll-padding-top:var(--sb-header,0px)}}
+@media(max-width:900px){html.sb-snap{scroll-padding-top:var(--sb-header,0px)}} /* Handy: Kapitel rasten nicht ein (Wunsch Florian 31.12.2026) */
 
 /* Unterseiten */
 .sb-pg h1{font-size:clamp(64px,12vw,200px);padding:clamp(40px,8vw,112px) 0 clamp(24px,4vw,56px)}
