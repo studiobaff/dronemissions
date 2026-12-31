@@ -145,6 +145,11 @@ html body .sb-reel button.sb-pp{border-radius:50%!important;padding:0;display:gr
 .sb-phero .sb-load,.sb-phero iframe,.sb-phero .sb-pi img{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:68vh;max-height:68svh}
 .sb-phero .sb-load{display:flex}
 .sb-phero .sb-pi img{object-fit:cover}
+.sb-phero.sb-reel .sb-pi{position:relative;overflow:hidden;width:100%;aspect-ratio:16/9;max-height:68vh;max-height:68svh}
+.sb-gallery .sb-reel .sb-pi{position:relative;overflow:hidden;width:100%;aspect-ratio:16/9;max-height:92vh;max-height:92svh}
+/* Kurzfilm über dem Titelbild, dahinter der ganze Film: Pause klein links unten, großer Knopf gehört dem Film */
+.sb-load.sb-reel video{background:none}
+html body .sb-load.sb-reel button.sb-pp{position:absolute;z-index:2;left:clamp(16px,4vw,48px);top:auto;bottom:14px;transform:none;width:44px;height:44px;min-height:44px;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:14px;line-height:1;box-shadow:none}
 .sb-phero iframe{max-height:86vh;max-height:86svh;border:0}
 .sb-embed{margin-bottom:clamp(28px,4vw,56px)}
 .sb-embed iframe{display:block;width:100%;height:min(80vh,820px);border:0;background:#111}

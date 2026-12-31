@@ -86,6 +86,11 @@ function sb_project( int $id ): array {
 		'link'     => $m( '_sb_link' ),
 		'embed'    => $m( '_sb_embed' ),
 		'video'    => sb_video_src( $m( '_sb_video' ) ),
+		'reel'     => $m( '_sb_reel' ),
+		'reel_mob' => $m( '_sb_reel_mobil' ),
+		'reel2'    => $m( '_sb_reel2' ),
+		'reel2_m'  => $m( '_sb_reel2_mobil' ),
+		'reel2_t'  => $m( '_sb_reel2_text' ),
 		'featured' => (bool) $m( '_sb_featured' ),
 		'terms'    => is_array( $terms ) ? $terms : [],
 		'thumb'    => $thumb ?: ( $gal[0] ?? 0 ),
@@ -149,4 +154,18 @@ function sb_figure( int $att, string $class = 'sb-fig sb-bleed', string $size = 
 /** Bereiche (Salient „Project Categories“) eines Projekts als Text. */
 function sb_terms_text( array $terms ): string {
 	return implode( ', ', wp_list_pluck( $terms, 'name' ) );
+}
+
+/** Kurzfilm oben in der Projektansicht: stumm, Schleife. Start, Pause, Datensparmodus: studiobaff.js (.sb-reel). */
+function sb_reel_video( array $p, string $poster = '', string $key = 'reel' ): string {
+	$src   = $p[ $key ];
+	$mobil = $p[ $key === 'reel' ? 'reel_mob' : 'reel2_m' ];
+	if ( $src === '' ) {
+		return '';
+	}
+	return sprintf(
+		'<video muted loop playsinline preload="none"%s data-src="%s" data-src-mobil="%s" aria-label="%s"></video><button class="sb-pp" type="button" hidden aria-label="%s">❚❚</button>',
+		$poster !== '' ? ' poster="' . esc_url( $poster ) . '"' : '',
+		esc_url( $src ), esc_url( $mobil ?: $src ), esc_attr( $key === 'reel' || $p['reel2_t'] === '' ? $p['titel'] : $p['reel2_t'] ), esc_attr( sb_t( 'Video anhalten' ) )
+	);
 }

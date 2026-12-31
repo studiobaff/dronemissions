@@ -46,18 +46,19 @@ add_action( 'wp_enqueue_scripts', function () {
 
 /* Platzhalter statt iframe. Erst der Klick lädt den Anbieter.
    $poster = Bild aus der eigenen Mediathek: sofort sichtbar, ohne Verbindung zum Anbieter. */
-function sb_consent_embed( $src, $title, $poster = 0 ) {
+function sb_consent_embed( $src, $title, $poster = 0, $reel = '' ) {
 	$t     = sb_consent_texts();
 	$host  = (string) wp_parse_url( $src, PHP_URL_HOST );
 	$name  = strpos( $host, 'vimeo' ) !== false ? 'Vimeo' : ( strpos( $host, 'youtube' ) !== false ? 'YouTube' : $host );
 	$film  = in_array( $name, [ 'Vimeo', 'YouTube' ], true );
 	$img   = $poster ? wp_get_attachment_image( $poster, 'sb-wide', false, [ 'class' => 'sb-poster skip-lazy', 'loading' => 'eager', 'fetchpriority' => 'high', 'data-no-lazy' => '1', 'sizes' => '100vw', 'alt' => '' ] ) : '';
-	$class = 'sb-load' . ( $img !== '' ? ' sb-has-poster' : '' );
+	$reel  = $img !== '' ? $reel : ''; // stummer Kurzfilm über dem Titelbild, von sb_reel_video()
+	$class = 'sb-load' . ( $img !== '' ? ' sb-has-poster' : '' ) . ( $reel !== '' ? ' sb-reel' : '' );
 	$btn   = $film && $img !== ''
 		? sprintf( '<button type="button" class="sb-play" aria-label="%s"><span aria-hidden="true">▶</span></button>', esc_attr( $title ) )
 		: sprintf( '<button type="button">%s</button>', esc_html( $t['load'] ) );
 	return sprintf(
 		'<div class="%s" data-src="%s" data-title="%s">%s%s<p>%s</p><noscript><a href="%s">%s</a></noscript></div>',
-		esc_attr( $class ), esc_url( $src ), esc_attr( $title ), $img, $btn, esc_html( sprintf( $t['note'], $name ) ), esc_url( $src ), esc_html( $title )
+		esc_attr( $class ), esc_url( $src ), esc_attr( $title ), $img . $reel, $btn, esc_html( sprintf( $t['note'], $name ) ), esc_url( $src ), esc_html( $title )
 	);
 }

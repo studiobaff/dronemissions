@@ -78,7 +78,7 @@
   document.addEventListener('click', function (e) {
     // Mit Titelbild startet ein Klick irgendwo auf das Bild, sonst nur der Knopf.
     var b = e.target.closest('.sb-load button, .sb-load.sb-has-poster');
-    if (!b || e.target.closest('a')) return;
+    if (!b || e.target.closest('a, .sb-pp')) return; // .sb-pp hält nur den stummen Kurzfilm an
     var w = b.closest('.sb-load'), f = document.createElement('iframe'), src = w.dataset.src;
     // Der Klick gilt gleich als Start, sonst müsste man im Player noch einmal drücken.
     if (/^https:\/\/(player\.vimeo\.com|www\.youtube-nocookie\.com)\//.test(src)) src += (src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1';

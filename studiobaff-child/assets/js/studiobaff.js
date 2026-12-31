@@ -108,17 +108,26 @@
 			b.ariaLabel = playing ? (en ? 'Pause video' : 'Video anhalten') : (en ? 'Play video' : 'Video abspielen');
 		};
 		const start = () => {
-			if (!v.getAttribute('src')) v.src = matchMedia('(max-width: 900px)').matches ? v.dataset.srcMobil : v.dataset.src;
+			if (!v.getAttribute('src')) v.src = matchMedia('(max-width: 900px)').matches ? (v.dataset.srcMobil || v.dataset.src) : v.dataset.src;
 			return v.play();
 		};
 		v.addEventListener('play', () => show(true));
 		v.addEventListener('pause', () => show(false));
-		b.addEventListener('click', () => { v.paused ? start().catch(() => {}) : v.pause(); });
+		let halt = false; // vom Besucher angehalten
+		b.addEventListener('click', () => { halt = !v.paused; halt ? v.pause() : start().catch(() => {}); });
 		// Steht das Video, startet ein Tipp irgendwo auf die Fläche (Anhalten nur über den Knopf, damit Tippen beim Scrollen nicht stoppt).
-		v.addEventListener('click', () => { if (v.paused) start().catch(() => {}); });
+		// Liegt ein ganzer Film dahinter (.sb-load), startet ein Tipp auf die Fläche diesen Film (consent.js).
+		if (!f.classList.contains('sb-load')) v.addEventListener('click', () => { if (v.paused) start().catch(() => {}); });
 		// Reduzierte Bewegung/Datensparmodus: Standbild mit Startknopf. Sonst Autoplay; ist es blockiert
 		// (iPhone-Stromsparmodus, Browser-Einstellung), bleibt der Startknopf statt einer stummen Fläche.
+		// Weiter unten auf der Seite (data-spaet): erst laden, wenn das Video ins Bild kommt, außerhalb anhalten.
 		if (still) show(false);
+		else if (f.hasAttribute('data-spaet') && 'IntersectionObserver' in window) {
+			new IntersectionObserver(es => {
+				if (!es[es.length - 1].isIntersecting) v.pause();
+				else if (!halt) start().catch(() => show(false));
+			}, { threshold: .15 }).observe(f);
+		}
 		else start().then(() => show(true)).catch(() => show(false));
 	});
 

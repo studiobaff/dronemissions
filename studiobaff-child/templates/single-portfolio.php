@@ -23,7 +23,7 @@ while ( have_posts() ) :
 		$index = get_permalink( $pid ) . '#verzeichnis';
 	}
 
-	$has_fields = $p['kunde'] !== '' || $p['text'] !== '' || get_post_meta( $p['id'], '_sb_galerie', true ) !== '';
+	$has_fields = $p['kunde'] !== '' || $p['text'] !== '' || get_post_meta( $p['id'], '_sb_galerie', true ) !== '' || $p['reel'] !== '';
 	$stats      = [
 		'Jahr'     => $p['jahr'],
 		'Kunde'    => $p['kunde'],
@@ -46,9 +46,11 @@ while ( have_posts() ) :
 		</div></nav>
 
 		<?php if ( $p['video'] ) : ?>
-			<div class="sb-video sb-phero sb-bleed"><?php echo sb_consent_embed( $p['video'], 'Film: ' . $p['titel'], $hero ); // Klick lädt den Anbieter ?></div>
+			<div class="sb-video sb-phero sb-bleed"><?php echo sb_consent_embed( $p['video'], 'Film: ' . $p['titel'], $hero, sb_reel_video( $p ) ); // Klick lädt den Anbieter ?></div>
 		<?php elseif ( $p['embed'] ) : ?>
 			<div class="sb-embed sb-phero sb-bleed"><?php echo sb_consent_embed( $p['embed'], sb_t( 'Interaktiv ansehen' ) . ': ' . $p['titel'], $hero ); // Klick lädt den Anbieter ?></div>
+		<?php elseif ( $p['reel'] !== '' ) : ?>
+			<figure class="sb-fig sb-phero sb-bleed sb-reel"><div class="sb-pi"><?php echo sb_reel_video( $p, $hero ? (string) wp_get_attachment_image_url( $hero, 'sb-wide' ) : '' ); // phpcs:ignore WordPress.Security.EscapeOutput ?></div></figure>
 		<?php elseif ( $hero ) : ?>
 			<?php echo sb_figure( $hero, 'sb-fig sb-phero sb-bleed', 'sb-wide', false ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		<?php endif; ?>
@@ -77,10 +79,17 @@ while ( have_posts() ) :
 		<?php if ( $has_fields ) : ?>
 			<div class="sb-gallery">
 				<?php
+				if ( $p['reel2'] !== '' ) {
+					printf(
+						'<figure class="sb-fig sb-bleed sb-reel" data-spaet><div class="sb-pi">%s</div>%s</figure>',
+						sb_reel_video( $p, '', 'reel2' ), // phpcs:ignore WordPress.Security.EscapeOutput
+						$p['reel2_t'] !== '' ? '<figcaption class="sb-cap">' . esc_html( $p['reel2_t'] ) . '</figcaption>' : ''
+					);
+				}
 				foreach ( $galerie as $att ) {
 					echo sb_figure( $att, 'sb-fig sb-bleed', 'sb-wide' ); // phpcs:ignore WordPress.Security.EscapeOutput
 				}
-				if ( ! $hero && ! $galerie && ! $p['embed'] && ! $p['video'] ) {
+				if ( ! $hero && ! $galerie && ! $p['embed'] && ! $p['video'] && $p['reel'] === '' && $p['reel2'] === '' ) {
 					echo '<div class="sb-ptype sb-bleed">' . esc_html( $p['claim'] ?: $p['titel'] ) . '</div>';
 				}
 				?>
