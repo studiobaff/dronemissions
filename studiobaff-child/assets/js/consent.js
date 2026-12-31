@@ -76,10 +76,13 @@
   (document.querySelector('#footer-outer #copyright p') || document.querySelector('#footer-outer') || document.body).append(' ', link);
 
   document.addEventListener('click', function (e) {
-    var b = e.target.closest('.sb-load button');
-    if (!b) return;
-    var w = b.parentNode, f = document.createElement('iframe');
-    f.src = w.dataset.src;
+    // Mit Titelbild startet ein Klick irgendwo auf das Bild, sonst nur der Knopf.
+    var b = e.target.closest('.sb-load button, .sb-load.sb-has-poster');
+    if (!b || e.target.closest('a')) return;
+    var w = b.closest('.sb-load'), f = document.createElement('iframe'), src = w.dataset.src;
+    // Der Klick gilt gleich als Start, sonst müsste man im Player noch einmal drücken.
+    if (/^https:\/\/(player\.vimeo\.com|www\.youtube-nocookie\.com)\//.test(src)) src += (src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1';
+    f.src = src;
     f.title = w.dataset.title;
     f.allow = 'autoplay; fullscreen; picture-in-picture; xr-spatial-tracking';
     f.allowFullscreen = true;

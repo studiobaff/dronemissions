@@ -140,6 +140,12 @@ html body .sb-reel button.sb-pp{border-radius:50%!important;padding:0;display:gr
 .sb-gallery img{height:auto;max-height:92vh}
 .sb-video{margin-bottom:clamp(28px,4vw,56px);background:#000}
 .sb-video iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;max-height:92vh;border:0}
+/* Titelbild ganz oben: so hoch, dass der Projektname noch darunter hervorschaut */
+.sb-project .sb-phero{margin-bottom:0}
+.sb-phero .sb-load,.sb-phero iframe,.sb-phero .sb-pi img{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:68vh;max-height:68svh}
+.sb-phero .sb-load{display:flex}
+.sb-phero .sb-pi img{object-fit:cover}
+.sb-phero iframe{max-height:86vh;max-height:86svh;border:0}
 .sb-embed{margin-bottom:clamp(28px,4vw,56px)}
 .sb-embed iframe{display:block;width:100%;height:min(80vh,820px);border:0;background:#111}
 .sb-ptype{background:var(--sb-acc);color:var(--sb-acc-ink);min-height:60vh;display:flex;align-items:flex-end;padding:clamp(24px,4vw,48px);font-family:var(--sb-serif);font-size:clamp(48px,9vw,140px);line-height:.95;margin-bottom:clamp(28px,4vw,56px)}

@@ -31,6 +31,11 @@ while ( have_posts() ) :
 		'Bereich'  => sb_terms_text( $p['terms'] ),
 	];
 	$stats = array_filter( $stats, fn( $v ) => $v !== '' );
+
+	// Oben steht sofort das Titelbild: als Startbild des Films bzw. der interaktiven Ansicht, sonst als Bild.
+	// In der Galerie darunter kommt es dann nicht noch einmal vor.
+	$hero    = $has_fields || $p['video'] || $p['embed'] ? (int) $p['thumb'] : 0;
+	$galerie = array_values( array_diff( $p['galerie'], [ $hero ] ) );
 	?>
 	<main class="sb sb-project">
 		<nav class="sb-pbar" aria-label="<?php echo esc_attr( sb_t( 'Projektnavigation' ) ); ?>"><div class="sb-w">
@@ -39,6 +44,14 @@ while ( have_posts() ) :
 			<?php if ( $prv ) : ?><a href="<?php echo esc_url( get_permalink( $prv ) ); ?>" data-go="prev" rel="prev" aria-label="<?php echo esc_attr( sb_t( 'Vorheriges Projekt' ) ); ?>">←<span class="sb-t2">&nbsp;<?php echo esc_html( sb_t( 'Vorheriges' ) ); ?></span></a><?php endif; ?>
 			<?php if ( $nxt ) : ?><a href="<?php echo esc_url( get_permalink( $nxt ) ); ?>" data-go="next" rel="next" aria-label="<?php echo esc_attr( sb_t( 'Nächstes Projekt' ) ); ?>"><span class="sb-t2"><?php echo esc_html( sb_t( 'Nächstes' ) ); ?>&nbsp;</span>→</a><?php endif; ?>
 		</div></nav>
+
+		<?php if ( $p['video'] ) : ?>
+			<div class="sb-video sb-phero sb-bleed"><?php echo sb_consent_embed( $p['video'], 'Film: ' . $p['titel'], $hero ); // Klick lädt den Anbieter ?></div>
+		<?php elseif ( $p['embed'] ) : ?>
+			<div class="sb-embed sb-phero sb-bleed"><?php echo sb_consent_embed( $p['embed'], sb_t( 'Interaktiv ansehen' ) . ': ' . $p['titel'], $hero ); // Klick lädt den Anbieter ?></div>
+		<?php elseif ( $hero ) : ?>
+			<?php echo sb_figure( $hero, 'sb-fig sb-phero sb-bleed', 'sb-wide', false ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+		<?php endif; ?>
 
 		<div class="sb-w sb-ph">
 			<h1><?php the_title(); ?></h1>
@@ -57,21 +70,17 @@ while ( have_posts() ) :
 			<?php endif; ?>
 		</div>
 
-		<?php if ( $p['video'] ) : ?>
-			<div class="sb-video sb-bleed"><?php echo sb_consent_embed( $p['video'], 'Film: ' . $p['titel'] ); // Klick lädt den Anbieter ?></div>
-		<?php endif; ?>
-
-		<?php if ( $p['embed'] ) : ?>
-			<div class="sb-embed sb-bleed"><?php echo sb_consent_embed( $p['embed'], sb_t( 'Interaktiv ansehen' ) . ': ' . $p['titel'] ); // Klick lädt den Anbieter ?></div>
+		<?php if ( $p['video'] && $p['embed'] ) : ?>
+			<div class="sb-embed sb-bleed"><?php echo sb_consent_embed( $p['embed'], sb_t( 'Interaktiv ansehen' ) . ': ' . $p['titel'], $galerie[0] ?? 0 ); // Klick lädt den Anbieter ?></div>
 		<?php endif; ?>
 
 		<?php if ( $has_fields ) : ?>
 			<div class="sb-gallery">
 				<?php
-				foreach ( $p['galerie'] as $k => $att ) {
-					echo sb_figure( $att, 'sb-fig sb-bleed', 'sb-wide', $k > 0 ); // phpcs:ignore WordPress.Security.EscapeOutput
+				foreach ( $galerie as $att ) {
+					echo sb_figure( $att, 'sb-fig sb-bleed', 'sb-wide' ); // phpcs:ignore WordPress.Security.EscapeOutput
 				}
-				if ( ! $p['galerie'] && ! $p['embed'] && ! $p['video'] ) {
+				if ( ! $hero && ! $galerie && ! $p['embed'] && ! $p['video'] ) {
 					echo '<div class="sb-ptype sb-bleed">' . esc_html( $p['claim'] ?: $p['titel'] ) . '</div>';
 				}
 				?>
