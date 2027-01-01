@@ -10,7 +10,7 @@ defined( 'ABSPATH' ) || exit;
  *   (stumme Schleife; bei „Bewegung reduzieren“/Datensparmodus nur Standbild; „bild“ bleibt Rückfall ohne Poster)
  * [sb_galerie ids="12,34,56" titel="Bilder" rechts="Alle Projekte →" link="/projekte/" ton="schwarz"]
  *   Wischleiste (seitlich blättern, Pfeile + Pfeiltasten), Bildunterschrift/Credit aus der Mediathek, Bilder laden erst beim Blättern.
- * [sb_statement]Wir schaffen Bilder für <span>Neues, Spezielles …</span> – und machen es verständlich.[/sb_statement]
+ * [sb_statement]Wir machen <span>Neues, Spezielles …</span> erlebbar – und verständlich.[/sb_statement]
  * [sb_services titel="Was wir tun"]Titel | Text | Bild-ID (eine Zeile pro Leistung)[/sb_services]
  * [sb_featured titel="Ausgewählte Arbeiten" anzahl="4" link="/projekte/"]
  * [sb_index titel="Projektverzeichnis"]

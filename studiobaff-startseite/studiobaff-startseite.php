@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: studiobaff – Startseite (erstes Kapitel)
- * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.“, Einleitung, Showreel (stumme Schleife, Standbild bei reduzierter Bewegung), Bildergalerie aktueller Projekte und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
+ * Description: Zeigt auf der Startseite nur das erste Kapitel des neuen Auftritts: Logo, „Wir machen Neues, Spezielles und schwer Fassbares erlebbar – und verständlich.“, Einleitung, Showreel (stumme Schleife, Standbild bei reduzierter Bewegung), Bildergalerie aktueller Projekte und Fußzeile – ohne Menü. Alle anderen Seiten bleiben unverändert. Deaktivieren stellt die alte Startseite sofort wieder her.
  * Version: 1.3.2
  * Requires PHP: 7.4
  * Author: studiobaff
@@ -42,9 +42,9 @@ add_action( 'template_redirect', function () {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>studiobaff – Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.</title>
+<title>studiobaff – Wir machen Neues, Spezielles und schwer Fassbares erlebbar – und verständlich.</title>
 <meta name="description" content="Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen. studiobaff, Wien.">
-<meta property="og:title" content="studiobaff – Wir schaffen Bilder für Neues, Spezielles und schwer Fassbares – und machen es verständlich.">
+<meta property="og:title" content="studiobaff – Wir machen Neues, Spezielles und schwer Fassbares erlebbar – und verständlich.">
 <meta property="og:description" content="Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.">
 <meta property="og:image" content="<?php echo esc_url( $u . 'hero.jpg' ); ?>">
 <meta property="og:url" content="<?php echo esc_url( $home ); ?>">
@@ -102,7 +102,7 @@ footer a:hover{color:#fff}
 <header><div class="w"><a class="logo" href="<?php echo esc_url( $home ); ?>">studiobaff</a></div></header>
 <main>
  <div class="w">
-  <h1>Wir schaffen Bilder für <em>Neues, Spezielles und schwer Fassbares</em> – und machen es verständlich.</h1>
+  <h1>Wir machen <em>Neues, Spezielles und schwer Fassbares</em> erlebbar – und verständlich.</h1>
   <div class="lead">
    <p>Fotografie, 3D, Film, räumliche Erfassung und digitale Anwendungen – für Vorhaben, die erklärt werden wollen.</p>
    <p>Infrastruktur · Architektur · Kultur · Handel<br>Seit über 25 Jahren, Wien</p>
